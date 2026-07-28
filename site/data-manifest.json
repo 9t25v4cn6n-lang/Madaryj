@@ -12,7 +12,7 @@
     "pptRelationships": "cb5a4134aa99137d25b939983e6427e41f7e12bdff9441cdf14f258f4cc5dbe4",
     "pipelineManifest": "e3d81968195008a53333e9144bec43c73ab114221880e0a8912b9f4511aaa231",
     "reproducibilityReport": "99104c85f6d9ad53cd1b8eb924668cc034fffdc0cc05a0e6c1c762775bef3bd9",
-    "template": "c951d945eb81a96027e936829ac31d8f215b00562da5a62f832ec8cfa0b6b261"
+    "template": "769de1b05fa12f8962f3f62772d8b7e8011f3fd4189488bb43ece0d28273190a"
   },
   "counts": {
     "trustedProfiles": 167,
@@ -30,5 +30,5 @@
       "teacher": 31
     }
   },
-  "outputSha256": "d0d3de09f0eb5a377331e6cd357acf1d27ab49c95d2e1120fa22228976e24f34"
+  "outputSha256": "8f95ce3b54c6c48384e67b2f9c1e332ddb69173d33104e681fcf5301cc7d54fc"
 }
