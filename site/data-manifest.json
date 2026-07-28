@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "deterministic-build",
+  "releaseStatus": "private-preview-pending-source-reuse-permission",
+  "sourceCommit": "ddde1960dd4af1e50ecbe36ff5b92dee0c48bcf4",
+  "rawSourcePath": "Narrators data.csv",
+  "rawSourceSha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545",
+  "inputFiles": {
+    "narrators": "3ee441e48db2ba1a27d7cc279a2ee962e363154e4c79de1da88313a9e82b38ce",
+    "relationships": "329cec0edbe23092aa4b5396690350ac32df0064a97ffd3b16c6251d03329e27",
+    "occurrences": "ce470c9827daa54fab2facbed1a1aac2d58a04a0b93e06ec785c978f0214290a",
+    "pptRelationships": "cb5a4134aa99137d25b939983e6427e41f7e12bdff9441cdf14f258f4cc5dbe4",
+    "pipelineManifest": "e3d81968195008a53333e9144bec43c73ab114221880e0a8912b9f4511aaa231",
+    "reproducibilityReport": "99104c85f6d9ad53cd1b8eb924668cc034fffdc0cc05a0e6c1c762775bef3bd9",
+    "template": "c951d945eb81a96027e936829ac31d8f215b00562da5a62f832ec8cfa0b6b261"
+  },
+  "counts": {
+    "trustedProfiles": 167,
+    "independentlyAnchoredRelationships": 31,
+    "tierAConfirmedRelationships": 46,
+    "questions": 999,
+    "categories": {
+      "death": 149,
+      "grade": 164,
+      "identity": 145,
+      "kunya": 154,
+      "nasab": 161,
+      "student": 31,
+      "tabaqa": 164,
+      "teacher": 31
+    }
+  },
+  "outputSha256": "d0d3de09f0eb5a377331e6cd357acf1d27ab49c95d2e1120fa22228976e24f34"
+}

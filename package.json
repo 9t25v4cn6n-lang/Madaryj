@@ -7,6 +7,10 @@
     "rebuild:run1": "node scripts/rebuild_narrator_data.mjs --output generated/v2/run1",
     "rebuild:run2": "node scripts/rebuild_narrator_data.mjs --output generated/v2/run2",
     "rebuild:verify": "npm run rebuild:run1 && npm run rebuild:run2 && node scripts/verify_rebuilds.mjs generated/v2/run1 generated/v2/run2 generated/v2/reproducibility_report.json",
-    "review:structured": "node scripts/build_structured_context_review.mjs"
+    "review:structured": "node scripts/build_structured_context_review.mjs",
+    "site:build": "node scripts/build_quiz_site.mjs",
+    "site:release": "npm run rebuild:verify && npm run site:build",
+    "site:serve": "python3 -m http.server 4178 --directory site",
+    "site:qa": "node scripts/qa_quiz_site.mjs"
   }
 }

@@ -1,0 +1,3 @@
+# Private preview pending confirmation of source-data reuse rights.
+User-agent: *
+Disallow: /
