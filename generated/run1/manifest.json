@@ -1,0 +1,149 @@
+{
+  "domain_generation_statement": "No biographical value is generated. Narrator fields in narrators.csv and field_provenance.csv are direct copies from the pinned raw CSV. Matching statuses, counts, hashes, and aggregation columns are deterministic transformation metadata.",
+  "historical_comparison_file": "historical_comparison.json",
+  "inputs": {
+    "freezeManifest": {
+      "bytes": 3026,
+      "file": "data/input/freeze_manifest.json",
+      "sha256": "3234b10aa844a8da8330d85be9937cb6fa74b6aa62b99cfd8774a8bf30aa7e04"
+    },
+    "historicalNarrators": {
+      "bytes": 56649,
+      "file": "data/reference/historical/pilot_narrators.csv",
+      "sha256": "0c9bcb5edbd05364ef9bdd17d632d48b2569efa0d1792d6ff7de73ce560404fc"
+    },
+    "historicalRelationships": {
+      "bytes": 45476,
+      "file": "data/reference/historical/pilot_relationships.csv",
+      "sha256": "fdb931a337b240433c2338e2b9866285033a67fd7f1586ccc43b346f4870ea94"
+    },
+    "occurrences": {
+      "bytes": 151514,
+      "file": "data/input/ppt_occurrences.csv",
+      "sha256": "873472c8e227174fa7b67eb936a58eb4d77d6051bfab8d69813e3349c2b55653"
+    },
+    "raw": {
+      "bytes": 8644569,
+      "file": "data/raw/ar_sanad/Narrators data.csv",
+      "sha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545"
+    },
+    "rawManifest": {
+      "bytes": 707,
+      "file": "data/raw/ar_sanad/source_manifest.json",
+      "sha256": "9c05d6cd2650e6dc405e6cd1fa2c51d8ac09867e700af36a9a6b1bdc4c3f7e01"
+    },
+    "relationships": {
+      "bytes": 114698,
+      "file": "data/input/ppt_relationships.csv",
+      "sha256": "cb5a4134aa99137d25b939983e6427e41f7e12bdff9441cdf14f258f4cc5dbe4"
+    }
+  },
+  "pipeline_version": "1.0.0",
+  "policies": [
+    {
+      "description": "Raw PowerPoint names only; at least three tokens; unique exact match to a repository canonical name or recorded naming after non-lexical cleanup only.",
+      "files": [
+        {
+          "bytes": 402013,
+          "file": "field_provenance.csv",
+          "sha256": "6a972abefece2732d8f6656501d9584ef905795fc6c174f818331b7fece8d07e"
+        },
+        {
+          "bytes": 217907,
+          "file": "narrators.csv",
+          "sha256": "f91e4402a8ce266554b1df9e1b5059032e3fd4e9d69b5ef147b5ae50aed5deef"
+        },
+        {
+          "bytes": 226805,
+          "file": "occurrence_matches.csv",
+          "sha256": "e01e2ab6548ccf20d5183f3421581c5d7151e7ff162f465b4e1cce4052dda364"
+        },
+        {
+          "bytes": 3437,
+          "file": "relationships_confirmed.csv",
+          "sha256": "e79becfbfdcb71427e7efe75a852fbc0e072bb7f58b531d3bf99c434420a6424"
+        },
+        {
+          "bytes": 3437,
+          "file": "relationships.csv",
+          "sha256": "e79becfbfdcb71427e7efe75a852fbc0e072bb7f58b531d3bf99c434420a6424"
+        },
+        {
+          "bytes": 548,
+          "file": "summary.json",
+          "sha256": "3b5022411484e134b94ce0a7e76d75e9335cda54dba7bf93aae5675ad0b51dcb"
+        }
+      ],
+      "occurrence_count": 544,
+      "policy": "strict_direct",
+      "selected_narrators": 83,
+      "selected_occurrences": 118,
+      "selected_relationship_pairs": 16,
+      "source_confirmed_relationship_pairs": 16,
+      "source_name_column": "Raw_Name",
+      "status_counts": {
+        "exact_ambiguous": 32,
+        "exact_unique": 118,
+        "ineligible_not_full_name": 158,
+        "no_exact_match": 236
+      }
+    },
+    {
+      "description": "Documented corrected source name; unique exact match first, otherwise a unique most-specific contiguous token-subset match; one-word and bare two-word kunyahs excluded.",
+      "files": [
+        {
+          "bytes": 739591,
+          "file": "field_provenance.csv",
+          "sha256": "affe711a26c4e24c2666794dce83b07a3532ed758946d3266a8574fa3bb03566"
+        },
+        {
+          "bytes": 396590,
+          "file": "narrators.csv",
+          "sha256": "a33cd28ea2b64e4a1e45d169940dd4de7afe2ad9d25eddd4a6b5bd2c77d9a90a"
+        },
+        {
+          "bytes": 293579,
+          "file": "occurrence_matches.csv",
+          "sha256": "7bf81031128a329bc56ea2c6117947c42bcf051c44584816a07837005ec53db2"
+        },
+        {
+          "bytes": 6770,
+          "file": "relationships_confirmed.csv",
+          "sha256": "1cbfc430ff9fe84e0a36e62e2017810bbdde43d36137a9ec32638711300a6035"
+        },
+        {
+          "bytes": 7389,
+          "file": "relationships.csv",
+          "sha256": "d3dcd05979c383fe22d6e8baa6d1b4b7a9baacf32bedc5262d63a0fe3a55d820"
+        },
+        {
+          "bytes": 666,
+          "file": "summary.json",
+          "sha256": "6e759e924193d4ef5f006943b6a767f62532468a8da0eebc05f5b2c852af4d7e"
+        }
+      ],
+      "occurrence_count": 544,
+      "policy": "historical_conservative_reimplementation",
+      "selected_narrators": 160,
+      "selected_occurrences": 303,
+      "selected_relationship_pairs": 35,
+      "source_confirmed_relationship_pairs": 32,
+      "source_name_column": "Corrected_Source_Name",
+      "status_counts": {
+        "exact_ambiguous": 50,
+        "exact_unique": 143,
+        "ineligible_not_full_name": 113,
+        "no_match": 23,
+        "token_subset_ambiguous": 55,
+        "token_subset_unique": 160
+      }
+    }
+  ],
+  "schema_version": 1,
+  "script": {
+    "file": "scripts/rebuild_narrator_data.mjs",
+    "sha256": "fb2a19bc44bef349b6fb1f2492c67c552c9f8b95b4a9312f9270ec5f6593fbfc"
+  },
+  "source_commit": "ddde1960dd4af1e50ecbe36ff5b92dee0c48bcf4",
+  "source_repository": "https://github.com/somaia02/Narrator-Disambiguation"
+}

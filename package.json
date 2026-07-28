@@ -1,0 +1,11 @@
+{
+  "name": "famous-chains-deterministic-rebuild",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "rebuild:run1": "node scripts/rebuild_narrator_data.mjs --output generated/run1",
+    "rebuild:run2": "node scripts/rebuild_narrator_data.mjs --output generated/run2",
+    "rebuild:verify": "npm run rebuild:run1 && npm run rebuild:run2 && node scripts/verify_rebuilds.mjs generated/run1 generated/run2"
+  }
+}

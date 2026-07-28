@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/somaia02/Narrator-Disambiguation",
+  "commit": "ddde1960dd4af1e50ecbe36ff5b92dee0c48bcf4",
+  "commit_ref": "HEAD observed on 2026-07-28",
+  "source_path": "Narrators data.csv",
+  "local_path": "data/raw/ar_sanad/Narrators data.csv",
+  "bytes": 8644569,
+  "rows_including_header": 18299,
+  "sha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545",
+  "historical_name_note": "Earlier project material calls this file 'AR-Sanad Narrators data.csv'. The upstream repository has used 'Narrators data.csv' since its initial commit. The historical filename is therefore treated as an unproven local rename, not as evidence of a different upstream file."
+}

@@ -1,0 +1,109 @@
+{
+  "exports": [
+    {
+      "columns": [
+        "Occurrence_ID",
+        "Occurrence_Key",
+        "Source_Type",
+        "Slide",
+        "Role",
+        "Raw_Name",
+        "Corrected_Source_Name",
+        "Correction_Applied",
+        "Path",
+        "Node_ID"
+      ],
+      "data_rows": 544,
+      "file": "data/input/ppt_occurrences.csv",
+      "sha256": "873472c8e227174fa7b67eb936a58eb4d77d6051bfab8d69813e3349c2b55653",
+      "source_sheet": "Occurrence_Match_Audit"
+    },
+    {
+      "columns": [
+        "Relationship_ID",
+        "Slide",
+        "Section_Subject",
+        "Category",
+        "Teacher_Exact",
+        "Student_Exact",
+        "Evidence",
+        "Source_Node_ID",
+        "Target_Node_ID",
+        "Review_Flag"
+      ],
+      "data_rows": 537,
+      "file": "data/input/ppt_relationships.csv",
+      "sha256": "cb5a4134aa99137d25b939983e6427e41f7e12bdff9441cdf14f258f4cc5dbe4",
+      "source_sheet": "Working_Relationships"
+    },
+    {
+      "columns": [
+        "Raw_PowerPoint_Name",
+        "Corrected_Source_Name",
+        "Basis",
+        "Source_URL",
+        "Status"
+      ],
+      "data_rows": 47,
+      "file": "data/input/source_corrections.csv",
+      "sha256": "bd11c927c3db1ebc67d16ae5444a07bd71187f111fe332d8fad1d49455ba29f9",
+      "source_sheet": "Source_Corrections"
+    },
+    {
+      "columns": [
+        "Local_Narrator_ID",
+        "AR_Sanad_ID",
+        "Source_Name",
+        "Canonical_Full_Name",
+        "Kunya",
+        "Nisbah_Nasab",
+        "Death_Year",
+        "Tabaqa",
+        "Ibn_Hajar_Grade",
+        "High_Confidence_Occurrences",
+        "Slides",
+        "Direct_Match_Methods"
+      ],
+      "data_rows": 135,
+      "file": "data/reference/historical/pilot_narrators.csv",
+      "sha256": "0c9bcb5edbd05364ef9bdd17d632d48b2569efa0d1792d6ff7de73ce560404fc",
+      "source_sheet": "Pilot_Narrators"
+    },
+    {
+      "columns": [
+        "Teacher_AR_Sanad_ID",
+        "Teacher_Name",
+        "Student_AR_Sanad_ID",
+        "Student_Name",
+        "Occurrence_Count",
+        "Slides",
+        "Evidence",
+        "AR_Sanad_Edge_Status"
+      ],
+      "data_rows": 159,
+      "file": "data/reference/historical/pilot_relationships.csv",
+      "sha256": "fdb931a337b240433c2338e2b9866285033a67fd7f1586ccc43b346f4870ea94",
+      "source_sheet": "Pilot_Relationships"
+    }
+  ],
+  "invariants": {
+    "historical_pilot_narrators": 135,
+    "historical_pilot_relationships": 159,
+    "ppt_occurrence_rows": 544,
+    "ppt_relationship_rows": 537
+  },
+  "purpose": "Frozen, non-matching inputs exported from independently audited historical workbooks.",
+  "schema_version": 1,
+  "source_workbooks": [
+    {
+      "bytes": 553815,
+      "file": "Most_Famous_Chains_Itqan_Match_v4.xlsx",
+      "sha256": "13fa69f3039a0dbb03e0f23ea6660f3994e330aaf73721f9770c9a5e3e804fb3"
+    },
+    {
+      "bytes": 112674,
+      "file": "Rijal_Pilot_135_With_Key_Facts_v1.xlsx",
+      "sha256": "a68274aa5e27c596ed6fc8a35452f6a97d938b746324394562294889f2144d53"
+    }
+  ]
+}

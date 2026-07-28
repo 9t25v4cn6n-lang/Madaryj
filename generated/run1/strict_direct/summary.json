@@ -1,0 +1,16 @@
+{
+  "description": "Raw PowerPoint names only; at least three tokens; unique exact match to a repository canonical name or recorded naming after non-lexical cleanup only.",
+  "occurrence_count": 544,
+  "policy": "strict_direct",
+  "selected_narrators": 83,
+  "selected_occurrences": 118,
+  "selected_relationship_pairs": 16,
+  "source_confirmed_relationship_pairs": 16,
+  "source_name_column": "Raw_Name",
+  "status_counts": {
+    "exact_ambiguous": 32,
+    "exact_unique": 118,
+    "ineligible_not_full_name": 158,
+    "no_exact_match": 236
+  }
+}

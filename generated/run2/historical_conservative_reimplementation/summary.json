@@ -1,0 +1,18 @@
+{
+  "description": "Documented corrected source name; unique exact match first, otherwise a unique most-specific contiguous token-subset match; one-word and bare two-word kunyahs excluded.",
+  "occurrence_count": 544,
+  "policy": "historical_conservative_reimplementation",
+  "selected_narrators": 160,
+  "selected_occurrences": 303,
+  "selected_relationship_pairs": 35,
+  "source_confirmed_relationship_pairs": 32,
+  "source_name_column": "Corrected_Source_Name",
+  "status_counts": {
+    "exact_ambiguous": 50,
+    "exact_unique": 143,
+    "ineligible_not_full_name": 113,
+    "no_match": 23,
+    "token_subset_ambiguous": 55,
+    "token_subset_unique": 160
+  }
+}
