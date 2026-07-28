@@ -1,10 +1,14 @@
 import fs from "node:fs/promises";
+import crypto from "node:crypto";
 import { chromium } from "playwright";
 
 const BASE_URL = process.env.QUIZ_BASE_URL || "http://127.0.0.1:4178";
 const QA_URL = `${BASE_URL}/?qa=1`;
 const OUTPUT_DIR = "outputs/site-qa";
 const manifest = JSON.parse(await fs.readFile("site/data-manifest.json", "utf8"));
+const portableDatabase = JSON.parse(await fs.readFile("site/quiz-database.json", "utf8"));
+const builtHtml = await fs.readFile("site/index.html", "utf8");
+validateEmbeddedDatabase(portableDatabase, builtHtml, manifest);
 await fs.mkdir(OUTPUT_DIR, { recursive: true });
 
 let browser;
@@ -92,6 +96,14 @@ try {
     sourceCommit: manifest.sourceCommit,
     desktop: { categoryCards: 9, searchResults },
     mobile: { width: 390, homeOverflow, quizOverflow },
+    database: {
+      schemaVersion: portableDatabase.schemaVersion,
+      questions: portableDatabase.tables.questions.length,
+      values: portableDatabase.tables.values.length,
+      valueSources: portableDatabase.tables.valueSources.length,
+      questionOptions: portableDatabase.tables.questionOptions.length,
+      precomposedQuestionStrings: 0,
+    },
     screenshots: [
       `${OUTPUT_DIR}/home-desktop.png`,
       `${OUTPUT_DIR}/quiz-feedback-desktop.png`,
@@ -104,6 +116,33 @@ try {
   }, null, 2));
 } finally {
   await browser?.close();
+}
+
+function validateEmbeddedDatabase(database, html, dataManifest) {
+  if (database.schemaVersion !== 2 || database.format !== "madarij-portable-relational-json") {
+    throw new Error("Portable quiz database schema is invalid.");
+  }
+  const match = html.match(/<script id="quizDatabase" type="application\/json">([\s\S]*?)<\/script>/);
+  if (!match) throw new Error("Embedded quiz database was not found in the built HTML.");
+  const embedded = JSON.parse(match[1]);
+  if (JSON.stringify(embedded) !== JSON.stringify(database)) {
+    throw new Error("Embedded database differs from the portable JSON export.");
+  }
+  const forbidden = ["prompt", "evidence", "categoryLabel", "options", "answer"];
+  for (const question of database.tables.questions) {
+    const found = forbidden.find((key) => Object.hasOwn(question, key));
+    if (found) throw new Error(`${question.id}: portable question contains forbidden field ${found}.`);
+  }
+  if (database.tables.questions.length !== dataManifest.counts.questions) {
+    throw new Error("Portable database question count differs from the release manifest.");
+  }
+  const canonicalHash = crypto.createHash("sha256").update(JSON.stringify(database)).digest("hex");
+  if (canonicalHash !== dataManifest.databaseArtifact?.canonicalSha256) {
+    throw new Error("Portable database canonical hash differs from the release manifest.");
+  }
+  if (database.tables.questionOptions.length !== database.tables.questions.length * 4) {
+    throw new Error("Portable database does not contain exactly four option links per question.");
+  }
 }
 
 function captureErrors(page, label) {

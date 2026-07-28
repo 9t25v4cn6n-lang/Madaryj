@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "generatedAt": "deterministic-build",
   "releaseStatus": "private-preview-pending-source-reuse-permission",
   "sourceCommit": "ddde1960dd4af1e50ecbe36ff5b92dee0c48bcf4",
@@ -12,7 +12,12 @@
     "pptRelationships": "cb5a4134aa99137d25b939983e6427e41f7e12bdff9441cdf14f258f4cc5dbe4",
     "pipelineManifest": "e3d81968195008a53333e9144bec43c73ab114221880e0a8912b9f4511aaa231",
     "reproducibilityReport": "99104c85f6d9ad53cd1b8eb924668cc034fffdc0cc05a0e6c1c762775bef3bd9",
-    "template": "56faf699da2a9c62e964c99b931839a5eb42665276f07c4adac89c041bdf6964"
+    "template": "fb3afc56fae217248fcaebe58da960fcd49ad3cdf7782efab818360565433151"
+  },
+  "databaseArtifact": {
+    "path": "quiz-database.json",
+    "schemaVersion": 2,
+    "canonicalSha256": "fa4987de5c3f5d9940b5fec1e4f6dc8485255ec619933e6e8112ab2370431aee"
   },
   "counts": {
     "trustedProfiles": 167,
@@ -30,5 +35,5 @@
       "teacher": 31
     }
   },
-  "outputSha256": "e6d0b9a4b66d95df8e7410bd91ba236d9d63d8a0bd20cb476af65f9dab41653a"
+  "outputSha256": "bc9c54413e7f0eb8a8234d0f6f6bfad3667e431441f5c46381cd6aeba9007304"
 }

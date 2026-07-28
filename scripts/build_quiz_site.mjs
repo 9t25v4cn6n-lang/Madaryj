@@ -125,31 +125,27 @@ const categoryCounts = Object.fromEntries(
   }, new Map())].sort(),
 );
 
-const payload = {
-  schemaVersion: 1,
-  generatedFrom: "generated/v2/run1/structured_context",
-  sourceCommit: SOURCE_COMMIT,
-  rawSourcePath: "Narrators data.csv",
-  rawSourceSha256: RAW_SOURCE_SHA256,
-  trustedProfileCount: profiles.length,
-  confirmedRelationshipCount: relationData.length,
-  tierAConfirmedRelationshipCount: allRelationData.length,
+const database = buildPortableDatabase({
   profiles,
   relationships: relationData,
   questions,
   categoryCounts,
-};
-const payloadJson = JSON.stringify(payload).replaceAll("<", "\\u003c");
-const output = template.replace("__QUIZ_DATA__", payloadJson);
+  tierAConfirmedRelationshipCount: allRelationData.length,
+});
+validatePortableDatabase(database);
+const databaseJson = JSON.stringify(database);
+const embeddedDatabaseJson = databaseJson.replaceAll("<", "\\u003c");
+const output = template.replace("__QUIZ_DATABASE__", embeddedDatabaseJson);
 if (output === template) throw new Error("Template data marker was not found.");
 
 await fs.mkdir(OUTPUT_DIR, { recursive: true });
 await Promise.all([
   fs.writeFile(path.join(OUTPUT_DIR, "index.html"), output),
+  fs.writeFile(path.join(OUTPUT_DIR, "quiz-database.json"), `${JSON.stringify(database, null, 2)}\n`),
   fs.writeFile(
     path.join(OUTPUT_DIR, "data-manifest.json"),
     `${JSON.stringify({
-      schemaVersion: 1,
+      schemaVersion: 2,
       generatedAt: "deterministic-build",
       releaseStatus: "private-preview-pending-source-reuse-permission",
       sourceCommit: SOURCE_COMMIT,
@@ -163,6 +159,11 @@ await Promise.all([
         pipelineManifest: fileDigest(pipelineManifestText),
         reproducibilityReport: fileDigest(reproducibilityText),
         template: fileDigest(template),
+      },
+      databaseArtifact: {
+        path: "quiz-database.json",
+        schemaVersion: database.schemaVersion,
+        canonicalSha256: fileDigest(databaseJson),
       },
       counts: {
         trustedProfiles: profiles.length,
@@ -211,14 +212,8 @@ console.log(JSON.stringify({
 function buildQuestions(allProfiles, eligibleRelationships, allRelationships) {
   const questions = [];
   const usable = allProfiles.filter((profile) => profile.name);
-  const fields = [
-    ["kunya", "الكنية", (profile) => `أيّ الخيارات يطابق نص حقل الكنية لـ ${profile.name} في المصدر؟`],
-    ["nasab", "النسب", (profile) => `أيّ الخيارات يطابق نص حقل النسب لـ ${profile.name} في المصدر؟`],
-    ["death", "الوفاة", (profile) => `أيّ الخيارات يطابق نص حقل الوفاة لـ ${profile.name} في المصدر؟`],
-    ["tabaqa", "الطبقة", (profile) => `أيّ الخيارات يطابق نص حقل الطبقة لـ ${profile.name} في المصدر؟`],
-    ["grade", "حكم ابن حجر", (profile) => `أيّ الخيارات يطابق نص حكم ابن حجر على ${profile.name} في المصدر؟`],
-  ];
-  for (const [field, label, prompt] of fields) {
+  const fields = ["kunya", "nasab", "death", "tabaqa", "grade"];
+  for (const field of fields) {
     const candidates = usable
       .map((profile) => ({ profile, value: quizFieldValue(field, profile[field]) }))
       .filter((candidate) => valid(candidate.value));
@@ -230,12 +225,11 @@ function buildQuestions(allProfiles, eligibleRelationships, allRelationships) {
       questions.push({
         id: `${field}-${profile.id}`,
         category: field,
-        categoryLabel: label,
-        prompt: prompt({ ...profile, name: profile.pptName || profile.name }),
+        templateId: "source_field_match",
+        field,
         options,
         answer: options.indexOf(value),
         profileId: profile.id,
-        evidence: `${label} في المصدر: ${profile[field]}`,
       });
     }
   }
@@ -245,18 +239,15 @@ function buildQuestions(allProfiles, eligibleRelationships, allRelationships) {
   );
   const identityPool = identityProfiles.map((profile) => profile.name);
   for (const profile of identityProfiles) {
-    const clue = valid(profile.pptRawName) ? profile.pptRawName : profile.name;
     const options = makeOptions(profile.name, identityPool, `identity:${profile.id}`);
     if (options.length !== 4) continue;
     questions.push({
       id: `identity-${profile.id}`,
       category: "identity",
-      categoryLabel: "التعرّف على الراوي",
-      prompt: `أيّ سجل في المصدر يطابق الاسم الوارد في العرض: «${clue}»؟`,
+      templateId: "identity_match",
       options,
       answer: options.indexOf(profile.name),
       profileId: profile.id,
-      evidence: `الاسم في المصدر: ${profile.name}`,
     });
   }
 
@@ -274,12 +265,11 @@ function buildQuestions(allProfiles, eligibleRelationships, allRelationships) {
       questions.push({
         id: `teacher-${relation.teacherId}-${relation.studentId}`,
         category: "teacher",
-        categoryLabel: "الشيوخ",
-        prompt: `أيٌّ من الآتي ورد شيخاً لـ ${relation.student} في سندٍ حُسم طرفاه مستقلاً؟`,
+        templateId: "teacher_match",
+        relationId: relationshipId(relation),
         options,
         answer: options.indexOf(relation.teacher),
         profileId: relation.teacherId,
-        evidence: `ورد أن ${relation.student} روى عن ${relation.teacher}.`,
       });
     }
     options = makeOptions(
@@ -292,16 +282,175 @@ function buildQuestions(allProfiles, eligibleRelationships, allRelationships) {
       questions.push({
         id: `student-${relation.teacherId}-${relation.studentId}`,
         category: "student",
-        categoryLabel: "التلاميذ",
-        prompt: `أيٌّ من الآتي ورد تلميذاً لـ ${relation.teacher} في سندٍ حُسم طرفاه مستقلاً؟`,
+        templateId: "student_match",
+        relationId: relationshipId(relation),
         options,
         answer: options.indexOf(relation.student),
         profileId: relation.studentId,
-        evidence: `ورد أن ${relation.student} روى عن ${relation.teacher}.`,
       });
     }
   }
   return questions.sort((a, b) => a.id.localeCompare(b.id, "en"));
+}
+
+function buildPortableDatabase({
+  profiles,
+  relationships,
+  questions,
+  categoryCounts,
+  tierAConfirmedRelationshipCount,
+}) {
+  const valueTextById = new Map();
+  const questionOptions = [];
+  const questionRows = questions.map((question) => {
+    question.options.forEach((text, position) => {
+      const valueId = `value-${hash(text).slice(0, 20)}`;
+      const existing = valueTextById.get(valueId);
+      if (existing && existing !== text) throw new Error(`${question.id}: value ID collision.`);
+      valueTextById.set(valueId, text);
+      questionOptions.push({ questionId: question.id, position, valueId });
+    });
+    return {
+      id: question.id,
+      templateId: question.templateId,
+      category: question.category,
+      ...(question.field ? { field: question.field } : {}),
+      profileId: question.profileId,
+      ...(question.relationId ? { relationId: question.relationId } : {}),
+      answerPosition: question.answer,
+    };
+  });
+  const values = [...valueTextById]
+    .map(([id, text]) => ({ id, text }))
+    .sort((a, b) => a.id.localeCompare(b.id, "en"));
+  const valueSources = [];
+  const addValueSource = (text, entityType, entityId, field) => {
+    if (!valid(text)) return;
+    const valueId = `value-${hash(text).slice(0, 20)}`;
+    if (!valueTextById.has(valueId)) return;
+    valueSources.push({ valueId, entityType, entityId, field });
+  };
+  for (const profile of profiles) {
+    for (const field of ["name", "pptName", "pptRawName", "kunya", "nasab", "death", "tabaqa", "grade"]) {
+      addValueSource(profile[field], "profile", profile.id, field);
+    }
+  }
+  for (const relation of relationships) {
+    const id = relationshipId(relation);
+    addValueSource(relation.teacher, "relationship", id, "teacher");
+    addValueSource(relation.student, "relationship", id, "student");
+  }
+  valueSources.sort((a, b) =>
+    a.valueId.localeCompare(b.valueId, "en") ||
+    String(a.entityId).localeCompare(String(b.entityId), "en") ||
+    a.field.localeCompare(b.field, "en"),
+  );
+  return {
+    schemaVersion: 2,
+    format: "madarij-portable-relational-json",
+    metadata: {
+      generatedFrom: "generated/v2/run1/structured_context",
+      sourceCommit: SOURCE_COMMIT,
+      rawSourcePath: "Narrators data.csv",
+      rawSourceSha256: RAW_SOURCE_SHA256,
+      trustedProfileCount: profiles.length,
+      confirmedRelationshipCount: relationships.length,
+      tierAConfirmedRelationshipCount,
+      categoryCounts,
+    },
+    tables: {
+      profiles,
+      relationships: relationships.map((relation) => ({
+        id: relationshipId(relation),
+        ...relation,
+      })),
+      values,
+      valueSources,
+      questions: questionRows,
+      questionOptions,
+    },
+  };
+}
+
+function validatePortableDatabase(database) {
+  const { metadata, tables } = database;
+  if (database.schemaVersion !== 2 || database.format !== "madarij-portable-relational-json") {
+    throw new Error("Portable database schema metadata is invalid.");
+  }
+  const profileById = new Map(tables.profiles.map((profile) => [profile.id, profile]));
+  const relationById = new Map(tables.relationships.map((relation) => [relation.id, relation]));
+  const valueById = new Map(tables.values.map((value) => [value.id, value.text]));
+  if (profileById.size !== tables.profiles.length) throw new Error("Duplicate profile primary key.");
+  if (relationById.size !== tables.relationships.length) throw new Error("Duplicate relationship primary key.");
+  if (valueById.size !== tables.values.length) throw new Error("Duplicate value primary key.");
+  const sourcedValueIds = new Set();
+  for (const source of tables.valueSources) {
+    if (!valueById.has(source.valueId)) throw new Error(`${source.valueId}: unknown sourced value.`);
+    sourcedValueIds.add(source.valueId);
+    if (source.entityType === "profile" && !profileById.has(source.entityId)) {
+      throw new Error(`${source.valueId}: unknown source profile.`);
+    }
+    if (source.entityType === "relationship" && !relationById.has(source.entityId)) {
+      throw new Error(`${source.valueId}: unknown source relationship.`);
+    }
+  }
+  if (sourcedValueIds.size !== valueById.size) throw new Error("One or more assessed values lack provenance links.");
+  const optionsByQuestion = new Map();
+  for (const link of tables.questionOptions) {
+    if (!valueById.has(link.valueId)) throw new Error(`${link.questionId}: unknown option value.`);
+    const links = optionsByQuestion.get(link.questionId) || [];
+    links.push(link);
+    optionsByQuestion.set(link.questionId, links);
+  }
+  const questionIds = new Set();
+  const allowedTemplates = new Set([
+    "source_field_match",
+    "identity_match",
+    "teacher_match",
+    "student_match",
+  ]);
+  const forbiddenQuestionKeys = ["prompt", "evidence", "categoryLabel", "options", "answer"];
+  for (const question of tables.questions) {
+    if (questionIds.has(question.id)) throw new Error(`${question.id}: duplicate question primary key.`);
+    questionIds.add(question.id);
+    if (forbiddenQuestionKeys.some((key) => Object.hasOwn(question, key))) {
+      throw new Error(`${question.id}: contains precomposed or denormalized assessment content.`);
+    }
+    if (!allowedTemplates.has(question.templateId)) throw new Error(`${question.id}: unknown template ID.`);
+    const profile = profileById.get(question.profileId);
+    if (!profile) throw new Error(`${question.id}: unknown profile foreign key.`);
+    const links = (optionsByQuestion.get(question.id) || []).sort((a, b) => a.position - b.position);
+    if (links.length !== 4 || links.some((link, index) => link.position !== index)) {
+      throw new Error(`${question.id}: option links must contain positions 0 through 3.`);
+    }
+    if (question.answerPosition < 0 || question.answerPosition > 3) {
+      throw new Error(`${question.id}: invalid answer position.`);
+    }
+    const answerText = valueById.get(links[question.answerPosition].valueId);
+    if (question.templateId === "source_field_match") {
+      if (!question.field || quizFieldValue(question.field, profile[question.field]) !== answerText) {
+        throw new Error(`${question.id}: source-field answer does not resolve to its profile value.`);
+      }
+    } else if (question.templateId === "identity_match") {
+      if (profile.name !== answerText) throw new Error(`${question.id}: identity answer mismatch.`);
+    } else {
+      const relation = relationById.get(question.relationId);
+      if (!relation) throw new Error(`${question.id}: unknown relationship foreign key.`);
+      const expected = question.templateId === "teacher_match" ? relation.teacher : relation.student;
+      if (expected !== answerText) throw new Error(`${question.id}: relationship answer mismatch.`);
+    }
+  }
+  const categoryTotal = Object.values(metadata.categoryCounts).reduce((sum, count) => sum + count, 0);
+  if (questionIds.size !== categoryTotal) {
+    throw new Error("Question total does not match category metadata.");
+  }
+  if ([...optionsByQuestion].some(([questionId]) => !questionIds.has(questionId))) {
+    throw new Error("Question-option link references an unknown question.");
+  }
+}
+
+function relationshipId(relation) {
+  return `relationship-${relation.teacherId}-${relation.studentId}`;
 }
 
 function makeOptions(answer, pool, seed, excluded = []) {
