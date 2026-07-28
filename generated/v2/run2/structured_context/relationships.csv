@@ -1,0 +1,67 @@
+teacher_ar_sanad_id,teacher_name,student_ar_sanad_id,student_name,occurrence_count,slides,relationship_ids,categories,evidence,ar_sanad_edge_status
+4,عمرو بن دينار,192,سفيان بن عيينة بن أبي عمران : ميمون,1,36,R0229,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+17,محمد بن عمرو بن علقمة بن وقاص,778,محمد بن بشر بن الفرافصة بن المختار بن رديح,1,5,R0038,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+40,معمر بن راشد,44,عبد الرزاق بن همام بن نافع,1,9,R0057,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+40,معمر بن راشد,179,عبد الله بن المبارك بن واضح,1,9,R0058,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+104,محمد بن مسلم بن تدرس,67,هشام بن أبي عبد الله : سنبر,1,36,R0238,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+104,محمد بن مسلم بن تدرس,110,عبد الملك بن عبد العزيز بن جريج,1,36,R0233,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+104,محمد بن مسلم بن تدرس,434,سفيان بن سعيد بن مسروق,1,36,R0230,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+104,محمد بن مسلم بن تدرس,1134,زهير بن معاوية بن حديج بن الرحيل بن زهير بن خيثمة,1,36,R0241,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+104,محمد بن مسلم بن تدرس,1408,الليث بن سعد بن عبد الرحمن,1,36,R0242,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+104,محمد بن مسلم بن تدرس,3901,معقل بن عبيد الله,1,36,R0232,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,85,حماد بن أسامة بن زيد,1,19,R0133,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,147,وكيع بن الجراح بن مليح,1,19,R0138,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,192,سفيان بن عيينة بن أبي عمران : ميمون,1,19,R0130,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,198,يحيى بن سعيد بن فروخ,1,19,R0129,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,434,سفيان بن سعيد بن مسروق,1,19,R0135,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,551,علي بن مسهر  بن علي بن عمير بن عاصم بن عبيد بن مسهر,1,19,R0139,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,663,حماد بن زيد بن درهم,1,19,R0136,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,677,عبدة بن سليمان ، يقال : اسمه عبد الرحمن بن سليمان بن حاجب بن زرارة بن عبد الرحمن بن صرد بن سمير بن مليل بن عبد الله بن أبي بكر بن كلاب,1,19,R0137,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,818,عبد الله بن نمير,1,19,R0140,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+288,سعيد بن أبي سعيد : كيسان,712,محمد بن عجلان,1,8,R0056,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+288,سعيد بن أبي سعيد : كيسان,1408,الليث بن سعد بن عبد الرحمن,1,8,R0053,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+391,ثابت بن أسلم,663,حماد بن زيد بن درهم,1,25,R0175,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+416,محمد بن زياد,3745,الربيع بن مسلم,1,11,R0067,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+467,سليمان بن مهران,925,جرير بن عبد الحميد بن قرط,1,4,R0020,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+536,سعيد بن جبير بن هشام,23,عطاء بن السائب بن مالك ، ويقال : زيد ، ويقال : يزيد,1,32,R0203,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+536,سعيد بن جبير بن هشام,1603,حبيب بن أبي ثابت : قيس بن دينار ، ويقال : قيس بن هند ويقال : هند,1,32,R0218,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+536,سعيد بن جبير بن هشام,2591,جعفر بن إياس ، وهو : ابن أبي وحشية,1,32,R0210,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+565,أيوب بن أبي تميمة : كيسان,360,إسماعيل بن إبراهيم بن مقسم,1,14,R0087,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+565,أيوب بن أبي تميمة : كيسان,663,حماد بن زيد بن درهم,2,"3, 14","R0005, R0104",chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+569,محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب,192,سفيان بن عيينة بن أبي عمران : ميمون,2,"7, 20","R0051, R0142",chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+569,محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب,400,صالح بن كيسان,1,20,R0144,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+569,محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب,901,عقيل بن خالد بن عقيل,1,7,R0048,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+569,محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب,4772,يونس بن يزيد بن أبي النجاد ، ويقال : يونس بن يزيد بن مشكان بن أبي النجاد,1,20,R0145,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+606,عكرمة,1955,يزيد بن أبي سعيد,1,32,R0207,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+606,عكرمة,2277,خالد بن مهران,1,32,R0209,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,110,عبد الملك بن عبد العزيز بن جريج,1,14,R0095,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,565,أيوب بن أبي تميمة : كيسان,2,14,"R0085, R0096",chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,664,مالك بن أنس بن مالك بن أبي عامر بن عمرو بن الحارث بن غيمان بن خثيل بن عمرو بن الحارث,1,14,R0090,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,1408,الليث بن سعد بن عبد الرحمن,1,14,R0097,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,1638,عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب,1,14,R0088,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,1921,موسى بن عقبة بن أبي عياش,2,14,"R0102, R0103",chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,3847,جويرية بن أسماء بن عبيد بن مخارق ، ويقال : مخراق,1,14,R0089,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,4684,الضحاك بن عثمان بن عبد الله بن خالد بن حزام,1,14,R0100,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+735,عبد الله بن دينار,14,إسماعيل بن جعفر بن أبي كثير,1,16,R0113,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+735,عبد الله بن دينار,434,سفيان بن سعيد بن مسروق,1,16,R0114,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1092,عبيدة بن سفيان بن الحارث بن الحضرمي : عبد الله بن عماد بن أكبر,2739,إسماعيل بن أبي حكيم,1,3,R0010,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1167,القاسم بن محمد بن أبي بكر الصديق,6329,أفلح بن حميد بن نافع,1,18,R0116,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1314,إبراهيم بن يزيد بن قيس بن الأسود بن عمرو بن ربيعة بن ذهل بن ربيعة بن ذهل بن سعد بن مالك بن النخع,467,سليمان بن مهران,1,22,R0163,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1314,إبراهيم بن يزيد بن قيس بن الأسود بن عمرو بن ربيعة بن ذهل بن ربيعة بن ذهل بن سعد بن مالك بن النخع,698,منصور بن المعتمر بن عبد الله بن ربيعة ، ويقال : ابن المعتمر بن عتاب بن عبد الله بن ربيعة ، ويقال: ابن المعتمر بن عتاب بن فرقد,1,22,R0165,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1384,العلاء بن عبد الرحمن بن يعقوب,14,إسماعيل بن جعفر بن أبي كثير,1,11,R0066,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1384,العلاء بن عبد الرحمن بن يعقوب,1026,عبد العزيز بن محمد بن عبيد بن أبي عبيد,1,11,R0076,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1408,الليث بن سعد بن عبد الرحمن,54,قتيبة بن سعيد بن جميل بن طريف بن عبد الله ، ويقال : اسمه يحيى ، وقيل : علي,1,14,R0101,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1638,عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب,757,أنس بن عياض بن ضمرة ، ويقال : ابن عياض بن جعدبة ، ويقال : ابن عياض بن عبد الرحمن,1,14,R0099,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1638,عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب,818,عبد الله بن نمير,1,14,R0086,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1990,عطاء بن أبي رباح : أسلم,110,عبد الملك بن عبد العزيز بن جريج,1,36,R0243,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+2115,سهيل بن أبي صالح : ذكوان,925,جرير بن عبد الحميد بن قرط,1,4,R0026,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+2115,سهيل بن أبي صالح : ذكوان,1026,عبد العزيز بن محمد بن عبيد بن أبي عبيد,1,4,R0028,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+2115,سهيل بن أبي صالح : ذكوان,2520,القعقاع بن حكيم,1,4,R0019,chain_edge,Explicit SmartArt parent-child edge,not_present_in_ar_sanad_edges
+2328,عوف بن مالك بن نضلة,51,عمرو بن عبد الله بن عبيد ،  ويقال :  عمرو بن عبد الله بن علي  ، ويقال :  عمرو بن عبد الله بن أبي شعيرة :  ذو يحمد,1,34,R0224,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+2433,عبد الله بن ذكوان,192,سفيان بن عيينة بن أبي عمران : ميمون,1,6,R0040,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+2433,عبد الله بن ذكوان,1861,ورقاء بن عمر بن كليب,1,6,R0043,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+3239,عبد العزيز بن صهيب,360,إسماعيل بن إبراهيم بن مقسم,1,30,R0201,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+3239,عبد العزيز بن صهيب,1295,عبد الوارث بن سعيد بن ذكوان,1,30,R0197,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+3472,أبو زرعة بن عمرو بن جرير بن عبد الله ، قيل : اسمه هرم ، وقيل : عمرو ، وقيل : عبد الله ، وقيل : عبد الرحمن ، وقيل : جرير,6593,عمارة بن القعقاع بن شبرمة,1,11,R0072,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+4977,سلمان,4802,يزيد بن كيسان,1,11,R0071,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+14419,همام بن منبه بن كامل بن سيج,40,معمر بن راشد,1,3,R0013,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions

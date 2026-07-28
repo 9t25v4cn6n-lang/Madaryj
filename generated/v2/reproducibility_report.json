@@ -1,0 +1,32 @@
+{
+  "all_checks_passed": true,
+  "byte_identical": true,
+  "compared_file_count": 14,
+  "direct_copy_checks": [
+    {
+      "actual_provenance_rows": 1748,
+      "direct_copy_violations": 0,
+      "expected_provenance_rows": 1748,
+      "narrator_count": 92,
+      "passed": true,
+      "policy": "exact_direct",
+      "provenance_violations": 0,
+      "raw_field_count": 19
+    },
+    {
+      "actual_provenance_rows": 3401,
+      "direct_copy_violations": 0,
+      "expected_provenance_rows": 3401,
+      "narrator_count": 179,
+      "passed": true,
+      "policy": "structured_context",
+      "provenance_violations": 0,
+      "raw_field_count": 19
+    }
+  ],
+  "directory_differences": [],
+  "raw_source_sha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545",
+  "run_a": "generated/v2/run1",
+  "run_b": "generated/v2/run2",
+  "schema_version": 1
+}

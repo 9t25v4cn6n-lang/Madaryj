@@ -1,0 +1,28 @@
+teacher_ar_sanad_id,teacher_name,student_ar_sanad_id,student_name,occurrence_count,slides,relationship_ids,categories,evidence,ar_sanad_edge_status
+40,معمر بن راشد,44,عبد الرزاق بن همام بن نافع,1,9,R0057,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+40,معمر بن راشد,179,عبد الله بن المبارك بن واضح,1,9,R0058,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+104,محمد بن مسلم بن تدرس,67,هشام بن أبي عبد الله : سنبر,1,36,R0238,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+104,محمد بن مسلم بن تدرس,434,سفيان بن سعيد بن مسروق,1,36,R0230,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+104,محمد بن مسلم بن تدرس,1134,زهير بن معاوية بن حديج بن الرحيل بن زهير بن خيثمة,1,36,R0241,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+104,محمد بن مسلم بن تدرس,1408,الليث بن سعد بن عبد الرحمن,1,36,R0242,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+104,محمد بن مسلم بن تدرس,3901,معقل بن عبيد الله,1,36,R0232,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,85,حماد بن أسامة بن زيد,1,19,R0133,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,147,وكيع بن الجراح بن مليح,1,19,R0138,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,192,سفيان بن عيينة بن أبي عمران : ميمون,1,19,R0130,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,198,يحيى بن سعيد بن فروخ,1,19,R0129,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,434,سفيان بن سعيد بن مسروق,1,19,R0135,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,663,حماد بن زيد بن درهم,1,19,R0136,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+173,هشام بن عروة بن الزبير بن العوام,818,عبد الله بن نمير,1,19,R0140,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+391,ثابت بن أسلم,663,حماد بن زيد بن درهم,1,25,R0175,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+536,سعيد بن جبير بن هشام,1603,حبيب بن أبي ثابت : قيس بن دينار ، ويقال : قيس بن هند ويقال : هند,1,32,R0218,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+536,سعيد بن جبير بن هشام,2591,جعفر بن إياس ، وهو : ابن أبي وحشية,1,32,R0210,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+565,أيوب بن أبي تميمة : كيسان,663,حماد بن زيد بن درهم,1,3,R0005,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,565,أيوب بن أبي تميمة : كيسان,1,14,R0096,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,664,مالك بن أنس بن مالك بن أبي عامر بن عمرو بن الحارث بن غيمان بن خثيل بن عمرو بن الحارث,1,14,R0090,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,1408,الليث بن سعد بن عبد الرحمن,1,14,R0097,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,3847,جويرية بن أسماء بن عبيد بن مخارق ، ويقال : مخراق,1,14,R0089,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+713,نافع,4684,الضحاك بن عثمان بن عبد الله بن خالد بن حزام,1,14,R0100,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1167,القاسم بن محمد بن أبي بكر الصديق,6329,أفلح بن حميد بن نافع,1,18,R0116,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+1408,الليث بن سعد بن عبد الرحمن,54,قتيبة بن سعيد بن جميل بن طريف بن عبد الله ، ويقال : اسمه يحيى ، وقيل : علي,1,14,R0101,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+3472,أبو زرعة بن عمرو بن جرير بن عبد الله ، قيل : اسمه هرم ، وقيل : عمرو ، وقيل : عبد الله ، وقيل : عبد الرحمن ، وقيل : جرير,6593,عمارة بن القعقاع بن شبرمة,1,11,R0072,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions
+14419,همام بن منبه بن كامل بن سيج,40,معمر بن راشد,1,3,R0013,chain_edge,Explicit SmartArt parent-child edge,confirmed_both_directions

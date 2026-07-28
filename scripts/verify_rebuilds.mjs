@@ -9,7 +9,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const runA = path.resolve(ROOT, process.argv[2] || "generated/run1");
 const runB = path.resolve(ROOT, process.argv[3] || "generated/run2");
 const rawPath = path.join(ROOT, "data/raw/ar_sanad/Narrators data.csv");
-const outputPath = path.join(ROOT, "generated/reproducibility_report.json");
+const outputPath = process.argv[4]
+  ? path.resolve(ROOT, process.argv[4])
+  : path.join(path.dirname(runA), "reproducibility_report.json");
 
 const filesA = await describeDirectory(runA);
 const filesB = await describeDirectory(runB);
@@ -26,10 +28,10 @@ const directoryDifferences = relativeFiles
 const rawRows = parseCsv(await fs.readFile(rawPath, "utf8"));
 const rawHeader = rawRows[0];
 const rawById = new Map(rowsToObjects(rawRows).map((row) => [row.id, row]));
-const policies = [
-  "strict_direct",
-  "historical_conservative_reimplementation",
-];
+const runManifest = JSON.parse(
+  await fs.readFile(path.join(runA, "manifest.json"), "utf8"),
+);
+const policies = runManifest.policies.map((policy) => policy.policy);
 const directCopyChecks = [];
 
 for (const policy of policies) {

@@ -1,0 +1,164 @@
+{
+  "domain_generation_statement": "No biographical value is generated. Narrator fields in narrators.csv and field_provenance.csv are direct copies from the pinned raw CSV. Matching uses deterministic name, nasab, kunia, and non-circular neighbour checks. Matching statuses, evidence, counts, hashes, and aggregation columns are deterministic transformation metadata.",
+  "historical_comparison_file": "historical_comparison.json",
+  "inputs": {
+    "corrections": {
+      "bytes": 9364,
+      "file": "data/input/source_corrections.csv",
+      "sha256": "bd11c927c3db1ebc67d16ae5444a07bd71187f111fe332d8fad1d49455ba29f9"
+    },
+    "freezeManifest": {
+      "bytes": 3026,
+      "file": "data/input/freeze_manifest.json",
+      "sha256": "3234b10aa844a8da8330d85be9937cb6fa74b6aa62b99cfd8774a8bf30aa7e04"
+    },
+    "historicalNarrators": {
+      "bytes": 56649,
+      "file": "data/reference/historical/pilot_narrators.csv",
+      "sha256": "0c9bcb5edbd05364ef9bdd17d632d48b2569efa0d1792d6ff7de73ce560404fc"
+    },
+    "historicalRelationships": {
+      "bytes": 45476,
+      "file": "data/reference/historical/pilot_relationships.csv",
+      "sha256": "fdb931a337b240433c2338e2b9866285033a67fd7f1586ccc43b346f4870ea94"
+    },
+    "occurrences": {
+      "bytes": 151514,
+      "file": "data/input/ppt_occurrences.csv",
+      "sha256": "873472c8e227174fa7b67eb936a58eb4d77d6051bfab8d69813e3349c2b55653"
+    },
+    "raw": {
+      "bytes": 8644569,
+      "file": "data/raw/ar_sanad/Narrators data.csv",
+      "sha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545"
+    },
+    "rawManifest": {
+      "bytes": 707,
+      "file": "data/raw/ar_sanad/source_manifest.json",
+      "sha256": "9c05d6cd2650e6dc405e6cd1fa2c51d8ac09867e700af36a9a6b1bdc4c3f7e01"
+    },
+    "relationships": {
+      "bytes": 114698,
+      "file": "data/input/ppt_relationships.csv",
+      "sha256": "cb5a4134aa99137d25b939983e6427e41f7e12bdff9441cdf14f258f4cc5dbe4"
+    }
+  },
+  "pipeline_version": "2.0.0",
+  "policies": [
+    {
+      "description": "Raw PowerPoint names only; unique exact match to a repository canonical name or recorded naming after non-lexical cleanup; no token-count exclusion.",
+      "files": [
+        {
+          "bytes": 449647,
+          "file": "field_provenance.csv",
+          "sha256": "4057e70d3d1f9de08214d68e9062139b1a100fa2439d89fd670338b698cb49c6"
+        },
+        {
+          "bytes": 248311,
+          "file": "narrators.csv",
+          "sha256": "5b5af3a03a5390b4125dc5beb20983bf54df797fc0251a3322964ee538a2c97a"
+        },
+        {
+          "bytes": 258700,
+          "file": "occurrence_matches.csv",
+          "sha256": "fd1f0ac1fee4f6596d2b8026bec1d863e8c41a409a38e6c44162321bd15966bf"
+        },
+        {
+          "bytes": 5349,
+          "file": "relationships_confirmed.csv",
+          "sha256": "68222b2e38548ba3d3702016804365d6037d0d9d26753a0fe66fc05c657ed51c"
+        },
+        {
+          "bytes": 5349,
+          "file": "relationships.csv",
+          "sha256": "68222b2e38548ba3d3702016804365d6037d0d9d26753a0fe66fc05c657ed51c"
+        },
+        {
+          "bytes": 584,
+          "file": "summary.json",
+          "sha256": "d250a11e7981a68d0abb00674307266c24be3a716087a5facd4e4c6294ab2be2"
+        }
+      ],
+      "independently_resolved_narrators": 92,
+      "neighbour_only_narrators": 0,
+      "occurrence_count": 544,
+      "policy": "exact_direct",
+      "selected_narrators": 92,
+      "selected_occurrences": 140,
+      "selected_relationship_pairs": 27,
+      "source_confirmed_relationship_pairs": 27,
+      "source_name_column": "Raw_Name",
+      "status_counts": {
+        "exact_ambiguous": 148,
+        "exact_unique": 140,
+        "no_exact_match": 256
+      }
+    },
+    {
+      "corrections_used": 37,
+      "description": "Name variants plus deterministic nasab and kunia corroboration, followed by a one-pass teacher/student tie-breaker using only independently resolved neighbours; no token-count exclusion. URL-evidenced source corrections are permitted and recorded.",
+      "files": [
+        {
+          "bytes": 817478,
+          "file": "field_provenance.csv",
+          "sha256": "2d4bd2798fb796c98982910cd57ac9e6aaf267ccea38b72569e771363291ef3a"
+        },
+        {
+          "bytes": 441328,
+          "file": "narrators.csv",
+          "sha256": "3ee441e48db2ba1a27d7cc279a2ee962e363154e4c79de1da88313a9e82b38ce"
+        },
+        {
+          "bytes": 442398,
+          "file": "occurrence_matches.csv",
+          "sha256": "ce470c9827daa54fab2facbed1a1aac2d58a04a0b93e06ec785c978f0214290a"
+        },
+        {
+          "bytes": 13858,
+          "file": "relationships_confirmed.csv",
+          "sha256": "329cec0edbe23092aa4b5396690350ac32df0064a97ffd3b16c6251d03329e27"
+        },
+        {
+          "bytes": 14027,
+          "file": "relationships.csv",
+          "sha256": "6d667488e829a3f29981f7b4a71c2bf19fa56359539ad4662a4ad8a6e10a472a"
+        },
+        {
+          "bytes": 1013,
+          "file": "summary.json",
+          "sha256": "a9c0ead7336e6a2fc7ddbea7ef661594dee2cf26ed040b5642e03006a168f0e4"
+        }
+      ],
+      "independently_resolved_narrators": 167,
+      "method_counts": {
+        "exact": 151,
+        "neighbour_tiebreak": 24,
+        "structured_fields": 169
+      },
+      "neighbour_only_narrators": 12,
+      "occurrence_count": 544,
+      "policy": "structured_context",
+      "selected_narrators": 179,
+      "selected_occurrences": 344,
+      "selected_relationship_pairs": 66,
+      "source_confirmed_relationship_pairs": 65,
+      "source_name_column": "Raw_Name; verified URL-evidenced corrections where available",
+      "status_counts": {
+        "exact_ambiguous": 134,
+        "exact_unique": 151,
+        "name_subset_unresolved": 55,
+        "neighbour_resolved": 24,
+        "no_name_candidate": 6,
+        "structured_fields_ambiguous": 5,
+        "structured_fields_unique": 169
+      }
+    }
+  ],
+  "schema_version": 1,
+  "script": {
+    "file": "scripts/rebuild_narrator_data.mjs",
+    "sha256": "d076158aa16c3c5c6c972704749e435a7c17eb0711022215ba958b468fd3c976"
+  },
+  "source_commit": "ddde1960dd4af1e50ecbe36ff5b92dee0c48bcf4",
+  "source_repository": "https://github.com/somaia02/Narrator-Disambiguation"
+}

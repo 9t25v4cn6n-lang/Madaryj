@@ -2,21 +2,42 @@
 
 ## Decision
 
-Use `generated/run1/strict_direct/` as the clean candidate data layer for the next product stage. Do not use the historical 135-person workbook as a canonical input, and do not regenerate the quiz yet.
+Use `generated/v2/run1/structured_context/` as the regenerated candidate data layer, with its evidence tiers preserved. It contains 179 narrator profiles:
 
-The strict rebuild starts with the already-audited PowerPoint occurrence extraction and rematches it against a pinned copy of the upstream AR-Sanad narrator table. It accepts only a unique exact match for a source name that contains at least three tokens. It does not use corrections, token-subset matching, relationship-network matching, fuzzy matching, AI selection, or historical selected IDs.
+- 167 Tier A profiles independently resolved by exact name or name plus nasab/kunia;
+- 12 Tier B profiles supported only by the teacher/student tie-breaker and therefore kept visibly reviewable;
+- 134 of the historical 135 profiles recovered;
+- 45 profiles not present in the historical 135.
 
-This gives:
+The script starts from the frozen PowerPoint extraction and pinned raw AR-Sanad CSV every time. It does not edit the historical workbook or use its chosen IDs to make matches.
 
-- 544 verified PowerPoint-derived occurrences considered;
-- 118 uniquely matched occurrences;
-- 83 unique narrator profiles;
-- 16 PowerPoint relationship pairs for which both endpoint occurrences matched strictly;
-- 16 of those 16 relationship pairs confirmed in both directions by the raw AR-Sanad edge fields;
-- 1,577 copied raw field values (83 narrators × 19 source columns);
-- zero direct-copy verification failures.
+## Matching policy
 
-This is smaller than the old 135-person set by design. It is the subset that the current evidence can regenerate without identity inference.
+1. Compare the PowerPoint name with raw canonical names and recorded name variants.
+2. If the name alone is ambiguous, use nasab and kunia phrases present in the PowerPoint expression to select a unique best candidate.
+3. For remaining ambiguity, make one non-circular teacher/student pass. An anchor must already have been resolved independently by step 1 or 2; a neighbour-resolved result can never become another anchor.
+4. A one-word ambiguous name needs two independently resolved, source-confirmed neighbour edges. One edge is not enough.
+5. Retain unresolved cases rather than force a choice.
+
+There is no minimum token-count rule. A lineage-boundary guard rejects a candidate contained only as the father or ancestor inside a longer name. Only correction-register rows marked `Confirmed against source page` and carrying a URL can replace a PowerPoint spelling, and that URL remains in the occurrence audit.
+
+## Data generation boundary
+
+No biographical value is AI-generated. Every one of the 19 `source_` fields in `narrators.csv` is copied character-for-character from the pinned raw CSV. The verifier checked all 3,401 copied field values for the 179 selected profiles and found zero differences and zero provenance violations.
+
+The pipeline does generate transformation metadata: candidate IDs, matching method/status, evidence phrases, evidence tier, source row and hashes, occurrence/slide aggregation, relationship checks, and manifests. Those values describe how source records were selected; they are not biographical source facts.
+
+## Results
+
+- 544 PowerPoint occurrences considered.
+- 344 occurrences selected: 151 exact, 169 by structured nasab/kunia evidence, and 24 by teacher/student tie-breaker.
+- 179 unique narrator profiles.
+- 66 rebuilt relationship pairs, 65 confirmed in both directions by the pinned raw AR-Sanad edge fields.
+- 37 selected occurrences use a URL-evidenced correction.
+- 134/135 historical profiles recovered. The only missing historical profile is AR-Sanad ID 1789, أبو حصين عثمان بن عاصم.
+- Zero direct-field differences for the 134 shared historical IDs.
+
+The historical 135 is comparison evidence only. It neither seeds nor changes the new matcher.
 
 ## Source pin
 
@@ -25,65 +46,26 @@ This is smaller than the old 135-person set by design. It is the subset that the
 - Upstream path: `Narrators data.csv`
 - Local path: `data/raw/ar_sanad/Narrators data.csv`
 - SHA-256: `d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545`
-- Rows: 18,298 narrator records plus the header
+- Rows: 18,298 narrator records plus the header.
 
-Earlier project material called the file `AR-Sanad Narrators data.csv`. The upstream Git history shows `Narrators data.csv` under that name from the initial commit. There is no present evidence that the earlier filename referred to different bytes, so it is recorded as an unproven local rename.
+## Reproducibility
 
-## What is source data and what is transformation metadata
+Two full runs were written to `generated/v2/run1` and `generated/v2/run2`. All 14 generated files are byte-identical. `generated/v2/reproducibility_report.json` records `all_checks_passed: true`.
 
-In each generated `narrators.csv`, every column beginning `source_` is copied character-for-character from the pinned raw CSV. The verifier checks all 19 fields for every selected narrator.
-
-Generated transformation metadata is limited to:
-
-- matching status and method;
-- source row, commit, and hashes;
-- PowerPoint occurrence IDs, slide numbers, and aggregated source-name expressions;
-- counts and deterministic relationship status;
-- output manifests and verification results.
-
-No key-fact prose, narrator identity, biography, date, grade, relationship, or other domain assertion is AI-generated. No wrapper sentences are stored in the clean data layer.
-
-## Why the old 135 is not the rebuilt answer
-
-The second policy, `historical_conservative_reimplementation`, is diagnostic only. It reimplements the documented outline of the old policy (corrected names, exact match, then conservative token-subset matching), but the original matcher is missing.
-
-Its result is 160 narrators, of which 125 overlap the historical 135. Ten historical IDs are absent and 35 new IDs appear. For the 125 shared IDs, every compared biographical field is identical to the currently pinned raw source (zero field differences).
-
-That tells us two different things:
-
-1. The historical profile facts for the shared IDs are strongly supported as direct source copies.
-2. The historical selection boundary is not independently reproducible from the available documentation. We should not force the new script to return 135 merely to match the old count.
-
-The historical workbook also has 159 confirmed relationship pairs, while this occurrence-by-occurrence rematch yields far fewer. The old relationship set appears to have benefited from broader identity propagation or matching decisions that are not present in the surviving code. Those relationships remain historical evidence, not clean regenerated data.
-
-## Reproducibility result
-
-The pipeline was run twice into separate empty logical output trees (`generated/run1` and `generated/run2`). Fourteen output files were compared. They are byte-identical.
-
-`generated/reproducibility_report.json` also verifies:
-
-- both directories have identical file hashes;
-- all 1,577 strict-policy source fields equal the pinned raw CSV values;
-- all 3,040 diagnostic-policy source fields equal the pinned raw CSV values;
-- every field-provenance row identifies `direct_copy` and the exact raw source column;
-- no direct-copy or provenance violation was found.
-
-## Commands
-
-Run the complete two-run verification:
+Run both rebuilds and verify them:
 
 ```sh
 npm run rebuild:verify
 ```
 
-Run a single rebuild:
+Regenerate the review workbook from the verified run:
 
 ```sh
-node scripts/rebuild_narrator_data.mjs --output generated/run1
+npm run review:structured
 ```
 
-The frozen PowerPoint inputs were exported with `scripts/freeze_verified_inputs.mjs` from the audited workbook. That script intentionally exports only PowerPoint-derived fields; prior selected narrator IDs and matching results are not exported into the rebuild input. Re-freezing requires `@oai/artifact-tool` and should happen only if the audited extraction workbook changes.
+The workbook is `outputs/structured_context_review/Structured_Context_Review.xlsx`. It includes the matched profiles, historical comparison, the 45 new profiles, occurrence-level matching audit, and methodology.
 
-## Recommended next step
+## Critical recommendation
 
-Review the 83 strict-direct narrators as a learning-scope sanity check, without changing any IDs. If that scope is acceptable, make it the canonical product dataset and build quiz/card renderers from its `source_` columns. If it is too narrow, add narrators only through a separate, source-evidenced override register; do not loosen the canonical matcher or silently restore the old 135.
+Use Tier A as the default quiz data layer. Review the 12 Tier B profiles before including them in assessed quiz content. Teacher/student evidence is useful corroboration, but it is weaker than identity evidence and raw graph links can contain noise. Do not reduce the result back to 135 merely to preserve a historical count, and do not accept all 179 as equally strong.

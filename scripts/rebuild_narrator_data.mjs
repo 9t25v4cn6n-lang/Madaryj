@@ -6,7 +6,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const PIPELINE_VERSION = "1.0.0";
+const PIPELINE_VERSION = "2.0.0";
 const SOURCE_COMMIT = "ddde1960dd4af1e50ecbe36ff5b92dee0c48bcf4";
 
 const args = parseArgs(process.argv.slice(2));
@@ -17,6 +17,7 @@ const paths = {
   rawManifest: path.join(ROOT, "data/raw/ar_sanad/source_manifest.json"),
   occurrences: path.join(ROOT, "data/input/ppt_occurrences.csv"),
   relationships: path.join(ROOT, "data/input/ppt_relationships.csv"),
+  corrections: path.join(ROOT, "data/input/source_corrections.csv"),
   freezeManifest: path.join(ROOT, "data/input/freeze_manifest.json"),
   historicalNarrators: path.join(
     ROOT,
@@ -43,6 +44,9 @@ const occurrences = rowsToObjects(
 const relationships = rowsToObjects(
   parseCsv(inputBytes.relationships.toString("utf8")),
 );
+const corrections = rowsToObjects(
+  parseCsv(inputBytes.corrections.toString("utf8")),
+);
 const historicalNarrators = rowsToObjects(
   parseCsv(inputBytes.historicalNarrators.toString("utf8")),
 );
@@ -55,44 +59,54 @@ assert(occurrences.length === 544, "Expected 544 verified PPT occurrences");
 assert(relationships.length === 537, "Expected 537 verified PPT relationships");
 
 const profiles = sourceRecords.map((record, index) => prepareProfile(record, index + 2));
+const verifiedCorrections = new Map(
+  corrections
+    .filter(
+      (row) =>
+        /^https?:\/\//.test(row.Source_URL) &&
+        row.Status === "Confirmed against source page",
+    )
+    .map((row) => [
+      `${row.Raw_PowerPoint_Name}::${row.Corrected_Source_Name}`,
+      row.Source_URL,
+    ]),
+);
 const policies = [
   {
-    name: "strict_direct",
+    name: "exact_direct",
     sourceNameColumn: "Raw_Name",
     normalize: normalizeStrict,
-    minTokens: 3,
-    excludeBareKunya: true,
     allowTokenSubset: false,
     description:
-      "Raw PowerPoint names only; at least three tokens; unique exact match to a repository canonical name or recorded naming after non-lexical cleanup only.",
+      "Raw PowerPoint names only; unique exact match to a repository canonical name or recorded naming after non-lexical cleanup; no token-count exclusion.",
   },
   {
-    name: "historical_conservative_reimplementation",
-    sourceNameColumn: "Corrected_Source_Name",
+    name: "structured_context",
+    matcher: "structured_context",
     normalize: normalizeSearch,
-    minTokens: 2,
-    excludeBareKunya: true,
-    allowTokenSubset: true,
     description:
-      "Documented corrected source name; unique exact match first, otherwise a unique most-specific contiguous token-subset match; one-word and bare two-word kunyahs excluded.",
+      "Name variants plus deterministic nasab and kunia corroboration, followed by a one-pass teacher/student tie-breaker using only independently resolved neighbours; no token-count exclusion. URL-evidenced source corrections are permitted and recorded.",
   },
 ];
 
 await fs.mkdir(outputRoot, { recursive: true });
 const policyResults = [];
 for (const policy of policies) {
-  const result = buildPolicy(policy, profiles, occurrences, relationships);
+  const result = buildPolicy(
+    policy,
+    profiles,
+    occurrences,
+    relationships,
+    verifiedCorrections,
+  );
   const policyDir = path.join(outputRoot, policy.name);
   await fs.mkdir(policyDir, { recursive: true });
   const written = await writePolicyFiles(policyDir, result, sourceHeader);
   policyResults.push({ ...result.summary, files: written });
 }
 
-const historicalResult = policyResults.find(
-  (result) => result.policy === "historical_conservative_reimplementation",
-);
 const comparison = compareWithHistorical(
-  path.join(outputRoot, "historical_conservative_reimplementation"),
+  path.join(outputRoot, "structured_context"),
   historicalNarrators,
   historicalRelationships,
 );
@@ -126,7 +140,7 @@ const manifest = {
   policies: policyResults,
   historical_comparison_file: "historical_comparison.json",
   domain_generation_statement:
-    "No biographical value is generated. Narrator fields in narrators.csv and field_provenance.csv are direct copies from the pinned raw CSV. Matching statuses, counts, hashes, and aggregation columns are deterministic transformation metadata.",
+    "No biographical value is generated. Narrator fields in narrators.csv and field_provenance.csv are direct copies from the pinned raw CSV. Matching uses deterministic name, nasab, kunia, and non-circular neighbour checks. Matching statuses, evidence, counts, hashes, and aggregation columns are deterministic transformation metadata.",
 };
 await fs.writeFile(
   path.join(outputRoot, "manifest.json"),
@@ -142,13 +156,33 @@ console.log(
   }),
 );
 
-function buildPolicy(policy, allProfiles, allOccurrences, allRelationships) {
+function buildPolicy(
+  policy,
+  allProfiles,
+  allOccurrences,
+  allRelationships,
+  verifiedCorrections,
+) {
+  if (policy.matcher === "structured_context") {
+    return buildStructuredPolicy(
+      policy,
+      allProfiles,
+      allOccurrences,
+      allRelationships,
+      verifiedCorrections,
+    );
+  }
   const exactIndex = buildExactIndex(allProfiles, policy.normalize);
   const matchRows = allOccurrences.map((occurrence) =>
     matchOccurrence(occurrence, policy, allProfiles, exactIndex),
   );
   const selected = matchRows.filter((row) => row.selected_ar_sanad_id !== "");
   const selectedIds = new Set(selected.map((row) => row.selected_ar_sanad_id));
+  const independentlyResolvedIds = new Set(
+    selected
+      .filter((row) => ["exact", "structured_fields"].includes(row.match_method))
+      .map((row) => row.selected_ar_sanad_id),
+  );
   const selectedProfiles = allProfiles.filter((profile) => selectedIds.has(profile.id));
   const occurrenceByNode = new Map();
   for (const row of matchRows) {
@@ -166,6 +200,8 @@ function buildPolicy(policy, allProfiles, allOccurrences, allRelationships) {
     occurrence_count: matchRows.length,
     selected_occurrences: selected.length,
     selected_narrators: selectedProfiles.length,
+    independently_resolved_narrators: independentlyResolvedIds.size,
+    neighbour_only_narrators: selectedIds.size - independentlyResolvedIds.size,
     selected_relationship_pairs: relationshipResult.grouped.length,
     source_confirmed_relationship_pairs: relationshipResult.confirmed.length,
     status_counts: countBy(matchRows, "match_status"),
@@ -184,7 +220,6 @@ function buildPolicy(policy, allProfiles, allOccurrences, allRelationships) {
 function matchOccurrence(occurrence, policy, allProfiles, exactIndex) {
   const sourceName = occurrence[policy.sourceNameColumn] || "";
   const normalized = policy.normalize(sourceName);
-  const tokens = tokenizeNormalized(normalized);
   const base = {
     occurrence_id: occurrence.Occurrence_ID,
     occurrence_key: occurrence.Occurrence_Key,
@@ -198,11 +233,9 @@ function matchOccurrence(occurrence, policy, allProfiles, exactIndex) {
     normalized_match_key: normalized,
     path: occurrence.Path,
     node_id: occurrence.Node_ID,
+    correction_used: "No",
+    correction_evidence_url: "",
   };
-
-  if (!isEligible(tokens, policy)) {
-    return finishMatch(base, "ineligible_not_full_name", "", [], "");
-  }
 
   const exactCandidates = exactIndex.get(normalized) || [];
   if (exactCandidates.length === 1) {
@@ -224,34 +257,7 @@ function matchOccurrence(occurrence, policy, allProfiles, exactIndex) {
     );
   }
 
-  if (!policy.allowTokenSubset) {
-    return finishMatch(base, "no_exact_match", "", [], "");
-  }
-
-  const subsetCandidates = findMostSpecificSubsetCandidates(
-    normalized,
-    allProfiles,
-    policy.normalize,
-  );
-  if (subsetCandidates.length === 1) {
-    return finishMatch(
-      base,
-      "token_subset_unique",
-      "token_subset",
-      subsetCandidates.map((candidate) => candidate.profile),
-      subsetCandidates[0].variant,
-    );
-  }
-  if (subsetCandidates.length > 1) {
-    return finishMatch(
-      base,
-      "token_subset_ambiguous",
-      "token_subset",
-      subsetCandidates.map((candidate) => candidate.profile),
-      subsetCandidates.map((candidate) => candidate.variant).join(" | "),
-    );
-  }
-  return finishMatch(base, "no_match", "", [], "");
+  return finishMatch(base, "no_exact_match", "", [], "");
 }
 
 function finishMatch(base, status, method, candidates, matchedVariant) {
@@ -265,8 +271,405 @@ function finishMatch(base, status, method, candidates, matchedVariant) {
     selected_ar_sanad_id: selected?.id || "",
     canonical_full_name: selected?.record.name || "",
     matched_variant: matchedVariant,
+    matched_name_evidence: matchedVariant,
+    matched_nasab_evidence: "",
+    matched_kunia_evidence: "",
+    neighbour_evidence: "",
     source_row_number: selected ? String(selected.rowNumber) : "",
   };
+}
+
+function buildStructuredPolicy(
+  policy,
+  allProfiles,
+  allOccurrences,
+  allRelationships,
+  verifiedCorrections,
+) {
+  const initial = allOccurrences.map((occurrence) =>
+    initialStructuredMatch(
+      occurrence,
+      policy,
+      allProfiles,
+      verifiedCorrections,
+    ),
+  );
+  const rowByNode = new Map(
+    initial.map(({ row }) => [`${row.slide}::${row.node_id}`, row]),
+  );
+  const candidateByOccurrence = new Map(
+    initial.map(({ row, candidates }) => [row.occurrence_id, candidates]),
+  );
+  const neighbourLinks = buildNeighbourLinks(allRelationships);
+  const anchors = new Map(
+    initial
+      .filter(
+        ({ row }) =>
+          row.selected_ar_sanad_id &&
+          ["exact", "structured_fields"].includes(row.match_method),
+      )
+      .map(({ row }) => [`${row.slide}::${row.node_id}`, row]),
+  );
+
+  for (const { row } of initial) {
+    if (row.selected_ar_sanad_id) continue;
+    const candidates = candidateByOccurrence.get(row.occurrence_id) || [];
+    if (!candidates.length) continue;
+    const links = neighbourLinks.get(`${row.slide}::${row.node_id}`) || [];
+    const scored = candidates.map((candidate) => {
+      const evidence = [];
+      for (const link of links) {
+        const anchor = anchors.get(link.neighbourKey);
+        if (!anchor) continue;
+        const anchorProfile = allProfiles.find(
+          (profile) => profile.id === anchor.selected_ar_sanad_id,
+        );
+        if (!anchorProfile) continue;
+        const status =
+          link.role === "teacher"
+            ? edgeStatus(candidate.profile, anchorProfile)
+            : edgeStatus(anchorProfile, candidate.profile);
+        if (status === "confirmed_both_directions") {
+          evidence.push(
+            `${link.relationshipId}:${link.role}->${anchor.occurrence_id}[AR ${anchor.selected_ar_sanad_id}]`,
+          );
+        }
+      }
+      return { ...candidate, neighbourScore: evidence.length, neighbourEvidence: evidence };
+    });
+    const bestScore = Math.max(...scored.map((candidate) => candidate.neighbourScore));
+    const winners = scored.filter(
+      (candidate) => candidate.neighbourScore === bestScore && bestScore > 0,
+    );
+    if (winners.length !== 1) continue;
+    const winner = winners[0];
+    if (winner.nameTokenCount === 1 && winner.neighbourScore < 2) continue;
+    Object.assign(
+      row,
+      selectedFields(
+        winner,
+        "neighbour_resolved",
+        "neighbour_tiebreak",
+        candidates,
+      ),
+      {
+        neighbour_evidence: winner.neighbourEvidence.join(" | "),
+      },
+    );
+  }
+
+  const matchRows = initial.map(({ row }) => row);
+  const selected = matchRows.filter((row) => row.selected_ar_sanad_id !== "");
+  const selectedIds = new Set(selected.map((row) => row.selected_ar_sanad_id));
+  const independentlyResolvedIds = new Set(
+    selected
+      .filter((row) => ["exact", "structured_fields"].includes(row.match_method))
+      .map((row) => row.selected_ar_sanad_id),
+  );
+  const selectedProfiles = allProfiles.filter((profile) => selectedIds.has(profile.id));
+  const relationshipResult = mapRelationships(
+    allRelationships,
+    rowByNode,
+    allProfiles,
+  );
+  const summary = {
+    policy: policy.name,
+    description: policy.description,
+    source_name_column: "Raw_Name; verified URL-evidenced corrections where available",
+    occurrence_count: matchRows.length,
+    selected_occurrences: selected.length,
+    selected_narrators: selectedProfiles.length,
+    independently_resolved_narrators: independentlyResolvedIds.size,
+    neighbour_only_narrators: selectedIds.size - independentlyResolvedIds.size,
+    selected_relationship_pairs: relationshipResult.grouped.length,
+    source_confirmed_relationship_pairs: relationshipResult.confirmed.length,
+    corrections_used: selected.filter((row) => row.correction_used === "Yes").length,
+    status_counts: countBy(matchRows, "match_status"),
+    method_counts: countBy(selected, "match_method"),
+  };
+  return {
+    policy,
+    summary,
+    matchRows,
+    selectedProfiles,
+    selectedOccurrences: selected,
+    relationshipRows: relationshipResult.grouped,
+    confirmedRelationshipRows: relationshipResult.confirmed,
+  };
+}
+
+function initialStructuredMatch(
+  occurrence,
+  policy,
+  allProfiles,
+  verifiedCorrections,
+) {
+  const correctionKey = `${occurrence.Raw_Name}::${occurrence.Corrected_Source_Name}`;
+  const correctionUrl = verifiedCorrections.get(correctionKey) || "";
+  const correctionUsed =
+    occurrence.Correction_Applied === "Yes" && correctionUrl !== "";
+  const sourceName = correctionUsed
+    ? occurrence.Corrected_Source_Name
+    : occurrence.Raw_Name;
+  const normalized = policy.normalize(sourceName);
+  const base = {
+    occurrence_id: occurrence.Occurrence_ID,
+    occurrence_key: occurrence.Occurrence_Key,
+    source_type: occurrence.Source_Type,
+    slide: occurrence.Slide,
+    role: occurrence.Role,
+    raw_name: occurrence.Raw_Name,
+    corrected_source_name: occurrence.Corrected_Source_Name,
+    correction_applied: occurrence.Correction_Applied,
+    policy_source_name: sourceName,
+    normalized_match_key: normalized,
+    path: occurrence.Path,
+    node_id: occurrence.Node_ID,
+    correction_used: correctionUsed ? "Yes" : "No",
+    correction_evidence_url: correctionUrl,
+  };
+  const candidates = evaluateStructuredCandidates(
+    normalized,
+    allProfiles,
+    policy.normalize,
+  );
+  const exact = candidates.filter((candidate) => candidate.exactName);
+  if (exact.length === 1) {
+    return {
+      row: { ...base, ...selectedFields(exact[0], "exact_unique", "exact", exact) },
+      candidates: exact,
+    };
+  }
+  if (exact.length > 1) {
+    const bestQualifierScore = Math.max(
+      ...exact.map((candidate) => candidate.qualifierTokenScore),
+    );
+    const qualifierBest = exact.filter(
+      (candidate) => candidate.qualifierTokenScore === bestQualifierScore,
+    );
+    if (bestQualifierScore > 0 && qualifierBest.length === 1) {
+      return {
+        row: {
+          ...base,
+          ...selectedFields(
+            qualifierBest[0],
+            "exact_plus_structured_fields_unique",
+            "structured_fields",
+            exact,
+          ),
+        },
+        candidates: exact,
+      };
+    }
+    return {
+      row: { ...base, ...unselectedFields("exact_ambiguous", "exact", exact) },
+      candidates: exact,
+    };
+  }
+  if (!candidates.length) {
+    return {
+      row: { ...base, ...unselectedFields("no_name_candidate", "", []) },
+      candidates: [],
+    };
+  }
+
+  const bestNameLength = Math.max(
+    ...candidates.map((candidate) => candidate.nameTokenCount),
+  );
+  const nameBest = candidates.filter(
+    (candidate) => candidate.nameTokenCount === bestNameLength,
+  );
+  const bestQualifierScore = Math.max(
+    ...nameBest.map((candidate) => candidate.qualifierTokenScore),
+  );
+  const qualifierBest = nameBest.filter(
+    (candidate) => candidate.qualifierTokenScore === bestQualifierScore,
+  );
+  if (bestQualifierScore > 0 && qualifierBest.length === 1) {
+    return {
+      row: {
+        ...base,
+        ...selectedFields(
+          qualifierBest[0],
+          "structured_fields_unique",
+          "structured_fields",
+          nameBest,
+        ),
+      },
+      candidates: qualifierBest,
+    };
+  }
+  const status =
+    bestQualifierScore > 0
+      ? "structured_fields_ambiguous"
+      : "name_subset_unresolved";
+  return {
+    row: { ...base, ...unselectedFields(status, "structured_fields", qualifierBest) },
+    candidates: qualifierBest,
+  };
+}
+
+function evaluateStructuredCandidates(query, allProfiles, normalize) {
+  const queryTokens = tokenizeNormalized(query);
+  const candidates = [];
+  for (const profile of allProfiles) {
+    let best = null;
+    for (const rawVariant of profile.variants) {
+      const variant = normalize(rawVariant);
+      const variantTokens = tokenizeNormalized(variant);
+      const exactName = variant === query;
+      const queryStart = indexOfSequence(queryTokens, variantTokens);
+      const variantStart = indexOfSequence(variantTokens, queryTokens);
+      const startsInsideLineage =
+        queryStart > 0 &&
+        queryTokens
+          .slice(0, queryStart)
+          .some((token) => ["بن", "ابن", "بنت"].includes(token));
+      const contained =
+        exactName ||
+        (queryStart >= 0 && !startsInsideLineage) ||
+        variantStart >= 0;
+      if (!contained || !variantTokens.length) continue;
+      const evidence = {
+        profile,
+        variant,
+        exactName,
+        canonicalVariant: variant === normalize(profile.record.name),
+        nameTokenCount: Math.min(queryTokens.length, variantTokens.length),
+      };
+      if (!best || compareNameEvidence(evidence, best) > 0) best = evidence;
+    }
+    if (!best) continue;
+    const nasabMatches = matchingFieldPhrases(
+      queryTokens,
+      fieldPhrases(profile.record.nasab, normalize),
+      tokenizeNormalized(best.variant),
+    );
+    const kuniaMatches = matchingFieldPhrases(
+      queryTokens,
+      fieldPhrases(profile.record.kunia, normalize),
+      tokenizeNormalized(best.variant),
+    );
+    candidates.push({
+      ...best,
+      nasabMatches,
+      kuniaMatches,
+      qualifierTokenScore:
+        phraseTokenCount(nasabMatches) + phraseTokenCount(kuniaMatches),
+    });
+  }
+  return candidates.sort(
+    (a, b) =>
+      Number(b.exactName) - Number(a.exactName) ||
+      b.nameTokenCount - a.nameTokenCount ||
+      b.qualifierTokenScore - a.qualifierTokenScore ||
+      Number(b.canonicalVariant) - Number(a.canonicalVariant) ||
+      Number(a.profile.id) - Number(b.profile.id),
+  );
+}
+
+function compareNameEvidence(a, b) {
+  return (
+    Number(a.exactName) - Number(b.exactName) ||
+    a.nameTokenCount - b.nameTokenCount ||
+    Number(a.canonicalVariant) - Number(b.canonicalVariant) ||
+    a.variant.length - b.variant.length
+  );
+}
+
+function fieldPhrases(value, normalize) {
+  return uniqueSorted(
+    String(value || "")
+      .split(/[،,؛;]/)
+      .map((part) => normalize(part))
+      .filter((part) => part && part !== "-"),
+  ).map((phrase) => ({ phrase, tokens: tokenizeNormalized(phrase) }));
+}
+
+function matchingFieldPhrases(queryTokens, phrases, nameTokens) {
+  return phrases
+    .filter(
+      ({ tokens }) =>
+        tokens.length > 0 &&
+        containsSequence(queryTokens, tokens) &&
+        !containsSequence(nameTokens, tokens),
+    )
+    .map(({ phrase }) => phrase);
+}
+
+function phraseTokenCount(phrases) {
+  return phrases.reduce(
+    (total, phrase) => total + tokenizeNormalized(phrase).length,
+    0,
+  );
+}
+
+function selectedFields(candidate, status, method, candidatePool) {
+  return {
+    match_status: status,
+    match_method: method,
+    candidate_count: String(candidatePool.length),
+    candidate_ar_sanad_ids: candidatePool
+      .map((item) => item.profile.id)
+      .join(" | "),
+    selected_ar_sanad_id: candidate.profile.id,
+    canonical_full_name: candidate.profile.record.name,
+    matched_variant: candidate.variant,
+    matched_name_evidence: candidate.variant,
+    matched_nasab_evidence: candidate.nasabMatches.join(" | "),
+    matched_kunia_evidence: candidate.kuniaMatches.join(" | "),
+    neighbour_evidence: "",
+    source_row_number: String(candidate.profile.rowNumber),
+  };
+}
+
+function unselectedFields(status, method, candidates) {
+  return {
+    match_status: status,
+    match_method: method,
+    candidate_count: String(candidates.length),
+    candidate_ar_sanad_ids: candidates
+      .map((candidate) => candidate.profile.id)
+      .join(" | "),
+    selected_ar_sanad_id: "",
+    canonical_full_name: "",
+    matched_variant: candidates.map((candidate) => candidate.variant).join(" | "),
+    matched_name_evidence: candidates
+      .map((candidate) => candidate.variant)
+      .join(" | "),
+    matched_nasab_evidence: uniqueSorted(
+      candidates.flatMap((candidate) => candidate.nasabMatches),
+    ).join(" | "),
+    matched_kunia_evidence: uniqueSorted(
+      candidates.flatMap((candidate) => candidate.kuniaMatches),
+    ).join(" | "),
+    neighbour_evidence: "",
+    source_row_number: "",
+  };
+}
+
+function buildNeighbourLinks(sourceRelationships) {
+  const links = new Map();
+  for (const relationship of sourceRelationships) {
+    const teacherKey = `${relationship.Slide}::${relationship.Source_Node_ID}`;
+    const studentKey = `${relationship.Slide}::${relationship.Target_Node_ID}`;
+    pushLink(links, teacherKey, {
+      neighbourKey: studentKey,
+      role: "teacher",
+      relationshipId: relationship.Relationship_ID,
+    });
+    pushLink(links, studentKey, {
+      neighbourKey: teacherKey,
+      role: "student",
+      relationshipId: relationship.Relationship_ID,
+    });
+  }
+  return links;
+}
+
+function pushLink(map, key, value) {
+  if (!map.has(key)) map.set(key, []);
+  map.get(key).push(value);
 }
 
 function buildExactIndex(allProfiles, normalize) {
@@ -279,48 +682,6 @@ function buildExactIndex(allProfiles, normalize) {
     }
   }
   return index;
-}
-
-function findMostSpecificSubsetCandidates(query, allProfiles, normalize) {
-  const queryTokens = tokenizeNormalized(query);
-  const candidates = [];
-  let bestTokenCount = 0;
-  for (const profile of allProfiles) {
-    let profileBest = null;
-    for (const rawVariant of profile.variants) {
-      const variant = normalize(rawVariant);
-      const variantTokens = tokenizeNormalized(variant);
-      if (variantTokens.length < 2) continue;
-      const isSubset =
-        containsSequence(queryTokens, variantTokens) ||
-        containsSequence(variantTokens, queryTokens);
-      if (!isSubset) continue;
-      const tokenCount = Math.min(queryTokens.length, variantTokens.length);
-      const characterCount = Math.min(query.length, variant.length);
-      if (
-        !profileBest ||
-        tokenCount > profileBest.tokenCount ||
-        (tokenCount === profileBest.tokenCount &&
-          characterCount > profileBest.characterCount)
-      ) {
-        profileBest = { profile, variant, tokenCount, characterCount };
-      }
-    }
-    if (!profileBest) continue;
-    if (profileBest.tokenCount > bestTokenCount) {
-      candidates.length = 0;
-      candidates.push(profileBest);
-      bestTokenCount = profileBest.tokenCount;
-    } else if (profileBest.tokenCount === bestTokenCount) {
-      candidates.push(profileBest);
-    }
-  }
-  return candidates.sort(
-    (a, b) =>
-      b.tokenCount - a.tokenCount ||
-      b.characterCount - a.characterCount ||
-      Number(a.profile.id) - Number(b.profile.id),
-  );
 }
 
 function mapRelationships(sourceRelationships, occurrenceByNode, allProfiles) {
@@ -473,6 +834,11 @@ function buildNarratorRows(selectedProfiles, selectedOccurrences, sourceColumns)
         ppt_occurrence_count: String(matched.length),
         ppt_slides: sortNumericStrings(matched.map((row) => row.slide)).join(", "),
         match_methods: uniqueSorted(matched.map((row) => row.match_method)).join(", "),
+        evidence_tier: matched.some((row) =>
+          ["exact", "structured_fields"].includes(row.match_method),
+        )
+          ? "A — independently resolved"
+          : "B — neighbour-only review",
       };
       const directFields = Object.fromEntries(
         sourceColumns.map((column) => [`source_${column}`, profile.record[column]]),
@@ -602,31 +968,23 @@ function normalizeSearch(value) {
     .replace(/ى/g, "ي");
 }
 
-function isEligible(tokens, policy) {
-  if (tokens.length < policy.minTokens) return false;
-  if (
-    policy.excludeBareKunya &&
-    tokens.length === 2 &&
-    ["أبو", "أبي", "ابو", "ابي", "أم", "ام"].includes(tokens[0])
-  ) {
-    return false;
-  }
-  return true;
-}
-
 function tokenizeNormalized(value) {
   return value ? value.split(" ").filter(Boolean) : [];
 }
 
 function containsSequence(haystack, needle) {
-  if (!needle.length || needle.length > haystack.length) return false;
+  return indexOfSequence(haystack, needle) >= 0;
+}
+
+function indexOfSequence(haystack, needle) {
+  if (!needle.length || needle.length > haystack.length) return -1;
   outer: for (let start = 0; start <= haystack.length - needle.length; start += 1) {
     for (let offset = 0; offset < needle.length; offset += 1) {
       if (haystack[start + offset] !== needle[offset]) continue outer;
     }
-    return true;
+    return start;
   }
-  return false;
+  return -1;
 }
 
 function parsePythonStringList(value) {
