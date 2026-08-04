@@ -52,7 +52,7 @@ const historicalComparison = historical.map((row) => {
 });
 
 assert(narrators.length === summaryJson.selected_narrators, "Narrator count mismatch");
-assert(occurrences.length === 544, "Occurrence count mismatch");
+assert(occurrences.length === 532, "PowerPoint v2.1 occurrence count mismatch");
 assert(historical.length === 135, "Historical count mismatch");
 
 const workbook = Workbook.create();

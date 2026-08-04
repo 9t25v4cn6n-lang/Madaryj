@@ -17,6 +17,10 @@ const paths = {
   rawManifest: path.join(ROOT, "data/raw/ar_sanad/source_manifest.json"),
   occurrences: path.join(ROOT, "data/input/ppt_occurrences.csv"),
   relationships: path.join(ROOT, "data/input/ppt_relationships.csv"),
+  slideContext: path.join(ROOT, "data/input/ppt_slide_context.csv"),
+  pptNodes: path.join(ROOT, "data/input/ppt_nodes.csv"),
+  semanticRelationships: path.join(ROOT, "data/input/ppt_semantic_relationships.csv"),
+  boxGeometry: path.join(ROOT, "data/input/ppt_box_geometry.csv"),
   corrections: path.join(ROOT, "data/input/source_corrections.csv"),
   freezeManifest: path.join(ROOT, "data/input/freeze_manifest.json"),
   historicalNarrators: path.join(
@@ -55,8 +59,8 @@ const historicalRelationships = rowsToObjects(
 );
 
 assert(sourceRecords.length === 18_298, "Expected 18,298 raw narrator records");
-assert(occurrences.length === 544, "Expected 544 verified PPT occurrences");
-assert(relationships.length === 537, "Expected 537 verified PPT relationships");
+assert(occurrences.length === 532, "Expected 532 verified PPT occurrences from PowerPoint v2.1");
+assert(relationships.length === 526, "Expected 526 verified PPT relationships from PowerPoint v2.1");
 
 const profiles = sourceRecords.map((record, index) => prepareProfile(record, index + 2));
 const verifiedCorrections = new Map(

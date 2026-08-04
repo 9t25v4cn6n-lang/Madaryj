@@ -12,6 +12,7 @@ const rawPath = path.join(ROOT, "data/raw/ar_sanad/Narrators data.csv");
 const outputPath = process.argv[4]
   ? path.resolve(ROOT, process.argv[4])
   : path.join(path.dirname(runA), "reproducibility_report.json");
+const DOWNSTREAM_DIRECTORIES = new Set(["narrator_cards"]);
 
 const filesA = await describeDirectory(runA);
 const filesB = await describeDirectory(runB);
@@ -103,8 +104,10 @@ console.log(stableJson(report));
 async function describeDirectory(directory) {
   const result = {};
   for (const file of await walk(directory)) {
+    const relative = path.relative(directory, file);
+    if (DOWNSTREAM_DIRECTORIES.has(relative.split(path.sep)[0])) continue;
     const bytes = await fs.readFile(file);
-    result[path.relative(directory, file)] = { bytes: bytes.length, sha256: sha256(bytes) };
+    result[relative] = { bytes: bytes.length, sha256: sha256(bytes) };
   }
   return result;
 }

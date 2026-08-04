@@ -4,20 +4,20 @@
   "compared_file_count": 14,
   "direct_copy_checks": [
     {
-      "actual_provenance_rows": 1748,
+      "actual_provenance_rows": 1995,
       "direct_copy_violations": 0,
-      "expected_provenance_rows": 1748,
-      "narrator_count": 92,
+      "expected_provenance_rows": 1995,
+      "narrator_count": 105,
       "passed": true,
       "policy": "exact_direct",
       "provenance_violations": 0,
       "raw_field_count": 19
     },
     {
-      "actual_provenance_rows": 3401,
+      "actual_provenance_rows": 3610,
       "direct_copy_violations": 0,
-      "expected_provenance_rows": 3401,
-      "narrator_count": 179,
+      "expected_provenance_rows": 3610,
+      "narrator_count": 190,
       "passed": true,
       "policy": "structured_context",
       "provenance_violations": 0,

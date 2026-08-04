@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "rulesVersion": "build-narrator-cards/v2",
+  "inputs": {
+    "narrators": {
+      "path": "generated/v2/run1/structured_context/narrators.csv",
+      "sha256": "02ec662310321c5672858c6c6dca0c8c4587eb2f799c2d3154338ce575c2d60f"
+    },
+    "rawNarrators": {
+      "path": "data/raw/ar_sanad/Narrators data.csv",
+      "sha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545"
+    },
+    "curriculumRelationships": {
+      "path": "generated/v2/run1/structured_context/relationships_confirmed.csv",
+      "sha256": "f7f52d582111836c9b4f182e6524acf88bf9be9cf106d533e1284741d5116daf"
+    },
+    "locations": {
+      "path": "generated/v2/run1/narrator_cards/locations.json",
+      "sha256": "8bbb3350a51228849781f108a26e3724c2c0f5b3ff34aba9a06a2a7a60a78cef"
+    },
+    "reviews": {
+      "path": "data/overrides/narrator_card_reviews.json",
+      "sha256": "596f339086c0f2eb4fd9547d12285e33348b59cbb630249df5c211cba7c771ab"
+    }
+  },
+  "output": {
+    "path": "cards.json",
+    "sha256": "07850c2611c405076bbbf139c9b58b1fe9ed0d4fd60621c3d2b3821fa397da82"
+  },
+  "counts": {
+    "profiles": 176,
+    "quickIdentityReady": 176,
+    "quickChronologyReady": 176,
+    "gradingHeadlineReady": 165,
+    "gradingReviewRequired": 31,
+    "gradingFlags": 62,
+    "relationshipSelections": 3864,
+    "profilesWithDisplayedTeacher": 174,
+    "profilesWithDisplayedStudent": 176,
+    "relationshipReviewCandidates": 912,
+    "memorableFactCandidates": 326,
+    "approvedMemorableFacts": 0,
+    "fieldProvenanceRows": 1958
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "deterministic_rules": {
+    "current_chain_relationship": "Relationship is present in the stricter generated site relationship table with independently anchored PowerPoint endpoints.",
+    "dominant_location": "One unique explicit place, or a unique place appearing in at least two explicit roles and more roles than any other place.",
+    "fact_selection": "Extractive short candidates from laqab, shuhra, family/association, short affiliation and scholarly-role fields; generic, duplicate and overlong candidates excluded; maximum three.",
+    "grade_caveat": "Controlled exact-phrase patterns for ikhtilat, later-life change, tadlis, irsal, teacher-specific limits, book/memory distinctions, errors and weakness.",
+    "impossible_chronology": "Latest teacher death is earlier than earliest student birth; only evaluated when both numeric assertions exist.",
+    "inferred_geography": "Location-bearing nisbah joined through the embedded controlled place authority; always review-only when no explicit place exists.",
+    "map_usable": "At least one recognized explicit place in living_city, death_city or journey_city.",
+    "population": "Rows whose evidence_tier begins with A; expected count 167.",
+    "safe_grade": "Ibn Hajar wording contains a standalone ثقة or صدوق term and is not classified as a non-ordinal companion/vision/status description.",
+    "verified_relationship": "Reciprocal ID edge in the pinned raw graph: narrator.narrated_from/to and the other profile's inverse list both contain one another. Curriculum relationships are separately marked and ranked first."
+  },
+  "effort_model": {
+    "engineering_fixed_hours": {
+      "canonical_projection_and_contract": 16,
+      "date_and_tabaqa_rules": 16,
+      "fact_candidate_pipeline_and_review_register": 24,
+      "geography_authority_and_role_parser": 28,
+      "grade_headline_and_caveat_parser": 32,
+      "relationship_ranking_and_timeline": 24,
+      "validation_qa_and_documentation": 24
+    },
+    "ongoing_minutes_per_changed_or_new_record": 6,
+    "scholarly_minutes_per_record": {
+      "geography": 4,
+      "grading": 8,
+      "memorable_facts": 6,
+      "relationships": 10
+    }
+  },
+  "inputs": {
+    "narrators": {
+      "file": "generated/v2/run1/structured_context/narrators.csv",
+      "sha256": "3ee441e48db2ba1a27d7cc279a2ee962e363154e4c79de1da88313a9e82b38ce"
+    },
+    "occurrences": {
+      "file": "data/input/ppt_occurrences.csv",
+      "sha256": "873472c8e227174fa7b67eb936a58eb4d77d6051bfab8d69813e3349c2b55653"
+    },
+    "pptRelationships": {
+      "file": "data/input/ppt_relationships.csv",
+      "sha256": "cb5a4134aa99137d25b939983e6427e41f7e12bdff9441cdf14f258f4cc5dbe4"
+    },
+    "rawNarrators": {
+      "file": "data/raw/ar_sanad/Narrators data.csv",
+      "sha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545"
+    },
+    "relationships": {
+      "file": "generated/v2/run1/structured_context/relationships_confirmed.csv",
+      "sha256": "329cec0edbe23092aa4b5396690350ac32df0064a97ffd3b16c6251d03329e27"
+    },
+    "siteDatabase": {
+      "file": "site/quiz-database.json",
+      "sha256": "edb2db41bee2969851fc193b0673be1fc314861ca8844d423a87916e5936caf8"
+    },
+    "sourceManifest": {
+      "file": "data/raw/ar_sanad/source_manifest.json",
+      "sha256": "9c05d6cd2650e6dc405e6cd1fa2c51d8ac09867e700af36a9a6b1bdc4c3f7e01"
+    }
+  },
+  "outputs": {
+    "README.md": {
+      "bytes": 887,
+      "sha256": "305914cd859e8ece033067035f8ea701ef368bb41dd38bb32b1b75d200850dc2"
+    },
+    "exceptions.csv": {
+      "bytes": 2438,
+      "sha256": "bbff1b72fd7a21724a7004f4cc9a867835038bb59f2f02251ed9661ba795cfbc"
+    },
+    "executive_decision_brief.md": {
+      "bytes": 5329,
+      "sha256": "907d5f4c0693da19a4ed41fbce82bc53539bc129b7359390bbfff47db57bae35"
+    },
+    "fifteen_example_payloads.json": {
+      "bytes": 639736,
+      "sha256": "1a9678d64197d68d0b180f6ea3fbfe0bdf066aed084daab351dd38c7d908d964"
+    },
+    "five_pillar_scorecard.csv": {
+      "bytes": 1631,
+      "sha256": "54c9cf27273116436a3047848cb72e4242a33b60039fa9dd2f970d670925a5ff"
+    },
+    "summary.json": {
+      "bytes": 3343,
+      "sha256": "06f6797b3fe0e4e3d41bc3370643d5b513899895b88a166a3871eee4e7516f14"
+    },
+    "tier_a_feasibility.csv": {
+      "bytes": 173865,
+      "sha256": "eb2c4778bb8451b1ab1d074f121f641201170e5a819cedf43d697fa91b0ba4c5"
+    }
+  },
+  "population": {
+    "narrators": 167,
+    "tier": "A"
+  },
+  "rules_version": "narrator-card-feasibility/v1",
+  "schema_version": 1,
+  "source_pin": {
+    "commit": "ddde1960dd4af1e50ecbe36ff5b92dee0c48bcf4",
+    "repository": "https://github.com/somaia02/Narrator-Disambiguation",
+    "sha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545"
+  }
+}

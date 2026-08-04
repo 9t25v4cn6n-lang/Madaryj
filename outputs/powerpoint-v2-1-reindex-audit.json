@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "sourceDeck": "Most Famous Chains v2.1.pptx",
+  "sourceIndexBasis": "legacy 72-slide frozen index",
+  "slideRule": "legacy slides 1–36 unchanged; legacy slides 37–72 map to v2.1 slides 39–74",
+  "occurrenceRowsBefore": 544,
+  "occurrenceRowsAfter": 532,
+  "relationshipRowsBefore": 537,
+  "relationshipRowsAfter": 526,
+  "removedOccurrences": [
+    {
+      "occurrenceId": "O0249",
+      "oldSlide": "46",
+      "mappedSlide": 48,
+      "rawName": "أبو الشعثاء جابر بن زيد",
+      "nodeId": "{96CD92BD-8468-8B49-890F-AB0A3E8867E2}"
+    },
+    {
+      "occurrenceId": "O0355",
+      "oldSlide": "54",
+      "mappedSlide": 56,
+      "rawName": "سعيد بن جبير الأسدي الكوفي",
+      "nodeId": "{53947717-CA9D-6344-B9CF-74BFE946EB26}"
+    },
+    {
+      "occurrenceId": "O0405",
+      "oldSlide": "59",
+      "mappedSlide": 61,
+      "rawName": "سفيان بن سعيد الثوري أبو عبد الله الكوفي",
+      "nodeId": "{047F9859-56B1-C64F-AD31-952DB2C0AD77}"
+    },
+    {
+      "occurrenceId": "O0474",
+      "oldSlide": "69",
+      "mappedSlide": 71,
+      "rawName": "الحسين بن علي بن أبي طالب",
+      "nodeId": "{C68E12AC-6397-224E-B6D8-E50AAB9FCE0E}"
+    },
+    {
+      "occurrenceId": "O0490",
+      "oldSlide": "69",
+      "mappedSlide": 71,
+      "rawName": "عجرة البلوي",
+      "nodeId": "{78B488B2-0CCE-144F-909E-A7226FB6CB2B}"
+    },
+    {
+      "occurrenceId": "O0491",
+      "oldSlide": "69",
+      "mappedSlide": 71,
+      "rawName": "علي",
+      "nodeId": "{031AE5AF-4503-1E42-A71E-6A1D10CE6A40}"
+    },
+    {
+      "occurrenceId": "O0513",
+      "oldSlide": "70",
+      "mappedSlide": 72,
+      "rawName": "عبد الرحمان",
+      "nodeId": "{D633A617-56B4-0845-8428-073FE27E2E77}"
+    },
+    {
+      "occurrenceId": "O0530",
+      "oldSlide": "71",
+      "mappedSlide": 73,
+      "rawName": "عبد الله",
+      "nodeId": "{B208C10B-DDD4-3B42-A7A2-2556902A5402}"
+    },
+    {
+      "occurrenceId": "O0534",
+      "oldSlide": "71",
+      "mappedSlide": 73,
+      "rawName": "علي",
+      "nodeId": "{A8C3BD78-6156-4E48-A3AA-16B966C0CA74}"
+    },
+    {
+      "occurrenceId": "O0535",
+      "oldSlide": "71",
+      "mappedSlide": 73,
+      "rawName": "عمرو",
+      "nodeId": "{12E0136B-975B-1C41-BA7E-95FB7D1AB209}"
+    },
+    {
+      "occurrenceId": "O0538",
+      "oldSlide": "71",
+      "mappedSlide": 73,
+      "rawName": "عياس الهاشمي",
+      "nodeId": "{0AEBDAB2-70F6-044B-93C5-F5A32F3DED99}"
+    },
+    {
+      "occurrenceId": "O0540",
+      "oldSlide": "71",
+      "mappedSlide": 73,
+      "rawName": "عيسى",
+      "nodeId": "{EB6ED09E-E361-C240-B5CE-92A0AC096F58}"
+    }
+  ],
+  "removedRelationships": [
+    {
+      "relationshipId": "R0254",
+      "category": "chain_edge",
+      "oldSlide": "69",
+      "mappedSlide": 71,
+      "teacher": "عجرة البلوي",
+      "student": "كعب",
+      "missingSource": true,
+      "missingTarget": false
+    },
+    {
+      "relationshipId": "R0267",
+      "category": "chain_edge",
+      "oldSlide": "69",
+      "mappedSlide": 71,
+      "teacher": "الحسين بن علي بن أبي طالب",
+      "student": "علي",
+      "missingSource": true,
+      "missingTarget": true
+    },
+    {
+      "relationshipId": "R0268",
+      "category": "chain_edge",
+      "oldSlide": "69",
+      "mappedSlide": 71,
+      "teacher": "علي",
+      "student": "جعفر بن محمد",
+      "missingSource": true,
+      "missingTarget": false
+    },
+    {
+      "relationshipId": "R0274",
+      "category": "chain_edge",
+      "oldSlide": "70",
+      "mappedSlide": 72,
+      "teacher": "عبد الله",
+      "student": "عبد الرحمان",
+      "missingSource": false,
+      "missingTarget": true
+    },
+    {
+      "relationshipId": "R0293",
+      "category": "chain_edge",
+      "oldSlide": "71",
+      "mappedSlide": 73,
+      "teacher": "شعيب",
+      "student": "عمرو",
+      "missingSource": false,
+      "missingTarget": true
+    },
+    {
+      "relationshipId": "R0294",
+      "category": "chain_edge",
+      "oldSlide": "71",
+      "mappedSlide": 73,
+      "teacher": "علي",
+      "student": "عيسى",
+      "missingSource": true,
+      "missingTarget": true
+    },
+    {
+      "relationshipId": "R0303",
+      "category": "chain_edge",
+      "oldSlide": "71",
+      "mappedSlide": 73,
+      "teacher": "عياس الهاشمي",
+      "student": "عبد الله",
+      "missingSource": true,
+      "missingTarget": true
+    },
+    {
+      "relationshipId": "R0304",
+      "category": "chain_edge",
+      "oldSlide": "71",
+      "mappedSlide": 73,
+      "teacher": "عبد الله",
+      "student": "علي",
+      "missingSource": true,
+      "missingTarget": true
+    },
+    {
+      "relationshipId": "R0315",
+      "category": "teacher_successor",
+      "oldSlide": "46",
+      "mappedSlide": 48,
+      "teacher": "أبو الشعثاء جابر بن زيد",
+      "student": "قتادة بن دعامة السدوسي",
+      "missingSource": true,
+      "missingTarget": true
+    },
+    {
+      "relationshipId": "R0416",
+      "category": "teacher_successor",
+      "oldSlide": "54",
+      "mappedSlide": 56,
+      "teacher": "سعيد بن جبير الأسدي الكوفي",
+      "student": "عمرو بن دينار",
+      "missingSource": true,
+      "missingTarget": true
+    },
+    {
+      "relationshipId": "R0468",
+      "category": "student",
+      "oldSlide": "59",
+      "mappedSlide": 61,
+      "teacher": "عمرو بن عبد الله السبيعي",
+      "student": "سفيان بن سعيد الثوري أبو عبد الله الكوفي",
+      "missingSource": true,
+      "missingTarget": true
+    }
+  ]
+}

@@ -1,0 +1,1684 @@
+{
+  "schema_version": 1,
+  "generated_by": "scripts/audit_ar_sanad_repository.mjs",
+  "repository": {
+    "url": "https://github.com/somaia02/Narrator-Disambiguation",
+    "pinned_commit": "ddde1960dd4af1e50ecbe36ff5b92dee0c48bcf4",
+    "local_path": "sources/ar_sanad_repository",
+    "checkout_type": "shallow full working tree",
+    "licence_file_present": false,
+    "file_count_excluding_git": 18
+  },
+  "narrator_data": {
+    "full_rows": 18298,
+    "lite_rows": 2222,
+    "cloned_sha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545",
+    "existing_local_sha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545",
+    "identical_to_existing_pinned_snapshot": true,
+    "fields": [
+      "name",
+      "namings",
+      "Ibnhajar_rank",
+      "shuhra",
+      "laqab",
+      "nasab",
+      "selat_karaba",
+      "mazhab",
+      "kunia",
+      "death_year",
+      "tabaqa",
+      "zahabi_rank",
+      "living_city",
+      "birth_year",
+      "death_city",
+      "journey_city",
+      "id",
+      "narrated_from",
+      "narrated_to"
+    ]
+  },
+  "datasets": {
+    "real_test": {
+      "nature": "real",
+      "rows": 27056,
+      "sanad_rows": 27056,
+      "label_rows": 27056,
+      "alignment_mismatch_rows": 0,
+      "invalid_label_rows": 0,
+      "unknown_id_occurrences": 0,
+      "unique_narrator_ids": 6378,
+      "unique_directed_adjacencies": 25713,
+      "duplicate_sanad_rows": 236,
+      "chain_length": {
+        "min": 3,
+        "median": 6,
+        "p95": 7,
+        "max": 10,
+        "mean": 5.58
+      }
+    },
+    "v1_artificial_train": {
+      "nature": "artificial",
+      "rows": 223564,
+      "sanad_rows": 223564,
+      "label_rows": 223564,
+      "alignment_mismatch_rows": 0,
+      "invalid_label_rows": 0,
+      "unknown_id_occurrences": 0,
+      "unique_narrator_ids": 18298,
+      "unique_directed_adjacencies": 126225,
+      "duplicate_sanad_rows": 5,
+      "chain_length": {
+        "min": 3,
+        "median": 5,
+        "p95": 7,
+        "max": 7,
+        "mean": 5.1
+      }
+    },
+    "v1_artificial_validation": {
+      "nature": "artificial",
+      "rows": 55764,
+      "sanad_rows": 55764,
+      "label_rows": 55764,
+      "alignment_mismatch_rows": 0,
+      "invalid_label_rows": 0,
+      "unknown_id_occurrences": 0,
+      "unique_narrator_ids": 16533,
+      "unique_directed_adjacencies": 96125,
+      "duplicate_sanad_rows": 1,
+      "chain_length": {
+        "min": 3,
+        "median": 5,
+        "p95": 7,
+        "max": 7,
+        "mean": 5.1
+      }
+    },
+    "v2_artificial_train": {
+      "nature": "artificial",
+      "rows": 223564,
+      "sanad_rows": 223564,
+      "label_rows": 223564,
+      "alignment_mismatch_rows": 0,
+      "invalid_label_rows": 0,
+      "unknown_id_occurrences": 0,
+      "unique_narrator_ids": 18298,
+      "unique_directed_adjacencies": 126225,
+      "duplicate_sanad_rows": 18,
+      "chain_length": {
+        "min": 3,
+        "median": 5,
+        "p95": 7,
+        "max": 7,
+        "mean": 5.1
+      }
+    },
+    "v2_artificial_validation": {
+      "nature": "artificial",
+      "rows": 55764,
+      "sanad_rows": 55764,
+      "label_rows": 55764,
+      "alignment_mismatch_rows": 0,
+      "invalid_label_rows": 0,
+      "unknown_id_occurrences": 0,
+      "unique_narrator_ids": 16533,
+      "unique_directed_adjacencies": 96125,
+      "duplicate_sanad_rows": 2,
+      "chain_length": {
+        "min": 3,
+        "median": 5,
+        "p95": 7,
+        "max": 7,
+        "mean": 5.1
+      }
+    },
+    "lite_artificial_train": {
+      "nature": "artificial",
+      "rows": 31318,
+      "sanad_rows": 31318,
+      "label_rows": 31318,
+      "alignment_mismatch_rows": 0,
+      "invalid_label_rows": 0,
+      "unknown_id_occurrences": 0,
+      "unique_narrator_ids": 2222,
+      "unique_directed_adjacencies": 24948,
+      "duplicate_sanad_rows": 0,
+      "chain_length": {
+        "min": 3,
+        "median": 5,
+        "p95": 7,
+        "max": 7,
+        "mean": 4.68
+      }
+    },
+    "lite_artificial_validation": {
+      "nature": "artificial",
+      "rows": 7829,
+      "sanad_rows": 7829,
+      "label_rows": 7829,
+      "alignment_mismatch_rows": 0,
+      "invalid_label_rows": 0,
+      "unknown_id_occurrences": 0,
+      "unique_narrator_ids": 2097,
+      "unique_directed_adjacencies": 15740,
+      "duplicate_sanad_rows": 0,
+      "chain_length": {
+        "min": 3,
+        "median": 5,
+        "p95": 7,
+        "max": 7,
+        "mean": 4.68
+      }
+    }
+  },
+  "real_test_analysis": {
+    "provenance_claim": "Repository README describes these as real sanads from six major Hadith books.",
+    "row_level_book_or_hadith_identifier_present": false,
+    "tier_a": {
+      "population": 167,
+      "narrators_present": 164,
+      "narrators_absent": 3,
+      "absent_narrators": [
+        {
+          "id": 5484,
+          "name": "كميل بن زياد بن نهيك بن الهيثم بن سعد بن مالك بن الحارث بن صهبان بن سعد بن مالك بن النخع ، وقيل : كميل بن عبد الله ، وقيل : كميل بن عبد الرحمن"
+        },
+        {
+          "id": 10853,
+          "name": "المهلب بن أبي صفرة : ظالم بن سارق بن صبح بن كندي بن عمرو بن عدي بن وائل بن الحارث بن العتيك بن الأزد ،  ويقال : ابن سراق، ويقال : كندير بن عمرو بن عدي بن وائل بن الحارث بن العتيك بن الأزد ، ويقال : الأسد بن عمران بن عمرو بن مزيقياء بن عامر ماء السماء بن حارثة الغطريف بن امرئ القيس بن ثعلبة بن مازن بن الأزد"
+        },
+        {
+          "id": 11975,
+          "name": "عثمان بن أبي رواد"
+        }
+      ],
+      "rows_containing_tier_a": 23557,
+      "narrators_with_both_observed_adjacency_sides": 161,
+      "total_distinct_observed_name_forms": 1556,
+      "top_by_real_test_rows": [
+        {
+          "id": 569,
+          "name": "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+          "rows": 2897,
+          "distinct_forms": 21
+        },
+        {
+          "id": 905,
+          "name": "شعبة بن الحجاج بن الورد",
+          "rows": 2208,
+          "distinct_forms": 8
+        },
+        {
+          "id": 54,
+          "name": "قتيبة بن سعيد بن جميل بن طريف بن عبد الله ، ويقال : اسمه يحيى ، وقيل : علي",
+          "rows": 1741,
+          "distinct_forms": 23
+        },
+        {
+          "id": 192,
+          "name": "سفيان بن عيينة بن أبي عمران : ميمون",
+          "rows": 1588,
+          "distinct_forms": 20
+        },
+        {
+          "id": 467,
+          "name": "سليمان بن مهران",
+          "rows": 1333,
+          "distinct_forms": 17
+        },
+        {
+          "id": 434,
+          "name": "سفيان بن سعيد بن مسروق",
+          "rows": 1326,
+          "distinct_forms": 15
+        },
+        {
+          "id": 874,
+          "name": "عروة بن الزبير بن العوام بن خويلد بن أسد بن عبد العزي بن قصي",
+          "rows": 1278,
+          "distinct_forms": 14
+        },
+        {
+          "id": 664,
+          "name": "مالك بن أنس بن مالك بن أبي عامر بن عمرو بن الحارث بن غيمان بن خثيل بن عمرو بن الحارث",
+          "rows": 1213,
+          "distinct_forms": 12
+        },
+        {
+          "id": 369,
+          "name": "قتادة بن دعامة بن قتادة بن عزيز بن عمرو ابن ربيعة بن عمرو بن الحارث بن سدوس  ، ويقال :  قتادة بن دعامة ابن عكابة بن عزيز بن كريم بن عمرو بن الحارث بن سدوس بن شيبان بن ذهل بن ثعلبة بن عكابة بن صعب بن علي بن بكر ابن وائل",
+          "rows": 1196,
+          "distinct_forms": 7
+        },
+        {
+          "id": 713,
+          "name": "نافع",
+          "rows": 1030,
+          "distinct_forms": 13
+        },
+        {
+          "id": 303,
+          "name": "أبو سلمة بن عبد الرحمن بن عوف بن عبد عوف بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب ، قيل : اسمه عبد الله ، وقيل : إسماعيل ، وقيل : اسمه وكنيته واحد",
+          "rows": 966,
+          "distinct_forms": 37
+        },
+        {
+          "id": 1408,
+          "name": "الليث بن سعد بن عبد الرحمن",
+          "rows": 965,
+          "distinct_forms": 19
+        },
+        {
+          "id": 147,
+          "name": "وكيع بن الجراح بن مليح",
+          "rows": 931,
+          "distinct_forms": 10
+        },
+        {
+          "id": 198,
+          "name": "يحيى بن سعيد بن فروخ",
+          "rows": 913,
+          "distinct_forms": 40
+        },
+        {
+          "id": 110,
+          "name": "عبد الملك بن عبد العزيز بن جريج",
+          "rows": 760,
+          "distinct_forms": 8
+        },
+        {
+          "id": 173,
+          "name": "هشام بن عروة بن الزبير بن العوام",
+          "rows": 714,
+          "distinct_forms": 14
+        },
+        {
+          "id": 40,
+          "name": "معمر بن راشد",
+          "rows": 693,
+          "distinct_forms": 7
+        },
+        {
+          "id": 179,
+          "name": "عبد الله بن المبارك بن واضح",
+          "rows": 686,
+          "distinct_forms": 19
+        },
+        {
+          "id": 565,
+          "name": "أيوب بن أبي تميمة : كيسان",
+          "rows": 686,
+          "distinct_forms": 11
+        },
+        {
+          "id": 51,
+          "name": "عمرو بن عبد الله بن عبيد ،  ويقال :  عمرو بن عبد الله بن علي  ، ويقال :  عمرو بن عبد الله بن أبي شعيرة :  ذو يحمد",
+          "rows": 634,
+          "distinct_forms": 16
+        }
+      ]
+    },
+    "relationships": {
+      "orientation_interpreted_as": "sanad order student/transmitter to teacher; canonical edge stored Teacher -> Student",
+      "adjacency_occurrences": 123848,
+      "unique_teacher_student_pairs": 25713,
+      "reciprocal_source_occurrences": 118984,
+      "one_direction_source_occurrences": 51,
+      "unsupported_source_occurrences": 4813,
+      "reciprocal_source_occurrence_rate": "96.07%",
+      "unique_pairs_with_reciprocal_support": 23320,
+      "unique_pairs_with_only_one_direction_support": 35,
+      "unique_pairs_with_no_source_graph_support": 2358,
+      "top_pairs": [
+        {
+          "teacher_id": 120,
+          "teacher_name": "عبد الله بن عمر بن الخطاب",
+          "student_id": 713,
+          "student_name": "نافع",
+          "occurrences": 892,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 342,
+          "teacher_name": "عائشة بنت أبي بكر الصديق",
+          "student_id": 874,
+          "student_name": "عروة بن الزبير بن العوام بن خويلد بن أسد بن عبد العزي بن قصي",
+          "occurrences": 879,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 905,
+          "teacher_name": "شعبة بن الحجاج بن الورد",
+          "student_id": 248,
+          "student_name": "محمد بن جعفر",
+          "occurrences": 609,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 874,
+          "teacher_name": "عروة بن الزبير بن العوام بن خويلد بن أسد بن عبد العزي بن قصي",
+          "student_id": 173,
+          "student_name": "هشام بن عروة بن الزبير بن العوام",
+          "occurrences": 590,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 569,
+          "teacher_name": "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+          "student_id": 4772,
+          "student_name": "يونس بن يزيد بن أبي النجاد ، ويقال : يونس بن يزيد بن مشكان بن أبي النجاد",
+          "occurrences": 553,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 8,
+          "teacher_name": "أنس بن مالك بن النضر بن ضمضم بن زيد بن حرام بن جندب بن عامر بن غنم بن عدي بن النجار",
+          "student_id": 369,
+          "student_name": "قتادة بن دعامة بن قتادة بن عزيز بن عمرو ابن ربيعة بن عمرو بن الحارث بن سدوس  ، ويقال :  قتادة بن دعامة ابن عكابة بن عزيز بن كريم بن عمرو بن الحارث بن سدوس بن شيبان بن ذهل بن ثعلبة بن عكابة بن صعب بن علي بن بكر ابن وائل",
+          "occurrences": 471,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 874,
+          "teacher_name": "عروة بن الزبير بن العوام بن خويلد بن أسد بن عبد العزي بن قصي",
+          "student_id": 569,
+          "student_name": "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+          "occurrences": 469,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 106,
+          "teacher_name": "عبد الرحمن بن صخر ، وقيل : عبد الرحمن بن غنم ، وقيل : عبد الله بن عائذ ، وقيل : عبد الله بن عامر ، وقيل : عبد الله بن عمرو ، وقيل : سكين بن وذمة ، وقيل : سكين بن هانئ ، وقيل : سكين بن مل ، وقيل : سكين بن صخر ، وقيل : عامر بن عبد شمس ، وقيل : عامر بن عمير ، وقيل : برير بن عشرقة ، وقيل : عبد نهم ، وقيل : عبد شمس ،  وقيل : غنم ، وقيل : عبيد بن غنم ، وقيل : عمرو بن غنم ،  وقيل : عمرو بن عامر ، وقيل : سعيد بن الحارث ، وقيل غير ذلك ، وقال هشام بن محمد الكلبي اسمه : عمير بن عامر بن ذي الشري بن طريف بن عيان بن أبي صعب بن هنية بن سعد بن ثعلبة بن سليم بن فهم بن غنم بن دوس بن عدثان بن عبد الله بن زهران بن كعب بن الحارث بن كعب بن عبد الله بن مالك بن نصر بن الأزد ، وهكذا قال خليفة بن خياط في نسبه إلا أنه قال عتاب بدل عيان ، ويقال: كان اسمه في الجاهلية عبد شمس فسماه رسول الله صلى الله عليه وسلم عبد الله",
+          "student_id": 303,
+          "student_name": "أبو سلمة بن عبد الرحمن بن عوف بن عبد عوف بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب ، قيل : اسمه عبد الله ، وقيل : إسماعيل ، وقيل : اسمه وكنيته واحد",
+          "occurrences": 458,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 106,
+          "teacher_name": "عبد الرحمن بن صخر ، وقيل : عبد الرحمن بن غنم ، وقيل : عبد الله بن عائذ ، وقيل : عبد الله بن عامر ، وقيل : عبد الله بن عمرو ، وقيل : سكين بن وذمة ، وقيل : سكين بن هانئ ، وقيل : سكين بن مل ، وقيل : سكين بن صخر ، وقيل : عامر بن عبد شمس ، وقيل : عامر بن عمير ، وقيل : برير بن عشرقة ، وقيل : عبد نهم ، وقيل : عبد شمس ،  وقيل : غنم ، وقيل : عبيد بن غنم ، وقيل : عمرو بن غنم ،  وقيل : عمرو بن عامر ، وقيل : سعيد بن الحارث ، وقيل غير ذلك ، وقال هشام بن محمد الكلبي اسمه : عمير بن عامر بن ذي الشري بن طريف بن عيان بن أبي صعب بن هنية بن سعد بن ثعلبة بن سليم بن فهم بن غنم بن دوس بن عدثان بن عبد الله بن زهران بن كعب بن الحارث بن كعب بن عبد الله بن مالك بن نصر بن الأزد ، وهكذا قال خليفة بن خياط في نسبه إلا أنه قال عتاب بدل عيان ، ويقال: كان اسمه في الجاهلية عبد شمس فسماه رسول الله صلى الله عليه وسلم عبد الله",
+          "student_id": 490,
+          "student_name": "ذكوان",
+          "occurrences": 454,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 248,
+          "teacher_name": "محمد بن جعفر",
+          "student_id": 770,
+          "student_name": "محمد بن بشار بن عثمان بن داود بن كيسان",
+          "occurrences": 413,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 120,
+          "teacher_name": "عبد الله بن عمر بن الخطاب",
+          "student_id": 247,
+          "student_name": "سالم بن عبد الله بن عمر بن الخطاب",
+          "occurrences": 407,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 569,
+          "teacher_name": "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+          "student_id": 192,
+          "student_name": "سفيان بن عيينة بن أبي عمران : ميمون",
+          "occurrences": 400,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 40,
+          "teacher_name": "معمر بن راشد",
+          "student_id": 44,
+          "student_name": "عبد الرزاق بن همام بن نافع",
+          "occurrences": 394,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 48,
+          "teacher_name": "عبد الله بن عباس بن عبد المطلب",
+          "student_id": 606,
+          "student_name": "عكرمة",
+          "occurrences": 390,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 1408,
+          "teacher_name": "الليث بن سعد بن عبد الرحمن",
+          "student_id": 54,
+          "student_name": "قتيبة بن سعيد بن جميل بن طريف بن عبد الله ، ويقال : اسمه يحيى ، وقيل : علي",
+          "occurrences": 380,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 569,
+          "teacher_name": "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+          "student_id": 40,
+          "student_name": "معمر بن راشد",
+          "occurrences": 374,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 195,
+          "teacher_name": "جابر بن عبد الله بن عمرو بن حرام بن ثعلبة بن كعب بن غنم بن كعب بن سلمة بن سعد بن علي بن أسد بن ساردة بن تزيد بن جشم بن الخزرج",
+          "student_id": 104,
+          "student_name": "محمد بن مسلم بن تدرس",
+          "occurrences": 367,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 42,
+          "teacher_name": "سعيد بن المسيب بن حزن بن أبي وهب بن عمرو بن عائذ بن عمران بن مخزوم",
+          "student_id": 569,
+          "student_name": "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+          "occurrences": 358,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 48,
+          "teacher_name": "عبد الله بن عباس بن عبد المطلب",
+          "student_id": 536,
+          "student_name": "سعيد بن جبير بن هشام",
+          "occurrences": 350,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 4772,
+          "teacher_name": "يونس بن يزيد بن أبي النجاد ، ويقال : يونس بن يزيد بن مشكان بن أبي النجاد",
+          "student_id": 132,
+          "student_name": "عبد الله بن وهب بن مسلم",
+          "occurrences": 336,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 713,
+          "teacher_name": "نافع",
+          "student_id": 1638,
+          "student_name": "عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب",
+          "occurrences": 307,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 247,
+          "teacher_name": "سالم بن عبد الله بن عمر بن الخطاب",
+          "student_id": 569,
+          "student_name": "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+          "occurrences": 303,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 4,
+          "teacher_name": "عمرو بن دينار",
+          "student_id": 192,
+          "student_name": "سفيان بن عيينة بن أبي عمران : ميمون",
+          "occurrences": 294,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 467,
+          "teacher_name": "سليمان بن مهران",
+          "student_id": 26,
+          "student_name": "محمد بن خازم",
+          "occurrences": 288,
+          "support": [
+            "reciprocal"
+          ]
+        },
+        {
+          "teacher_id": 106,
+          "teacher_name": "عبد الرحمن بن صخر ، وقيل : عبد الرحمن بن غنم ، وقيل : عبد الله بن عائذ ، وقيل : عبد الله بن عامر ، وقيل : عبد الله بن عمرو ، وقيل : سكين بن وذمة ، وقيل : سكين بن هانئ ، وقيل : سكين بن مل ، وقيل : سكين بن صخر ، وقيل : عامر بن عبد شمس ، وقيل : عامر بن عمير ، وقيل : برير بن عشرقة ، وقيل : عبد نهم ، وقيل : عبد شمس ،  وقيل : غنم ، وقيل : عبيد بن غنم ، وقيل : عمرو بن غنم ،  وقيل : عمرو بن عامر ، وقيل : سعيد بن الحارث ، وقيل غير ذلك ، وقال هشام بن محمد الكلبي اسمه : عمير بن عامر بن ذي الشري بن طريف بن عيان بن أبي صعب بن هنية بن سعد بن ثعلبة بن سليم بن فهم بن غنم بن دوس بن عدثان بن عبد الله بن زهران بن كعب بن الحارث بن كعب بن عبد الله بن مالك بن نصر بن الأزد ، وهكذا قال خليفة بن خياط في نسبه إلا أنه قال عتاب بدل عيان ، ويقال: كان اسمه في الجاهلية عبد شمس فسماه رسول الله صلى الله عليه وسلم عبد الله",
+          "student_id": 566,
+          "student_name": "عبد الرحمن بن هرمز",
+          "occurrences": 284,
+          "support": [
+            "reciprocal"
+          ]
+        }
+      ]
+    },
+    "patterns_and_curriculum_overlap": {
+      "unique_complete_id_sequences": 23441,
+      "duplicate_sequence_rows": 3615,
+      "unique_directed_triads": 41564,
+      "curriculum_relationship_count": 65,
+      "curriculum_relationships_observed_in_real_test": 65,
+      "curriculum_relationships_not_observed_in_real_test": 0,
+      "curriculum_relationships_by_real_test_recurrence": [
+        {
+          "relationship_ids": "R0145",
+          "teacher_id": 569,
+          "teacher_name": "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+          "student_id": 4772,
+          "student_name": "يونس بن يزيد بن أبي النجاد ، ويقال : يونس بن يزيد بن مشكان بن أبي النجاد",
+          "real_test_occurrences": 553
+        },
+        {
+          "relationship_ids": "R0051, R0142",
+          "teacher_id": 569,
+          "teacher_name": "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+          "student_id": 192,
+          "student_name": "سفيان بن عيينة بن أبي عمران : ميمون",
+          "real_test_occurrences": 400
+        },
+        {
+          "relationship_ids": "R0057",
+          "teacher_id": 40,
+          "teacher_name": "معمر بن راشد",
+          "student_id": 44,
+          "student_name": "عبد الرزاق بن همام بن نافع",
+          "real_test_occurrences": 394
+        },
+        {
+          "relationship_ids": "R0101",
+          "teacher_id": 1408,
+          "teacher_name": "الليث بن سعد بن عبد الرحمن",
+          "student_id": 54,
+          "student_name": "قتيبة بن سعيد بن جميل بن طريف بن عبد الله ، ويقال : اسمه يحيى ، وقيل : علي",
+          "real_test_occurrences": 380
+        },
+        {
+          "relationship_ids": "R0088",
+          "teacher_id": 713,
+          "teacher_name": "نافع",
+          "student_id": 1638,
+          "student_name": "عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب",
+          "real_test_occurrences": 307
+        },
+        {
+          "relationship_ids": "R0229",
+          "teacher_id": 4,
+          "teacher_name": "عمرو بن دينار",
+          "student_id": 192,
+          "student_name": "سفيان بن عيينة بن أبي عمران : ميمون",
+          "real_test_occurrences": 294
+        },
+        {
+          "relationship_ids": "R0048",
+          "teacher_id": 569,
+          "teacher_name": "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+          "student_id": 901,
+          "student_name": "عقيل بن خالد بن عقيل",
+          "real_test_occurrences": 218
+        },
+        {
+          "relationship_ids": "R0005, R0104",
+          "teacher_id": 565,
+          "teacher_name": "أيوب بن أبي تميمة : كيسان",
+          "student_id": 663,
+          "student_name": "حماد بن زيد بن درهم",
+          "real_test_occurrences": 193
+        },
+        {
+          "relationship_ids": "R0163",
+          "teacher_id": 1314,
+          "teacher_name": "إبراهيم بن يزيد بن قيس بن الأسود بن عمرو بن ربيعة بن ذهل بن ربيعة بن ذهل بن سعد بن مالك بن النخع",
+          "student_id": 467,
+          "student_name": "سليمان بن مهران",
+          "real_test_occurrences": 188
+        },
+        {
+          "relationship_ids": "R0243",
+          "teacher_id": 1990,
+          "teacher_name": "عطاء بن أبي رباح : أسلم",
+          "student_id": 110,
+          "student_name": "عبد الملك بن عبد العزيز بن جريج",
+          "real_test_occurrences": 148
+        },
+        {
+          "relationship_ids": "R0233",
+          "teacher_id": 104,
+          "teacher_name": "محمد بن مسلم بن تدرس",
+          "student_id": 110,
+          "student_name": "عبد الملك بن عبد العزيز بن جريج",
+          "real_test_occurrences": 135
+        },
+        {
+          "relationship_ids": "R0165",
+          "teacher_id": 1314,
+          "teacher_name": "إبراهيم بن يزيد بن قيس بن الأسود بن عمرو بن ربيعة بن ذهل بن ربيعة بن ذهل بن سعد بن مالك بن النخع",
+          "student_id": 698,
+          "student_name": "منصور بن المعتمر بن عبد الله بن ربيعة ، ويقال : ابن المعتمر بن عتاب بن عبد الله بن ربيعة ، ويقال: ابن المعتمر بن عتاب بن فرقد",
+          "real_test_occurrences": 130
+        },
+        {
+          "relationship_ids": "R0085, R0096",
+          "teacher_id": 713,
+          "teacher_name": "نافع",
+          "student_id": 565,
+          "student_name": "أيوب بن أبي تميمة : كيسان",
+          "real_test_occurrences": 122
+        },
+        {
+          "relationship_ids": "R0087",
+          "teacher_id": 565,
+          "teacher_name": "أيوب بن أبي تميمة : كيسان",
+          "student_id": 360,
+          "student_name": "إسماعيل بن إبراهيم بن مقسم",
+          "real_test_occurrences": 121
+        },
+        {
+          "relationship_ids": "R0144",
+          "teacher_id": 569,
+          "teacher_name": "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+          "student_id": 400,
+          "student_name": "صالح بن كيسان",
+          "real_test_occurrences": 114
+        },
+        {
+          "relationship_ids": "R0090",
+          "teacher_id": 713,
+          "teacher_name": "نافع",
+          "student_id": 664,
+          "student_name": "مالك بن أنس بن مالك بن أبي عامر بن عمرو بن الحارث بن غيمان بن خثيل بن عمرو بن الحارث",
+          "real_test_occurrences": 114
+        },
+        {
+          "relationship_ids": "R0020",
+          "teacher_id": 467,
+          "teacher_name": "سليمان بن مهران",
+          "student_id": 925,
+          "student_name": "جرير بن عبد الحميد بن قرط",
+          "real_test_occurrences": 101
+        },
+        {
+          "relationship_ids": "R0058",
+          "teacher_id": 40,
+          "teacher_name": "معمر بن راشد",
+          "student_id": 179,
+          "student_name": "عبد الله بن المبارك بن واضح",
+          "real_test_occurrences": 93
+        },
+        {
+          "relationship_ids": "R0133",
+          "teacher_id": 173,
+          "teacher_name": "هشام بن عروة بن الزبير بن العوام",
+          "student_id": 85,
+          "student_name": "حماد بن أسامة بن زيد",
+          "real_test_occurrences": 82
+        },
+        {
+          "relationship_ids": "R0013",
+          "teacher_id": 14419,
+          "teacher_name": "همام بن منبه بن كامل بن سيج",
+          "student_id": 40,
+          "student_name": "معمر بن راشد",
+          "real_test_occurrences": 71
+        },
+        {
+          "relationship_ids": "R0137",
+          "teacher_id": 173,
+          "teacher_name": "هشام بن عروة بن الزبير بن العوام",
+          "student_id": 677,
+          "student_name": "عبدة بن سليمان ، يقال : اسمه عبد الرحمن بن سليمان بن حاجب بن زرارة بن عبد الرحمن بن صرد بن سمير بن مليل بن عبد الله بن أبي بكر بن كلاب",
+          "real_test_occurrences": 70
+        },
+        {
+          "relationship_ids": "R0053",
+          "teacher_id": 288,
+          "teacher_name": "سعيد بن أبي سعيد : كيسان",
+          "student_id": 1408,
+          "student_name": "الليث بن سعد بن عبد الرحمن",
+          "real_test_occurrences": 68
+        },
+        {
+          "relationship_ids": "R0102, R0103",
+          "teacher_id": 713,
+          "teacher_name": "نافع",
+          "student_id": 1921,
+          "student_name": "موسى بن عقبة بن أبي عياش",
+          "real_test_occurrences": 65
+        },
+        {
+          "relationship_ids": "R0210",
+          "teacher_id": 536,
+          "teacher_name": "سعيد بن جبير بن هشام",
+          "student_id": 2591,
+          "student_name": "جعفر بن إياس ، وهو : ابن أبي وحشية",
+          "real_test_occurrences": 61
+        },
+        {
+          "relationship_ids": "R0175",
+          "teacher_id": 391,
+          "teacher_name": "ثابت بن أسلم",
+          "student_id": 663,
+          "student_name": "حماد بن زيد بن درهم",
+          "real_test_occurrences": 58
+        },
+        {
+          "relationship_ids": "R0040",
+          "teacher_id": 2433,
+          "teacher_name": "عبد الله بن ذكوان",
+          "student_id": 192,
+          "student_name": "سفيان بن عيينة بن أبي عمران : ميمون",
+          "real_test_occurrences": 55
+        },
+        {
+          "relationship_ids": "R0072",
+          "teacher_id": 3472,
+          "teacher_name": "أبو زرعة بن عمرو بن جرير بن عبد الله ، قيل : اسمه هرم ، وقيل : عمرو ، وقيل : عبد الله ، وقيل : عبد الرحمن ، وقيل : جرير",
+          "student_id": 6593,
+          "student_name": "عمارة بن القعقاع بن شبرمة",
+          "real_test_occurrences": 53
+        },
+        {
+          "relationship_ids": "R0209",
+          "teacher_id": 606,
+          "teacher_name": "عكرمة",
+          "student_id": 2277,
+          "student_name": "خالد بن مهران",
+          "real_test_occurrences": 47
+        },
+        {
+          "relationship_ids": "R0086",
+          "teacher_id": 1638,
+          "teacher_name": "عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب",
+          "student_id": 818,
+          "student_name": "عبد الله بن نمير",
+          "real_test_occurrences": 44
+        },
+        {
+          "relationship_ids": "R0138",
+          "teacher_id": 173,
+          "teacher_name": "هشام بن عروة بن الزبير بن العوام",
+          "student_id": 147,
+          "student_name": "وكيع بن الجراح بن مليح",
+          "real_test_occurrences": 40
+        },
+        {
+          "relationship_ids": "R0097",
+          "teacher_id": 713,
+          "teacher_name": "نافع",
+          "student_id": 1408,
+          "student_name": "الليث بن سعد بن عبد الرحمن",
+          "real_test_occurrences": 40
+        },
+        {
+          "relationship_ids": "R0071",
+          "teacher_id": 4977,
+          "teacher_name": "سلمان",
+          "student_id": 4802,
+          "student_name": "يزيد بن كيسان",
+          "real_test_occurrences": 40
+        },
+        {
+          "relationship_ids": "R0066",
+          "teacher_id": 1384,
+          "teacher_name": "العلاء بن عبد الرحمن بن يعقوب",
+          "student_id": 14,
+          "student_name": "إسماعيل بن جعفر بن أبي كثير",
+          "real_test_occurrences": 39
+        },
+        {
+          "relationship_ids": "R0224",
+          "teacher_id": 2328,
+          "teacher_name": "عوف بن مالك بن نضلة",
+          "student_id": 51,
+          "student_name": "عمرو بن عبد الله بن عبيد ،  ويقال :  عمرو بن عبد الله بن علي  ، ويقال :  عمرو بن عبد الله بن أبي شعيرة :  ذو يحمد",
+          "real_test_occurrences": 38
+        },
+        {
+          "relationship_ids": "R0129",
+          "teacher_id": 173,
+          "teacher_name": "هشام بن عروة بن الزبير بن العوام",
+          "student_id": 198,
+          "student_name": "يحيى بن سعيد بن فروخ",
+          "real_test_occurrences": 37
+        },
+        {
+          "relationship_ids": "R0056",
+          "teacher_id": 288,
+          "teacher_name": "سعيد بن أبي سعيد : كيسان",
+          "student_id": 712,
+          "student_name": "محمد بن عجلان",
+          "real_test_occurrences": 37
+        },
+        {
+          "relationship_ids": "R0197",
+          "teacher_id": 3239,
+          "teacher_name": "عبد العزيز بن صهيب",
+          "student_id": 1295,
+          "student_name": "عبد الوارث بن سعيد بن ذكوان",
+          "real_test_occurrences": 35
+        },
+        {
+          "relationship_ids": "R0140",
+          "teacher_id": 173,
+          "teacher_name": "هشام بن عروة بن الزبير بن العوام",
+          "student_id": 818,
+          "student_name": "عبد الله بن نمير",
+          "real_test_occurrences": 33
+        },
+        {
+          "relationship_ids": "R0230",
+          "teacher_id": 104,
+          "teacher_name": "محمد بن مسلم بن تدرس",
+          "student_id": 434,
+          "student_name": "سفيان بن سعيد بن مسروق",
+          "real_test_occurrences": 31
+        },
+        {
+          "relationship_ids": "R0130",
+          "teacher_id": 173,
+          "teacher_name": "هشام بن عروة بن الزبير بن العوام",
+          "student_id": 192,
+          "student_name": "سفيان بن عيينة بن أبي عمران : ميمون",
+          "real_test_occurrences": 31
+        },
+        {
+          "relationship_ids": "R0201",
+          "teacher_id": 3239,
+          "teacher_name": "عبد العزيز بن صهيب",
+          "student_id": 360,
+          "student_name": "إسماعيل بن إبراهيم بن مقسم",
+          "real_test_occurrences": 30
+        },
+        {
+          "relationship_ids": "R0089",
+          "teacher_id": 713,
+          "teacher_name": "نافع",
+          "student_id": 3847,
+          "student_name": "جويرية بن أسماء بن عبيد بن مخارق ، ويقال : مخراق",
+          "real_test_occurrences": 25
+        },
+        {
+          "relationship_ids": "R0242",
+          "teacher_id": 104,
+          "teacher_name": "محمد بن مسلم بن تدرس",
+          "student_id": 1408,
+          "student_name": "الليث بن سعد بن عبد الرحمن",
+          "real_test_occurrences": 24
+        },
+        {
+          "relationship_ids": "R0136",
+          "teacher_id": 173,
+          "teacher_name": "هشام بن عروة بن الزبير بن العوام",
+          "student_id": 663,
+          "student_name": "حماد بن زيد بن درهم",
+          "real_test_occurrences": 23
+        },
+        {
+          "relationship_ids": "R0139",
+          "teacher_id": 173,
+          "teacher_name": "هشام بن عروة بن الزبير بن العوام",
+          "student_id": 551,
+          "student_name": "علي بن مسهر  بن علي بن عمير بن عاصم بن عبيد بن مسهر",
+          "real_test_occurrences": 21
+        },
+        {
+          "relationship_ids": "R0135",
+          "teacher_id": 173,
+          "teacher_name": "هشام بن عروة بن الزبير بن العوام",
+          "student_id": 434,
+          "student_name": "سفيان بن سعيد بن مسروق",
+          "real_test_occurrences": 20
+        },
+        {
+          "relationship_ids": "R0116",
+          "teacher_id": 1167,
+          "teacher_name": "القاسم بن محمد بن أبي بكر الصديق",
+          "student_id": 6329,
+          "student_name": "أفلح بن حميد بن نافع",
+          "real_test_occurrences": 20
+        },
+        {
+          "relationship_ids": "R0028",
+          "teacher_id": 2115,
+          "teacher_name": "سهيل بن أبي صالح : ذكوان",
+          "student_id": 1026,
+          "student_name": "عبد العزيز بن محمد بن عبيد بن أبي عبيد",
+          "real_test_occurrences": 20
+        },
+        {
+          "relationship_ids": "R0218",
+          "teacher_id": 536,
+          "teacher_name": "سعيد بن جبير بن هشام",
+          "student_id": 1603,
+          "student_name": "حبيب بن أبي ثابت : قيس بن دينار ، ويقال : قيس بن هند ويقال : هند",
+          "real_test_occurrences": 19
+        },
+        {
+          "relationship_ids": "R0095",
+          "teacher_id": 713,
+          "teacher_name": "نافع",
+          "student_id": 110,
+          "student_name": "عبد الملك بن عبد العزيز بن جريج",
+          "real_test_occurrences": 19
+        },
+        {
+          "relationship_ids": "R0113",
+          "teacher_id": 735,
+          "teacher_name": "عبد الله بن دينار",
+          "student_id": 14,
+          "student_name": "إسماعيل بن جعفر بن أبي كثير",
+          "real_test_occurrences": 19
+        },
+        {
+          "relationship_ids": "R0114",
+          "teacher_id": 735,
+          "teacher_name": "عبد الله بن دينار",
+          "student_id": 434,
+          "student_name": "سفيان بن سعيد بن مسروق",
+          "real_test_occurrences": 19
+        },
+        {
+          "relationship_ids": "R0207",
+          "teacher_id": 606,
+          "teacher_name": "عكرمة",
+          "student_id": 1955,
+          "student_name": "يزيد بن أبي سعيد",
+          "real_test_occurrences": 18
+        },
+        {
+          "relationship_ids": "R0241",
+          "teacher_id": 104,
+          "teacher_name": "محمد بن مسلم بن تدرس",
+          "student_id": 1134,
+          "student_name": "زهير بن معاوية بن حديج بن الرحيل بن زهير بن خيثمة",
+          "real_test_occurrences": 17
+        },
+        {
+          "relationship_ids": "R0026",
+          "teacher_id": 2115,
+          "teacher_name": "سهيل بن أبي صالح : ذكوان",
+          "student_id": 925,
+          "student_name": "جرير بن عبد الحميد بن قرط",
+          "real_test_occurrences": 17
+        },
+        {
+          "relationship_ids": "R0203",
+          "teacher_id": 536,
+          "teacher_name": "سعيد بن جبير بن هشام",
+          "student_id": 23,
+          "student_name": "عطاء بن السائب بن مالك ، ويقال : زيد ، ويقال : يزيد",
+          "real_test_occurrences": 16
+        },
+        {
+          "relationship_ids": "R0076",
+          "teacher_id": 1384,
+          "teacher_name": "العلاء بن عبد الرحمن بن يعقوب",
+          "student_id": 1026,
+          "student_name": "عبد العزيز بن محمد بن عبيد بن أبي عبيد",
+          "real_test_occurrences": 16
+        },
+        {
+          "relationship_ids": "R0099",
+          "teacher_id": 1638,
+          "teacher_name": "عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب",
+          "student_id": 757,
+          "student_name": "أنس بن عياض بن ضمرة ، ويقال : ابن عياض بن جعدبة ، ويقال : ابن عياض بن عبد الرحمن",
+          "real_test_occurrences": 16
+        },
+        {
+          "relationship_ids": "R0238",
+          "teacher_id": 104,
+          "teacher_name": "محمد بن مسلم بن تدرس",
+          "student_id": 67,
+          "student_name": "هشام بن أبي عبد الله : سنبر",
+          "real_test_occurrences": 14
+        },
+        {
+          "relationship_ids": "R0067",
+          "teacher_id": 416,
+          "teacher_name": "محمد بن زياد",
+          "student_id": 3745,
+          "student_name": "الربيع بن مسلم",
+          "real_test_occurrences": 12
+        },
+        {
+          "relationship_ids": "R0232",
+          "teacher_id": 104,
+          "teacher_name": "محمد بن مسلم بن تدرس",
+          "student_id": 3901,
+          "student_name": "معقل بن عبيد الله",
+          "real_test_occurrences": 11
+        },
+        {
+          "relationship_ids": "R0038",
+          "teacher_id": 17,
+          "teacher_name": "محمد بن عمرو بن علقمة بن وقاص",
+          "student_id": 778,
+          "student_name": "محمد بن بشر بن الفرافصة بن المختار بن رديح",
+          "real_test_occurrences": 10
+        },
+        {
+          "relationship_ids": "R0100",
+          "teacher_id": 713,
+          "teacher_name": "نافع",
+          "student_id": 4684,
+          "student_name": "الضحاك بن عثمان بن عبد الله بن خالد بن حزام",
+          "real_test_occurrences": 10
+        },
+        {
+          "relationship_ids": "R0043",
+          "teacher_id": 2433,
+          "teacher_name": "عبد الله بن ذكوان",
+          "student_id": 1861,
+          "student_name": "ورقاء بن عمر بن كليب",
+          "real_test_occurrences": 8
+        },
+        {
+          "relationship_ids": "R0010",
+          "teacher_id": 1092,
+          "teacher_name": "عبيدة بن سفيان بن الحارث بن الحضرمي : عبد الله بن عماد بن أكبر",
+          "student_id": 2739,
+          "student_name": "إسماعيل بن أبي حكيم",
+          "real_test_occurrences": 2
+        }
+      ],
+      "tier_a_position_coverage": {
+        "narrators_present": 164,
+        "narrators_observed_first": 26,
+        "narrators_observed_middle": 161,
+        "narrators_observed_last": 119
+      },
+      "top_directed_triads_student_to_teacher": [
+        {
+          "ids": [
+            173,
+            874,
+            342
+          ],
+          "names": [
+            "هشام بن عروة بن الزبير بن العوام",
+            "عروة بن الزبير بن العوام بن خويلد بن أسد بن عبد العزي بن قصي",
+            "عائشة بنت أبي بكر الصديق"
+          ],
+          "occurrences": 399
+        },
+        {
+          "ids": [
+            770,
+            248,
+            905
+          ],
+          "names": [
+            "محمد بن بشار بن عثمان بن داود بن كيسان",
+            "محمد بن جعفر",
+            "شعبة بن الحجاج بن الورد"
+          ],
+          "occurrences": 386
+        },
+        {
+          "ids": [
+            569,
+            874,
+            342
+          ],
+          "names": [
+            "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+            "عروة بن الزبير بن العوام بن خويلد بن أسد بن عبد العزي بن قصي",
+            "عائشة بنت أبي بكر الصديق"
+          ],
+          "occurrences": 321
+        },
+        {
+          "ids": [
+            132,
+            4772,
+            569
+          ],
+          "names": [
+            "عبد الله بن وهب بن مسلم",
+            "يونس بن يزيد بن أبي النجاد ، ويقال : يونس بن يزيد بن مشكان بن أبي النجاد",
+            "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب"
+          ],
+          "occurrences": 318
+        },
+        {
+          "ids": [
+            569,
+            247,
+            120
+          ],
+          "names": [
+            "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+            "سالم بن عبد الله بن عمر بن الخطاب",
+            "عبد الله بن عمر بن الخطاب"
+          ],
+          "occurrences": 281
+        },
+        {
+          "ids": [
+            1638,
+            713,
+            120
+          ],
+          "names": [
+            "عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب",
+            "نافع",
+            "عبد الله بن عمر بن الخطاب"
+          ],
+          "occurrences": 279
+        },
+        {
+          "ids": [
+            569,
+            42,
+            106
+          ],
+          "names": [
+            "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+            "سعيد بن المسيب بن حزن بن أبي وهب بن عمرو بن عائذ بن عمران بن مخزوم",
+            "عبد الرحمن بن صخر ، وقيل : عبد الرحمن بن غنم ، وقيل : عبد الله بن عائذ ، وقيل : عبد الله بن عامر ، وقيل : عبد الله بن عمرو ، وقيل : سكين بن وذمة ، وقيل : سكين بن هانئ ، وقيل : سكين بن مل ، وقيل : سكين بن صخر ، وقيل : عامر بن عبد شمس ، وقيل : عامر بن عمير ، وقيل : برير بن عشرقة ، وقيل : عبد نهم ، وقيل : عبد شمس ،  وقيل : غنم ، وقيل : عبيد بن غنم ، وقيل : عمرو بن غنم ،  وقيل : عمرو بن عامر ، وقيل : سعيد بن الحارث ، وقيل غير ذلك ، وقال هشام بن محمد الكلبي اسمه : عمير بن عامر بن ذي الشري بن طريف بن عيان بن أبي صعب بن هنية بن سعد بن ثعلبة بن سليم بن فهم بن غنم بن دوس بن عدثان بن عبد الله بن زهران بن كعب بن الحارث بن كعب بن عبد الله بن مالك بن نصر بن الأزد ، وهكذا قال خليفة بن خياط في نسبه إلا أنه قال عتاب بدل عيان ، ويقال: كان اسمه في الجاهلية عبد شمس فسماه رسول الله صلى الله عليه وسلم عبد الله"
+          ],
+          "occurrences": 233
+        },
+        {
+          "ids": [
+            1408,
+            901,
+            569
+          ],
+          "names": [
+            "الليث بن سعد بن عبد الرحمن",
+            "عقيل بن خالد بن عقيل",
+            "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب"
+          ],
+          "occurrences": 198
+        },
+        {
+          "ids": [
+            2433,
+            566,
+            106
+          ],
+          "names": [
+            "عبد الله بن ذكوان",
+            "عبد الرحمن بن هرمز",
+            "عبد الرحمن بن صخر ، وقيل : عبد الرحمن بن غنم ، وقيل : عبد الله بن عائذ ، وقيل : عبد الله بن عامر ، وقيل : عبد الله بن عمرو ، وقيل : سكين بن وذمة ، وقيل : سكين بن هانئ ، وقيل : سكين بن مل ، وقيل : سكين بن صخر ، وقيل : عامر بن عبد شمس ، وقيل : عامر بن عمير ، وقيل : برير بن عشرقة ، وقيل : عبد نهم ، وقيل : عبد شمس ،  وقيل : غنم ، وقيل : عبيد بن غنم ، وقيل : عمرو بن غنم ،  وقيل : عمرو بن عامر ، وقيل : سعيد بن الحارث ، وقيل غير ذلك ، وقال هشام بن محمد الكلبي اسمه : عمير بن عامر بن ذي الشري بن طريف بن عيان بن أبي صعب بن هنية بن سعد بن ثعلبة بن سليم بن فهم بن غنم بن دوس بن عدثان بن عبد الله بن زهران بن كعب بن الحارث بن كعب بن عبد الله بن مالك بن نصر بن الأزد ، وهكذا قال خليفة بن خياط في نسبه إلا أنه قال عتاب بدل عيان ، ويقال: كان اسمه في الجاهلية عبد شمس فسماه رسول الله صلى الله عليه وسلم عبد الله"
+          ],
+          "occurrences": 194
+        },
+        {
+          "ids": [
+            44,
+            40,
+            569
+          ],
+          "names": [
+            "عبد الرزاق بن همام بن نافع",
+            "معمر بن راشد",
+            "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب"
+          ],
+          "occurrences": 184
+        },
+        {
+          "ids": [
+            93,
+            5980,
+            368
+          ],
+          "names": [
+            "عمرو بن شعيب بن محمد بن عبد الله بن عمرو بن العاص",
+            "شعيب بن محمد بن عبد الله بن عمرو بن العاص ، وقد ينسب إلى جده",
+            "عبد الله بن عمرو بن العاص بن وائل بن هاشم بن سعيد بن سعد بن سهم بن عمرو بن هصيص بن كعب بن لؤي بن غالب"
+          ],
+          "occurrences": 172
+        },
+        {
+          "ids": [
+            569,
+            573,
+            48
+          ],
+          "names": [
+            "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+            "عبيد الله بن عبد الله بن عتبة بن مسعود",
+            "عبد الله بن عباس بن عبد المطلب"
+          ],
+          "occurrences": 166
+        },
+        {
+          "ids": [
+            115,
+            3056,
+            569
+          ],
+          "names": [
+            "الحكم بن نافع",
+            "شعيب بن أبي حمزة : دينار",
+            "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب"
+          ],
+          "occurrences": 159
+        },
+        {
+          "ids": [
+            532,
+            770,
+            248
+          ],
+          "names": [
+            "محمد بن المثنى بن عبيد بن قيس بن دينار",
+            "محمد بن بشار بن عثمان بن داود بن كيسان",
+            "محمد بن جعفر"
+          ],
+          "occurrences": 145
+        },
+        {
+          "ids": [
+            1314,
+            1136,
+            342
+          ],
+          "names": [
+            "إبراهيم بن يزيد بن قيس بن الأسود بن عمرو بن ربيعة بن ذهل بن ربيعة بن ذهل بن سعد بن مالك بن النخع",
+            "الأسود بن يزيد بن قيس",
+            "عائشة بنت أبي بكر الصديق"
+          ],
+          "occurrences": 139
+        },
+        {
+          "ids": [
+            569,
+            303,
+            106
+          ],
+          "names": [
+            "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+            "أبو سلمة بن عبد الرحمن بن عوف بن عبد عوف بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب ، قيل : اسمه عبد الله ، وقيل : إسماعيل ، وقيل : اسمه وكنيته واحد",
+            "عبد الرحمن بن صخر ، وقيل : عبد الرحمن بن غنم ، وقيل : عبد الله بن عائذ ، وقيل : عبد الله بن عامر ، وقيل : عبد الله بن عمرو ، وقيل : سكين بن وذمة ، وقيل : سكين بن هانئ ، وقيل : سكين بن مل ، وقيل : سكين بن صخر ، وقيل : عامر بن عبد شمس ، وقيل : عامر بن عمير ، وقيل : برير بن عشرقة ، وقيل : عبد نهم ، وقيل : عبد شمس ،  وقيل : غنم ، وقيل : عبيد بن غنم ، وقيل : عمرو بن غنم ،  وقيل : عمرو بن عامر ، وقيل : سعيد بن الحارث ، وقيل غير ذلك ، وقال هشام بن محمد الكلبي اسمه : عمير بن عامر بن ذي الشري بن طريف بن عيان بن أبي صعب بن هنية بن سعد بن ثعلبة بن سليم بن فهم بن غنم بن دوس بن عدثان بن عبد الله بن زهران بن كعب بن الحارث بن كعب بن عبد الله بن مالك بن نصر بن الأزد ، وهكذا قال خليفة بن خياط في نسبه إلا أنه قال عتاب بدل عيان ، ويقال: كان اسمه في الجاهلية عبد شمس فسماه رسول الله صلى الله عليه وسلم عبد الله"
+          ],
+          "occurrences": 133
+        },
+        {
+          "ids": [
+            467,
+            490,
+            106
+          ],
+          "names": [
+            "سليمان بن مهران",
+            "ذكوان",
+            "عبد الرحمن بن صخر ، وقيل : عبد الرحمن بن غنم ، وقيل : عبد الله بن عائذ ، وقيل : عبد الله بن عامر ، وقيل : عبد الله بن عمرو ، وقيل : سكين بن وذمة ، وقيل : سكين بن هانئ ، وقيل : سكين بن مل ، وقيل : سكين بن صخر ، وقيل : عامر بن عبد شمس ، وقيل : عامر بن عمير ، وقيل : برير بن عشرقة ، وقيل : عبد نهم ، وقيل : عبد شمس ،  وقيل : غنم ، وقيل : عبيد بن غنم ، وقيل : عمرو بن غنم ،  وقيل : عمرو بن عامر ، وقيل : سعيد بن الحارث ، وقيل غير ذلك ، وقال هشام بن محمد الكلبي اسمه : عمير بن عامر بن ذي الشري بن طريف بن عيان بن أبي صعب بن هنية بن سعد بن ثعلبة بن سليم بن فهم بن غنم بن دوس بن عدثان بن عبد الله بن زهران بن كعب بن الحارث بن كعب بن عبد الله بن مالك بن نصر بن الأزد ، وهكذا قال خليفة بن خياط في نسبه إلا أنه قال عتاب بدل عيان ، ويقال: كان اسمه في الجاهلية عبد شمس فسماه رسول الله صلى الله عليه وسلم عبد الله"
+          ],
+          "occurrences": 128
+        },
+        {
+          "ids": [
+            2115,
+            490,
+            106
+          ],
+          "names": [
+            "سهيل بن أبي صالح : ذكوان",
+            "ذكوان",
+            "عبد الرحمن بن صخر ، وقيل : عبد الرحمن بن غنم ، وقيل : عبد الله بن عائذ ، وقيل : عبد الله بن عامر ، وقيل : عبد الله بن عمرو ، وقيل : سكين بن وذمة ، وقيل : سكين بن هانئ ، وقيل : سكين بن مل ، وقيل : سكين بن صخر ، وقيل : عامر بن عبد شمس ، وقيل : عامر بن عمير ، وقيل : برير بن عشرقة ، وقيل : عبد نهم ، وقيل : عبد شمس ،  وقيل : غنم ، وقيل : عبيد بن غنم ، وقيل : عمرو بن غنم ،  وقيل : عمرو بن عامر ، وقيل : سعيد بن الحارث ، وقيل غير ذلك ، وقال هشام بن محمد الكلبي اسمه : عمير بن عامر بن ذي الشري بن طريف بن عيان بن أبي صعب بن هنية بن سعد بن ثعلبة بن سليم بن فهم بن غنم بن دوس بن عدثان بن عبد الله بن زهران بن كعب بن الحارث بن كعب بن عبد الله بن مالك بن نصر بن الأزد ، وهكذا قال خليفة بن خياط في نسبه إلا أنه قال عتاب بدل عيان ، ويقال: كان اسمه في الجاهلية عبد شمس فسماه رسول الله صلى الله عليه وسلم عبد الله"
+          ],
+          "occurrences": 123
+        },
+        {
+          "ids": [
+            8830,
+            132,
+            4772
+          ],
+          "names": [
+            "حرملة بن يحيى بن عبد الله بن حرملة بن عمران بن قراد",
+            "عبد الله بن وهب بن مسلم",
+            "يونس بن يزيد بن أبي النجاد ، ويقال : يونس بن يزيد بن مشكان بن أبي النجاد"
+          ],
+          "occurrences": 122
+        },
+        {
+          "ids": [
+            110,
+            104,
+            195
+          ],
+          "names": [
+            "عبد الملك بن عبد العزيز بن جريج",
+            "محمد بن مسلم بن تدرس",
+            "جابر بن عبد الله بن عمرو بن حرام بن ثعلبة بن كعب بن غنم بن كعب بن سلمة بن سعد بن علي بن أسد بن ساردة بن تزيد بن جشم بن الخزرج"
+          ],
+          "occurrences": 116
+        },
+        {
+          "ids": [
+            1699,
+            400,
+            569
+          ],
+          "names": [
+            "إبراهيم بن سعد بن إبراهيم بن عبد الرحمن بن عوف",
+            "صالح بن كيسان",
+            "محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب"
+          ],
+          "occurrences": 111
+        },
+        {
+          "ids": [
+            905,
+            369,
+            8
+          ],
+          "names": [
+            "شعبة بن الحجاج بن الورد",
+            "قتادة بن دعامة بن قتادة بن عزيز بن عمرو ابن ربيعة بن عمرو بن الحارث بن سدوس  ، ويقال :  قتادة بن دعامة ابن عكابة بن عزيز بن كريم بن عمرو بن الحارث بن سدوس بن شيبان بن ذهل بن ثعلبة بن عكابة بن صعب بن علي بن بكر ابن وائل",
+            "أنس بن مالك بن النضر بن ضمضم بن زيد بن حرام بن جندب بن عامر بن غنم بن عدي بن النجار"
+          ],
+          "occurrences": 110
+        },
+        {
+          "ids": [
+            365,
+            369,
+            8
+          ],
+          "names": [
+            "سعيد بن أبي عروبة : مهران",
+            "قتادة بن دعامة بن قتادة بن عزيز بن عمرو ابن ربيعة بن عمرو بن الحارث بن سدوس  ، ويقال :  قتادة بن دعامة ابن عكابة بن عزيز بن كريم بن عمرو بن الحارث بن سدوس بن شيبان بن ذهل بن ثعلبة بن عكابة بن صعب بن علي بن بكر ابن وائل",
+            "أنس بن مالك بن النضر بن ضمضم بن زيد بن حرام بن جندب بن عامر بن غنم بن عدي بن النجار"
+          ],
+          "occurrences": 103
+        },
+        {
+          "ids": [
+            565,
+            713,
+            120
+          ],
+          "names": [
+            "أيوب بن أبي تميمة : كيسان",
+            "نافع",
+            "عبد الله بن عمر بن الخطاب"
+          ],
+          "occurrences": 103
+        },
+        {
+          "ids": [
+            334,
+            1422,
+            905
+          ],
+          "names": [
+            "عبيد الله بن معاذ بن معاذ بن نصر بن حسان بن الحر بن مالك بن الخشخاش",
+            "معاذ بن معاذ بن نصر بن حسان بن الحر بن مالك بن الخشخاش",
+            "شعبة بن الحجاج بن الورد"
+          ],
+          "occurrences": 102
+        }
+      ]
+    }
+  },
+  "repository_documentation": {
+    "readme_claimed_v1_artificial_train_validation_count": 279625,
+    "observed_v1_artificial_train_validation_count": 279328,
+    "readme_claimed_lite_artificial_train_validation_count": 39147,
+    "observed_lite_artificial_train_validation_count": 39147,
+    "notebook_code_cell_count": 29,
+    "notebook_references_test_files": true,
+    "notebook_is_product_source": false
+  },
+  "requirement_assessment": {
+    "who": {
+      "status": "strong_existing_source",
+      "usable_assets": [
+        "Narrators data.csv",
+        "real test labels plus sanad name forms"
+      ],
+      "expansion": "Real test rows can add observed chain-context name forms and recurrence, but do not add new biography fields.",
+      "remaining_gap": "No authoritative preferred familiar-name field for every learning context; display-name selection remains curriculum-aware."
+    },
+    "where": {
+      "status": "no_material_repository_expansion",
+      "usable_assets": [
+        "Narrators data.csv location fields and location-bearing nasab"
+      ],
+      "expansion": "No separate gazetteer, coordinates, place-role authority, or travel evidence exists in the repository.",
+      "remaining_gap": "Principal-place selection, place normalization, coordinates, and ambiguous role review remain project work."
+    },
+    "when": {
+      "status": "partial_existing_source",
+      "usable_assets": [
+        "Narrators data.csv birth_year, death_year, tabaqa",
+        "real sanad adjacency"
+      ],
+      "expansion": "Real chains can provide observed connected narrators for relative chronology.",
+      "remaining_gap": "Dates remain incomplete/disputed; no event-level dating or authenticated chain occurrence date is supplied."
+    },
+    "how_regarded": {
+      "status": "strong_raw_wording_partial_structure",
+      "usable_assets": [
+        "Narrators data.csv Ibnhajar_rank and zahabi_rank"
+      ],
+      "expansion": "No additional grading corpus or structured caveat taxonomy exists in the repository.",
+      "remaining_gap": "Headline extraction, caveat modelling, source-edition citation, and scholarly review remain required."
+    },
+    "connections": {
+      "status": "material_repository_expansion",
+      "usable_assets": [
+        "Narrators data.csv narrated_from/narrated_to",
+        "real sanads.test plus labels.test"
+      ],
+      "expansion": "Real identified chains can support observed adjacency, real-corpus recurrence, name-form evidence, and ranking distinct from raw graph degree.",
+      "remaining_gap": "Rows lack book/hadith IDs in the repository files; source traceability and licensing must be resolved before scholarly or public-product claims."
+    },
+    "memorable_facts": {
+      "status": "no_material_repository_expansion",
+      "usable_assets": [
+        "Narrators data.csv laqab, shuhra, nasab, family, places, madhhab, grading wording"
+      ],
+      "expansion": "The additional sanad corpora add recurrence/network facts, not biographical anecdotes.",
+      "remaining_gap": "Distinctive fact selection and richer source-backed biography still require other sources and review."
+    }
+  },
+  "opportunity_assessment": [
+    {
+      "opportunity": "Real-chain atlas",
+      "value": "Let students explore recurring identified chains and move between narrators, pairs, and full chain contexts.",
+      "supporting_data": "27,056 aligned real sanad rows; 6,378 identified narrators; 25,713 distinct directed adjacent pairs.",
+      "feasibility": "high_for_private_prototype",
+      "blocker": "Rows have no book, hadith, chapter, or external source identifier in the repository files."
+    },
+    {
+      "opportunity": "Evidence-based relationship salience",
+      "value": "Rank teachers and students by observed recurrence in the real test corpus instead of raw graph degree or subjective fame.",
+      "supporting_data": "123,848 adjacency occurrences; 96.07% are reciprocal in the raw relationship graph.",
+      "feasibility": "high_with_clear_real_test_corpus_label",
+      "blocker": "Corpus composition by book is undisclosed at row level, so counts are corpus salience rather than universal Hadith frequency."
+    },
+    {
+      "opportunity": "Recurring chain motifs and signature routes",
+      "value": "Teach memorable two-, three-, and four-narrator patterns; compare alternative routes around a central narrator.",
+      "supporting_data": "Aligned ordered narrator IDs allow deterministic n-gram extraction and network path analysis.",
+      "feasibility": "high",
+      "blocker": "Do not call a motif famous or canonical without a transparent threshold and source context."
+    },
+    {
+      "opportunity": "Authentic sequence and reconstruction exercises",
+      "value": "Ask learners to order a known chain fragment, select the missing narrator, or identify who transmitted from whom using real observed sequences.",
+      "supporting_data": "Real chains have 3–10 narrators; median length 6; all 27,056 sanad/label rows align exactly.",
+      "feasibility": "high_for_private_learning",
+      "blocker": "Must not expose or redistribute the corpus publicly until permission/licensing is resolved."
+    },
+    {
+      "opportunity": "Contextual alias and name-form learning",
+      "value": "Teach that the same narrator appears as a kunyah, short name, patronymic, or contextual reference inside different chains.",
+      "supporting_data": "The real corpus provides aligned surface form plus canonical narrator ID at every chain position; 164/167 Tier A narrators appear with 1,556 distinct observed forms.",
+      "feasibility": "very_high",
+      "blocker": "Some forms such as أبيه are relational/contextual and require the surrounding chain to remain meaningful."
+    },
+    {
+      "opportunity": "Narrator position fingerprints",
+      "value": "Show where a narrator typically appears within observed chains and which generations commonly surround them.",
+      "supporting_data": "Ordered IDs permit first/middle/last position distributions and neighbour-generation analysis.",
+      "feasibility": "moderate",
+      "blocker": "Position in these extracted chains must not be equated automatically with a formal scholarly role."
+    },
+    {
+      "opportunity": "Curriculum-to-corpus alignment",
+      "value": "Explain which relationships and chain fragments in the PowerPoint recur frequently in the real corpus and which are curriculum-specific.",
+      "supporting_data": "Stable curriculum relationship IDs can be joined to real-corpus teacher/student pairs.",
+      "feasibility": "high",
+      "blocker": "Absence from the test corpus is not evidence that a relationship is historically absent."
+    },
+    {
+      "opportunity": "Network contrast and retrieval practice",
+      "value": "Present two similar narrators and ask learners to distinguish them by recurring neighbours, routes, regions, or generations.",
+      "supporting_data": "Real adjacency, raw graph, biography fields, and curriculum occurrences can be combined without generating facts.",
+      "feasibility": "high",
+      "blocker": "Ranking and distractor rules must avoid alternative true relationships."
+    },
+    {
+      "opportunity": "Source-graph quality laboratory",
+      "value": "Use real observed adjacencies to identify missing, one-sided, or suspicious raw relationship edges and improve review queues.",
+      "supporting_data": "2,358 unique real-corpus adjacent pairs currently have no raw graph support and 35 have only one-direction support.",
+      "feasibility": "high_for_audit",
+      "blocker": "Corpus labels are evidence for investigation, not automatic authority over classical-source relationship data."
+    },
+    {
+      "opportunity": "Identity-disambiguation assistant",
+      "value": "Use neighbouring narrators and observed surface forms to propose candidates for unresolved curriculum names.",
+      "supporting_data": "Artificial v1/v2 corpora and the real test corpus are aligned to narrator IDs; an evaluation notebook documents the ML task.",
+      "feasibility": "moderate_research_project",
+      "blocker": "Model output must remain candidate evidence and never silently become a canonical identity."
+    }
+  ],
+  "recommendations": [
+    "Keep the full repository clone as an ignored external inspection source at the pinned commit.",
+    "Do not replace the existing narrator CSV; it is byte-identical to the clone.",
+    "Prototype a real-test-corpus adjacency and recurrence layer from sanads.test plus labels.test.",
+    "Treat training, validation, v2, and lite sanads as artificial ML data, never as historical frequency evidence.",
+    "Do not publish or redistribute repository data until licence or permission is documented.",
+    "Do not call the real test corpus source-citable at row level until book/hadith provenance is recovered or documented."
+  ],
+  "files": {
+    "narratorCsv": {
+      "path": "Narrators data.csv",
+      "bytes": 8644569,
+      "sha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545"
+    },
+    "liteNarratorCsv": {
+      "path": "Lite Narrators data.csv",
+      "bytes": 1979639,
+      "sha256": "42ac92009c32a5575350b3e3f5b33b8a286b762528aace28517b84ad8c625791"
+    },
+    "realSanads": {
+      "path": "Large dataset/sanads.test",
+      "bytes": 4664527,
+      "sha256": "d7e794f040917ddfddf413319f2c0a594a9360f4305e48290d4ba7eddd682702"
+    },
+    "realLabels": {
+      "path": "Large dataset/labels.test",
+      "bytes": 654613,
+      "sha256": "c727c232a90acf162b2b7baa5461f54e8672bfd745c9ee0d62df70580ec9c746"
+    },
+    "v1TrainSanads": {
+      "path": "Large dataset/sanads.train",
+      "bytes": 52980285,
+      "sha256": "c9e151f653effaf276a13bb21172577a86302065ba4a5ab7a0e66ecac4e103d7"
+    },
+    "v1TrainLabels": {
+      "path": "Large dataset/labels.train",
+      "bytes": 5275903,
+      "sha256": "3206a941669067f2f298c651bc96a320640a982615a08ea7a9ed1b06cbf0f869"
+    },
+    "v1ValSanads": {
+      "path": "Large dataset/sanads.val",
+      "bytes": 13225791,
+      "sha256": "ee569d82f622b2a17838f26eb5cec59561f196518757ae28906fcb400a53cd8f"
+    },
+    "v1ValLabels": {
+      "path": "Large dataset/labels.val",
+      "bytes": 1316510,
+      "sha256": "49a710e372c20340aa1fef2fe4b71e982c4fc298feb12856b419ac9dd41556fd"
+    },
+    "v2TrainSanads": {
+      "path": "v2/sanads.train",
+      "bytes": 44234539,
+      "sha256": "989b60bf8466e8d6020c023ebf07c4bab855e52cc2600e903997f5b3f772b63e"
+    },
+    "v2TrainLabels": {
+      "path": "v2/labels.train",
+      "bytes": 5275903,
+      "sha256": "3206a941669067f2f298c651bc96a320640a982615a08ea7a9ed1b06cbf0f869"
+    },
+    "v2ValSanads": {
+      "path": "v2/sanads.val",
+      "bytes": 11029181,
+      "sha256": "fdd47607cf2c2ca5fa213dc6995b470b910981e412c48d3e14607d1e597f5a0b"
+    },
+    "v2ValLabels": {
+      "path": "v2/labels.val",
+      "bytes": 1316510,
+      "sha256": "49a710e372c20340aa1fef2fe4b71e982c4fc298feb12856b419ac9dd41556fd"
+    },
+    "liteTrainSanads": {
+      "path": "Lite dataset/sanads-lite.train",
+      "bytes": 6719086,
+      "sha256": "f4af2acc6e78ba34e3e677780db9a9899afbfa65430ac7df1c71bf8271b7939f"
+    },
+    "liteTrainLabels": {
+      "path": "Lite dataset/labels-lite.train",
+      "bytes": 593431,
+      "sha256": "b510b134f74334230a7b09d8fe73754decd5f498c6fb2e335ad156fb23b2add4"
+    },
+    "liteValSanads": {
+      "path": "Lite dataset/sanads-lite.val",
+      "bytes": 1683036,
+      "sha256": "46626c26386df03602b732893381ff5de53bb28904881b336172c7c6ec4c99c5"
+    },
+    "liteValLabels": {
+      "path": "Lite dataset/labels-lite.val",
+      "bytes": 148499,
+      "sha256": "b7ff2f1eedfd51815bc616d96440c8d44751c6a91d2b37c3cf2f9250c75d391d"
+    },
+    "readme": {
+      "path": "README.md",
+      "bytes": 1323,
+      "sha256": "86faa1bb8ddde98ed44d7df77ad56f8c3718a020034b0ce8c3b60c88704948c7"
+    },
+    "notebook": {
+      "path": "EvaluateOnTest.ipynb",
+      "bytes": 137458,
+      "sha256": "7f0687bc75886c664af5e246aee6e991882234346991aaf422f7069c13dcc309"
+    }
+  }
+}

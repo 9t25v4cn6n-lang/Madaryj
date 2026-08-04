@@ -1,0 +1,26 @@
+<button class="design-studio-launch" id="designStudioLaunch" type="button" hidden aria-controls="designStudio" aria-expanded="false">Design Studio</button>
+<aside class="design-studio" id="designStudio" hidden aria-labelledby="designStudioTitle">
+  <header class="design-studio-header">
+    <div><span>Madarij</span><h2 id="designStudioTitle">Design Studio</h2></div>
+    <button class="design-studio-collapse" type="button" id="designStudioClose" aria-label="Collapse Design Studio"><span aria-hidden="true">→</span> Collapse</button>
+  </header>
+  <div class="design-studio-toolbar" aria-label="Preview controls">
+    <button type="button" data-design-route="home">Home</button>
+    <button type="button" data-design-route="quiz">Quiz</button>
+    <button type="button" data-design-route="feedback">Feedback</button>
+    <button type="button" data-design-route="explore">Directory</button>
+    <button type="button" id="designLanguage">AR / EN</button>
+    <button type="button" id="designPhonePreview">Phone preview</button>
+  </div>
+  <div class="design-studio-status" id="designStudioStatus" role="status">Approved defaults</div>
+  <div class="design-target-status" id="designTargetStatus" role="status">Change a type setting and the affected text will be outlined in the preview.</div>
+  <div class="design-studio-sections" id="designStudioSections"></div>
+  <footer class="design-studio-actions">
+    <button type="button" id="designUndo" disabled>Undo</button>
+    <button type="button" id="designReset">Reset</button>
+    <button type="button" id="designImport">Import</button>
+    <button type="button" id="designExport">Export</button>
+    <button type="button" id="designSave">Save file</button>
+    <input id="designImportFile" type="file" accept="application/json,.json" hidden>
+  </footer>
+</aside>

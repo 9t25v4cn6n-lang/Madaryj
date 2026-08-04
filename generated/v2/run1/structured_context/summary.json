@@ -1,27 +1,26 @@
 {
-  "corrections_used": 37,
+  "corrections_used": 0,
   "description": "Name variants plus deterministic nasab and kunia corroboration, followed by a one-pass teacher/student tie-breaker using only independently resolved neighbours; no token-count exclusion. URL-evidenced source corrections are permitted and recorded.",
-  "independently_resolved_narrators": 167,
+  "independently_resolved_narrators": 176,
   "method_counts": {
-    "exact": 151,
-    "neighbour_tiebreak": 24,
-    "structured_fields": 169
+    "exact": 162,
+    "neighbour_tiebreak": 29,
+    "structured_fields": 171
   },
-  "neighbour_only_narrators": 12,
-  "occurrence_count": 544,
+  "neighbour_only_narrators": 14,
+  "occurrence_count": 532,
   "policy": "structured_context",
-  "selected_narrators": 179,
-  "selected_occurrences": 344,
-  "selected_relationship_pairs": 66,
-  "source_confirmed_relationship_pairs": 65,
+  "selected_narrators": 190,
+  "selected_occurrences": 362,
+  "selected_relationship_pairs": 83,
+  "source_confirmed_relationship_pairs": 80,
   "source_name_column": "Raw_Name; verified URL-evidenced corrections where available",
   "status_counts": {
-    "exact_ambiguous": 134,
-    "exact_unique": 151,
-    "name_subset_unresolved": 55,
-    "neighbour_resolved": 24,
-    "no_name_candidate": 6,
-    "structured_fields_ambiguous": 5,
-    "structured_fields_unique": 169
+    "exact_ambiguous": 119,
+    "exact_unique": 162,
+    "name_subset_unresolved": 47,
+    "neighbour_resolved": 29,
+    "structured_fields_ambiguous": 4,
+    "structured_fields_unique": 171
   }
 }

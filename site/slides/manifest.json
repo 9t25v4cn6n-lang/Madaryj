@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "deterministic-build",
+  "renderer": "Microsoft PowerPoint PDF export + Poppler pdftoppm 80 DPI JPEG quality 88",
+  "source": {
+    "path": "Most Famous Chains v2.1.pptx",
+    "bytes": 2261082,
+    "sha256": "711de46d89c35c2b765d0c6154e2c60056b13d7aa86210bbab86d8d18a0d5fcb"
+  },
+  "relevantSlideCount": 50,
+  "assets": [
+    {
+      "slideNumber": 3,
+      "path": "slides/slide-3.jpg",
+      "bytes": 239166,
+      "sha256": "8b5f7ace74730dcf86afffb635599060388bbe859c71f6b3aa7f5c89d4fdb735"
+    },
+    {
+      "slideNumber": 4,
+      "path": "slides/slide-4.jpg",
+      "bytes": 248650,
+      "sha256": "88df4f632ee7f6128038f99593f9e03708908db4b992c0eaf7062a2dc66596d0"
+    },
+    {
+      "slideNumber": 5,
+      "path": "slides/slide-5.jpg",
+      "bytes": 234823,
+      "sha256": "98db7add5224f5fa896a43d72330758989e85ae3fac7c596abf651b8f5e6b933"
+    },
+    {
+      "slideNumber": 6,
+      "path": "slides/slide-6.jpg",
+      "bytes": 231366,
+      "sha256": "9dd1ae1ada7745ee6b764e7a7ddcd0f5de957bd19daf96528f6d7a9b0fe2c62a"
+    },
+    {
+      "slideNumber": 7,
+      "path": "slides/slide-7.jpg",
+      "bytes": 236452,
+      "sha256": "74922c585aafe9c9b9b009c5c5daa7c623e8de6ee301eb80c64f108643756947"
+    },
+    {
+      "slideNumber": 8,
+      "path": "slides/slide-8.jpg",
+      "bytes": 226377,
+      "sha256": "856ac5ae0ae8568662aedf5628442a9b2fe8d0f239e672eb26db31f55c344eb6"
+    },
+    {
+      "slideNumber": 9,
+      "path": "slides/slide-9.jpg",
+      "bytes": 236189,
+      "sha256": "6a3688012509ac791f1645f00f28cd79f7551937156bd62f808c741c6291fcdc"
+    },
+    {
+      "slideNumber": 10,
+      "path": "slides/slide-10.jpg",
+      "bytes": 232147,
+      "sha256": "b37edf706eb2c6ad7c598310a983359e5a5d98d165541ab64eb984bc0afd58e4"
+    },
+    {
+      "slideNumber": 11,
+      "path": "slides/slide-11.jpg",
+      "bytes": 236701,
+      "sha256": "bc464f9afd8b3360476aac53f98a206d94c4462a35e7866ad89d6a9f65500c91"
+    },
+    {
+      "slideNumber": 13,
+      "path": "slides/slide-13.jpg",
+      "bytes": 232876,
+      "sha256": "340a4cfa177bfdff2f3e41aa55eee9c20d96d18df74c840212ed3520860e2ee5"
+    },
+    {
+      "slideNumber": 14,
+      "path": "slides/slide-14.jpg",
+      "bytes": 256518,
+      "sha256": "e405f2b855c419377de858bf3134c5b7d6d3634e83940fd148df7898f13259a3"
+    },
+    {
+      "slideNumber": 15,
+      "path": "slides/slide-15.jpg",
+      "bytes": 224308,
+      "sha256": "9709c731cefea6c7afd090dfd942458aca21e272371d966683c2f8a040ef0965"
+    },
+    {
+      "slideNumber": 16,
+      "path": "slides/slide-16.jpg",
+      "bytes": 208648,
+      "sha256": "00207173cf3734717d290e8ae11e89986682da0a32fbe8ef931ae320b73ea3a9"
+    },
+    {
+      "slideNumber": 18,
+      "path": "slides/slide-18.jpg",
+      "bytes": 247349,
+      "sha256": "acf5f70082b763c96e0cb3849685ca154aa8fef3bef5c216414d440fd3e4cc0b"
+    },
+    {
+      "slideNumber": 19,
+      "path": "slides/slide-19.jpg",
+      "bytes": 248347,
+      "sha256": "af0fd130a6f2ea5774f3ab65b050b940b135c7d3f286b0f00cda2a63e8f31efa"
+    },
+    {
+      "slideNumber": 20,
+      "path": "slides/slide-20.jpg",
+      "bytes": 241192,
+      "sha256": "1cb0986155fd069eca6abdf1e770b38b4cb266328a82a6d597ff4b6ef1e90928"
+    },
+    {
+      "slideNumber": 21,
+      "path": "slides/slide-21.jpg",
+      "bytes": 247283,
+      "sha256": "82f5ff9cc6d4e7e5983f8861211bc6f5934cece8b0635b2438dd3f74ba6ed141"
+    },
+    {
+      "slideNumber": 22,
+      "path": "slides/slide-22.jpg",
+      "bytes": 232482,
+      "sha256": "c68825a367b05c48f506eebb1e9f5b32e441a78c2d544fb8638ec4f1e2fad2ce"
+    },
+    {
+      "slideNumber": 23,
+      "path": "slides/slide-23.jpg",
+      "bytes": 221349,
+      "sha256": "192fe1ed17e5b865add903d0621a3c7626d47b1ce94f6c33eec6e9e64aa188d4"
+    },
+    {
+      "slideNumber": 25,
+      "path": "slides/slide-25.jpg",
+      "bytes": 237889,
+      "sha256": "a8f373dcaf6b79742701af76fe211f3869f4ff4b2dd4971df354f92eb4722413"
+    },
+    {
+      "slideNumber": 26,
+      "path": "slides/slide-26.jpg",
+      "bytes": 215465,
+      "sha256": "62e79a58e534b614f82ea5c2c5283a26d937e35803a356d924e967db814e312d"
+    },
+    {
+      "slideNumber": 27,
+      "path": "slides/slide-27.jpg",
+      "bytes": 241031,
+      "sha256": "92ebf4795e29c6ef93e0be3d867f83ade6fb163e3b2d65cb4b5bb92fd3fcc7a1"
+    },
+    {
+      "slideNumber": 28,
+      "path": "slides/slide-28.jpg",
+      "bytes": 232677,
+      "sha256": "537aff5546e7984ceb8cde71c8074667765398674fa15a43721bd340d4c90097"
+    },
+    {
+      "slideNumber": 29,
+      "path": "slides/slide-29.jpg",
+      "bytes": 227713,
+      "sha256": "7d904806307e31b306fb97fc320f6d74bf2828af6e08ad5444ea924347b0ae67"
+    },
+    {
+      "slideNumber": 30,
+      "path": "slides/slide-30.jpg",
+      "bytes": 238463,
+      "sha256": "37cf6d8581c75193b33bc286b47251165ccfd2f73d474641b7f7d7412e2cdb46"
+    },
+    {
+      "slideNumber": 32,
+      "path": "slides/slide-32.jpg",
+      "bytes": 248915,
+      "sha256": "0b5c601b937479af7b7a98ad3d7862fc539276f4f4d8175f73b1dbeaef70b409"
+    },
+    {
+      "slideNumber": 34,
+      "path": "slides/slide-34.jpg",
+      "bytes": 240274,
+      "sha256": "29fb57d75775c093cc49b81fb437bd60b1dbfa717665e9e1c4fcd927db351067"
+    },
+    {
+      "slideNumber": 36,
+      "path": "slides/slide-36.jpg",
+      "bytes": 252662,
+      "sha256": "de753d2ad2f0f5c85b907c0203750c4d917cb8c2dc520bc5f59f97ff3fe2a738"
+    },
+    {
+      "slideNumber": 40,
+      "path": "slides/slide-40.jpg",
+      "bytes": 230232,
+      "sha256": "6c47cfb7039507af171f4eeb88523d70a01c6f3c5b9cd0bf42c6ee53c7c1f7ee"
+    },
+    {
+      "slideNumber": 42,
+      "path": "slides/slide-42.jpg",
+      "bytes": 233515,
+      "sha256": "d80db8a338d5283dc53ba47c8c256d499c4df406f386137a44e321b64809f681"
+    },
+    {
+      "slideNumber": 47,
+      "path": "slides/slide-47.jpg",
+      "bytes": 233499,
+      "sha256": "5d50f10a0cff2cccb8b6742ae43a8cf4f64f02202bd94a6c47fd1baa14a8440f"
+    },
+    {
+      "slideNumber": 48,
+      "path": "slides/slide-48.jpg",
+      "bytes": 259235,
+      "sha256": "0334944481180555f2770fc27258bd78d33da1fef6370ee06dc6856bac34dd40"
+    },
+    {
+      "slideNumber": 49,
+      "path": "slides/slide-49.jpg",
+      "bytes": 277434,
+      "sha256": "b5986c98a8c04ecd434eba741e1527dc1577aceb3491e5407d8633204cb70e8b"
+    },
+    {
+      "slideNumber": 51,
+      "path": "slides/slide-51.jpg",
+      "bytes": 247378,
+      "sha256": "8e27b076022e91ea5cbd40e98e71f562b11d1a1d46a713bb5866fcaf48ae0f99"
+    },
+    {
+      "slideNumber": 52,
+      "path": "slides/slide-52.jpg",
+      "bytes": 265056,
+      "sha256": "5c9bea894437d6334c82f76c44751663d12beaf0c075dece6dda13d9a497aa97"
+    },
+    {
+      "slideNumber": 53,
+      "path": "slides/slide-53.jpg",
+      "bytes": 293572,
+      "sha256": "c98b2d78a203e617a8d55586e802594ffa6c17387b3c8f4753ae005770e8975e"
+    },
+    {
+      "slideNumber": 55,
+      "path": "slides/slide-55.jpg",
+      "bytes": 235900,
+      "sha256": "bad53a61850dbe27e20450d46083fef9a7423207e08b0ba3270671d8e77edbc9"
+    },
+    {
+      "slideNumber": 56,
+      "path": "slides/slide-56.jpg",
+      "bytes": 263212,
+      "sha256": "793dce9a8645c909196271ffd1a56556e43a570dfad1bace8daba6f5f5d81ff1"
+    },
+    {
+      "slideNumber": 57,
+      "path": "slides/slide-57.jpg",
+      "bytes": 258719,
+      "sha256": "84f3a3e1190a1717c51b3dab00d17ad7ce4fec0bdbd63d15765d4e868b6cdb4a"
+    },
+    {
+      "slideNumber": 59,
+      "path": "slides/slide-59.jpg",
+      "bytes": 243813,
+      "sha256": "43999d8d5017675ad681e4b53fd3fb9386acc6fe9fed24534edc4ab45462949e"
+    },
+    {
+      "slideNumber": 60,
+      "path": "slides/slide-60.jpg",
+      "bytes": 261553,
+      "sha256": "0cffd41352f7e66e84b60e9abc750bf8ce998ca344be3c6d60488c14ec095c73"
+    },
+    {
+      "slideNumber": 61,
+      "path": "slides/slide-61.jpg",
+      "bytes": 266506,
+      "sha256": "5482850f93411cac950dd0c54d6b5a27b2a97f8d8125d10e895c44f9f71ced17"
+    },
+    {
+      "slideNumber": 64,
+      "path": "slides/slide-64.jpg",
+      "bytes": 238256,
+      "sha256": "38f0ac04d37247994635c021234cb9724f50fe34fe98509229e4ecb914babfbc"
+    },
+    {
+      "slideNumber": 65,
+      "path": "slides/slide-65.jpg",
+      "bytes": 225468,
+      "sha256": "6c67bde95e60472e04730f1d40c099aff36d0e94665303be80754ee8bfe2d5bb"
+    },
+    {
+      "slideNumber": 67,
+      "path": "slides/slide-67.jpg",
+      "bytes": 242059,
+      "sha256": "61967191cf8b42c8e66826281643ffb9ee3a968a6abf4bd6bb318c32b6036031"
+    },
+    {
+      "slideNumber": 68,
+      "path": "slides/slide-68.jpg",
+      "bytes": 250380,
+      "sha256": "126bd56ddc38cb204e77ea5b80d42e0452d6172e67e15f41ee074f4867589b41"
+    },
+    {
+      "slideNumber": 69,
+      "path": "slides/slide-69.jpg",
+      "bytes": 271056,
+      "sha256": "1d0b115ca12dbea660f184eef1c36aedb27e1f16d333ff308b686b33c68ee713"
+    },
+    {
+      "slideNumber": 71,
+      "path": "slides/slide-71.jpg",
+      "bytes": 246053,
+      "sha256": "dd1a3bcf7e4dbae39f7a6700f69ef107956cbb2073d16c89b79a2af7b6ac6e60"
+    },
+    {
+      "slideNumber": 72,
+      "path": "slides/slide-72.jpg",
+      "bytes": 252834,
+      "sha256": "5559e141eef1038036c9172f671f0edeae0a0b66aa63c110ee68a7a4c64c5261"
+    },
+    {
+      "slideNumber": 73,
+      "path": "slides/slide-73.jpg",
+      "bytes": 236097,
+      "sha256": "738fed331b97037a74698472d9bc41f4c141484649d870ce9a0a821b1ad30c57"
+    }
+  ]
+}

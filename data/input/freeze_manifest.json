@@ -13,9 +13,9 @@
         "Path",
         "Node_ID"
       ],
-      "data_rows": 544,
+      "data_rows": 532,
       "file": "data/input/ppt_occurrences.csv",
-      "sha256": "873472c8e227174fa7b67eb936a58eb4d77d6051bfab8d69813e3349c2b55653",
+      "sha256": "ac2a3a08032d8e82d5ce4cf1634c067beea5157c74589a8a4e3832c63bbb9d10",
       "source_sheet": "Occurrence_Match_Audit"
     },
     {
@@ -31,9 +31,9 @@
         "Target_Node_ID",
         "Review_Flag"
       ],
-      "data_rows": 537,
+      "data_rows": 526,
       "file": "data/input/ppt_relationships.csv",
-      "sha256": "cb5a4134aa99137d25b939983e6427e41f7e12bdff9441cdf14f258f4cc5dbe4",
+      "sha256": "49dd0c216439514106dcaeb7aa01533575cb2bd60e86f9a41c3ac19a818c48dd",
       "source_sheet": "Working_Relationships"
     },
     {
@@ -48,6 +48,83 @@
       "file": "data/input/source_corrections.csv",
       "sha256": "bd11c927c3db1ebc67d16ae5444a07bd71187f111fe332d8fad1d49455ba29f9",
       "source_sheet": "Source_Corrections"
+    },
+    {
+      "columns": [
+        "Slide",
+        "Shape_Order",
+        "Shape_Name",
+        "X_EMU",
+        "Y_EMU",
+        "Text_Exact"
+      ],
+      "data_rows": 174,
+      "file": "data/input/ppt_slide_context.csv",
+      "sha256": "7f7aacc801f7a540dfe1f7a2fee362653b0dfbfcb537f47ac396ad903ec85fac",
+      "source_sheet": "Slide_Context"
+    },
+    {
+      "columns": [
+        "Slide",
+        "Diagram",
+        "Slide_Title",
+        "Node_Order",
+        "Node_ID",
+        "Text_Exact",
+        "Point_Type",
+        "Root_Text",
+        "Depth",
+        "Parent_Node_ID",
+        "Parent_Text",
+        "Sibling_Order",
+        "Child_Count",
+        "Is_Root",
+        "Is_Leaf",
+        "Path"
+      ],
+      "data_rows": 587,
+      "file": "data/input/ppt_nodes.csv",
+      "sha256": "6af080c3c404e8f0b678d42155b5ef1a6c9485548f4239e2b02adbd75dbb8020",
+      "source_sheet": "Nodes"
+    },
+    {
+      "columns": [
+        "Slide",
+        "Subject_Exact",
+        "Relationship_Label",
+        "Relationship_Code",
+        "Related_Order",
+        "Related_Person_Exact",
+        "SmartArt_Node_ID",
+        "Diagram_XML"
+      ],
+      "data_rows": 229,
+      "file": "data/input/ppt_semantic_relationships.csv",
+      "sha256": "5ac3dbdc35984c028d20062d0e57895096963a1cf63d299f1ae4e3bcb73443cc",
+      "source_sheet": "Semantic_Relationships"
+    },
+    {
+      "columns": [
+        "Box_ID",
+        "Slide",
+        "Target_Type",
+        "Target_ID",
+        "Target_Name",
+        "Text_Exact",
+        "X_EMU",
+        "Y_EMU",
+        "Width_EMU",
+        "Height_EMU",
+        "X_Pct",
+        "Y_Pct",
+        "Width_Pct",
+        "Height_Pct",
+        "Source"
+      ],
+      "data_rows": 777,
+      "file": "data/input/ppt_box_geometry.csv",
+      "sha256": "1f70887cd2552c58a4319048f06d62a2262c0c04f7405505e076366d6f90b14e",
+      "source_sheet": "Box_Geometry"
     },
     {
       "columns": [
@@ -89,16 +166,25 @@
   "invariants": {
     "historical_pilot_narrators": 135,
     "historical_pilot_relationships": 159,
-    "ppt_occurrence_rows": 544,
-    "ppt_relationship_rows": 537
+    "ppt_box_geometry_rows": 777,
+    "ppt_node_rows": 587,
+    "ppt_occurrence_rows": 532,
+    "ppt_relationship_rows": 526,
+    "ppt_semantic_relationship_rows": 229,
+    "ppt_slide_context_rows": 174
   },
   "purpose": "Frozen, non-matching inputs exported from independently audited historical workbooks.",
   "schema_version": 1,
   "source_workbooks": [
     {
-      "bytes": 553815,
+      "bytes": 292688,
+      "file": "Most_Famous_Chains_Extraction_v2.xlsx",
+      "sha256": "45346bc7a0c694234265fa93deb07bc4a6d375a29615abf7988912f92571c215"
+    },
+    {
+      "bytes": 505726,
       "file": "Most_Famous_Chains_Itqan_Match_v4.xlsx",
-      "sha256": "13fa69f3039a0dbb03e0f23ea6660f3994e330aaf73721f9770c9a5e3e804fb3"
+      "sha256": "f3d3fedc80728405dd72efbbaf6bc14d3070531743bd58cf5e6c91b22c6c73d3"
     },
     {
       "bytes": 112674,

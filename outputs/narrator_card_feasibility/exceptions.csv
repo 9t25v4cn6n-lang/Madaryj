@@ -1,0 +1,18 @@
+exception_code,narrator_count,percentage,example_profile_ids,recommended_fallback
+missing_kunya,11,6.6%,7 | 782 | 1092 | 1122 | 2434 | 2520 | 5484 | 6593,Omit kunyah; do not show an unknown placeholder.
+missing_birth,105,62.9%,7 | 14 | 17 | 23 | 40 | 45 | 85 | 88,Omit birth on the core card; retain an explicit missing state in data.
+narrative_or_unparsed_death,22,13.2%,18 | 88 | 104 | 121 | 396 | 400 | 573 | 782,Show the exact narrative death wording; do not place an exact timeline point.
+no_explicit_map_location,40,24%,4 | 67 | 97 | 346 | 391 | 685 | 782 | 818,Omit map or hold for review when only a location-bearing nisbah exists.
+geography_requires_review,86,51.5%,4 | 23 | 33 | 44 | 45 | 54 | 67 | 88,Show role-labelled places as text; do not claim a main pin until reviewed.
+no_direct_dominant_location,37,22.2%,23 | 33 | 44 | 45 | 54 | 110 | 147 | 199,Use a multi-pin/role treatment rather than inventing a primary place.
+unsafe_overall_grade,22,13.2%,33 | 42 | 121 | 151 | 186 | 247 | 368 | 556,Show exact Ibn Hajar wording and route headline selection to review.
+non_ordinal_grade_description,14,8.4%,33 | 121 | 151 | 186 | 368 | 556 | 666 | 828,"Display as status/description, never on an ordinal reliability scale."
+material_grade_caveat,40,24%,17 | 23 | 40 | 44 | 45 | 51 | 55 | 85,Show a visible caveat indicator and preserve exact evidence text.
+grade_requires_review,42,25.1%,17 | 33 | 40 | 42 | 45 | 55 | 85 | 88,Use full wording until a reviewed headline/qualification is approved.
+no_verified_teacher,131,78.4%,4 | 7 | 14 | 17 | 18 | 33 | 42 | 45,Omit the teacher slot or show only current source context if available.
+no_verified_student,149,89.2%,7 | 14 | 17 | 18 | 23 | 33 | 42 | 44,Omit the student slot; never backfill from an unverified raw edge.
+no_both_sides,164,98.2%,4 | 7 | 14 | 17 | 18 | 23 | 33 | 42,Use a one-sided relationship module; do not imply a complete local chain.
+relationship_timeline_unsupported,116,69.5%,7 | 14 | 17 | 18 | 33 | 42 | 45 | 51,Omit relationship timeline; retain death/tabaqah chronology.
+chronologically_impossible_edge,97,58.1%,4 | 7 | 14 | 33 | 40 | 42 | 44 | 45,Exclude the edge from display and send it to review.
+fewer_than_three_facts,165,98.8%,4 | 7 | 14 | 17 | 18 | 23 | 33 | 40,Show only the worthwhile facts available; never fill a quota.
+zero_memorable_facts,96,57.5%,14 | 17 | 18 | 23 | 40 | 42 | 45 | 54,Omit the facts module pending review or future sources.

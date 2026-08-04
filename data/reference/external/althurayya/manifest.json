@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+  "sourceCommitDate": "2026-02-19T11:51:19+01:00",
+  "recordCount": 2519,
+  "output": {
+    "path": "places.json",
+    "sha256": "30579000e118840ed516057484ccfbd69704e42a49298e12f64d3f4678f5c93f"
+  },
+  "sourceFilesDigest": "91412144a82dc3d0667e8036ab349e156dcc39369f1dc74ac978154a03692302",
+  "importRule": "tools/historical-gazetteer/import-althurayya.mjs/v1"
+}

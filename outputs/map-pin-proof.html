@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Multi-place projection proof</title>
+  <style>
+    :root { color-scheme: light; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: #f2eee5; color: #173d32; }
+    main { width: min(1100px, calc(100vw - 40px)); margin: clamp(28px,6vh,72px) auto 44px; }
+    header { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 18px; }
+    h1 { margin: 0; font: 700 clamp(24px, 4vw, 42px)/1.05 Georgia, serif; }
+    header p { margin: 8px 0 0; color: #66736d; }
+    .map-controls { display:flex; align-items:center; gap:10px; margin:0 0 14px; }
+    .map-controls label { font-size:13px; font-weight:700; color:#3e554e; }
+    .map-controls select { min-width:min(420px,70vw); padding:9px 34px 9px 12px; border:1px solid #b8ad96; border-radius:9px; background:#fffdf7; color:#173d32; font:600 15px system-ui,sans-serif; }
+    .status { border: 1px solid #b7c9bd; border-radius: 999px; padding: 8px 12px; background: #f9fcf9; font-size: 13px; white-space: nowrap; }
+    .map { position: relative; overflow: hidden; aspect-ratio: 3/2; border: 1px solid #c8bca5; border-radius: 18px; background: #b8cdd0; box-shadow: 0 24px 60px #6359471d; }
+    svg { width: 100%; height: 100%; display: block; }
+    .country { fill: url(#landColor); stroke: none; }
+    .graticule { display:none; }
+    .label-leader { stroke:#526b64; stroke-width:.8; opacity:.38; vector-effect:non-scaling-stroke; }
+    .narrator-pin { opacity:1; fill-opacity:1; stroke:#fffdf7; stroke-opacity:1; stroke-width:2.2; vector-effect:non-scaling-stroke; filter:drop-shadow(0 2px 2px #173d3244); }
+    .narrator-pin-core { fill:#fffdf7; }
+    .region-anchor { fill:#97866a; stroke:#f7f2e7; stroke-width:1.2; opacity:.3; vector-effect:non-scaling-stroke; }
+    .region-anchor--reviewed { fill:#97866a; }
+    .region-label { position:absolute; direction:rtl; white-space:nowrap; color:#776f61; padding:1px 2px; font:650 13px/1.15 system-ui,sans-serif; opacity:.42; }
+    .region-label--subregion { font-size:11px; opacity:.36; }
+    .pin-line { stroke: #164c3d; stroke-width: 2; vector-effect: non-scaling-stroke; }
+    .pin-ring { fill: white; stroke: #164c3d; stroke-width: 4; vector-effect: non-scaling-stroke; }
+    .pin-dot { fill: #d3a249; }
+    .context-dot { fill:#4f5551; opacity:.48; stroke:#f7f2e7; stroke-width:1; vector-effect:non-scaling-stroke; }
+    .city-label { position:absolute; z-index:2; direction:rtl; white-space:nowrap; color:#3f4541; opacity:.56; padding:1px 2px; font:500 11px/1.15 system-ui,sans-serif; transition:font-size .15s,color .15s,font-weight .15s,opacity .15s; }
+    .city-label--selected { z-index:10; color:#174f42; opacity:1; font-size:14px; font-weight:800; text-shadow:0 1px 1px #fff; }
+    .city-label--featured { background:#fdfbf4ee; border:1px solid #285f50; border-radius:7px; color:#103f32; padding:6px 9px; font-size:16px; box-shadow:0 5px 14px #1c332b22; text-shadow:none; }
+    footer { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 14px; color: #52615b; font-size: 13px; }
+    footer b { color: #173d32; }
+    .role-key { display:flex; gap:14px; flex-wrap:wrap; margin:12px 0 0; color:#52615b; font-size:12px; }
+    .role-key span { display:flex; align-items:center; gap:6px; }
+    .role-key i { width:10px; height:10px; display:inline-block; border-radius:50%; border:2px solid currentColor; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div><h1>Historical city placement proof</h1><p>Approved gazetteer coordinates · automatic Arabic labels · no speculative regional geometry.</p></div>
+      <div class="status">All locations use approved gazetteer coordinates</div>
+    </header>
+    <div class="map-controls"><label for="narratorSelect">الراوي</label><select id="narratorSelect" dir="rtl" aria-label="Choose narrator"></select></div>
+    <div class="map" id="map"><svg id="svg" viewBox="0 0 1000 667" role="img" aria-label="Dynamic map of the selected narrator's approved locations"></svg></div>
+    <div class="role-key" aria-label="Narrator-place role styling"><span style="color:#1f5a4b"><i></i>Residence / association</span><span style="color:#315f91"><i></i>Journey association</span><span style="color:#80647a"><i></i>Death place</span></div>
+    <footer><span><b>Narrators:</b> selectable records with approved displayed locations</span><span><b>Cities:</b> twenty-three approved examples</span><span><b>Regions:</b> eight computed and six reviewed approximate anchors; shading pending sourced geometry</span></footer>
+  </main>
+  <script src="map-pin-proof-data.js"></script>
+  <script>
+    const payload = window.MAP_PROOF_DATA;
+    if (!payload) throw new Error('Generated map proof data is missing. Run: node scripts/build_map_pin_proof.mjs');
+    const worldBounds = payload.bounds;
+    const width = 1000, height = 667;
+    const radians = degrees => degrees * Math.PI / 180;
+    const phi1=radians(20),phi2=radians(40),lambda0=radians(44),phi0=radians(28);
+    const n=Math.log(Math.cos(phi1)/Math.cos(phi2))/Math.log(Math.tan(Math.PI/4+phi2/2)/Math.tan(Math.PI/4+phi1/2));
+    const F=Math.cos(phi1)*Math.pow(Math.tan(Math.PI/4+phi1/2),n)/n;
+    const rho0=F/Math.pow(Math.tan(Math.PI/4+phi0/2),n);
+    const rawProject=([lon,lat])=>{const phi=radians(lat),lambda=radians(lon),rho=F/Math.pow(Math.tan(Math.PI/4+phi/2),n);return[rho*Math.sin(n*(lambda-lambda0)),rho0-rho*Math.cos(n*(lambda-lambda0))];};
+    let activeBounds=worldBounds,extent,scale;
+    function configureProjection(bounds){
+      activeBounds=bounds;
+      const samples=[];for(let lon=bounds.west;lon<=bounds.east;lon+=1)for(const lat of [bounds.south,bounds.north])samples.push(rawProject([lon,lat]));for(let lat=bounds.south;lat<=bounds.north;lat+=1)for(const lon of [bounds.west,bounds.east])samples.push(rawProject([lon,lat]));
+      const xs=samples.map(p=>p[0]),ys=samples.map(p=>p[1]);extent={minX:Math.min(...xs),maxX:Math.max(...xs),minY:Math.min(...ys),maxY:Math.max(...ys)};
+      scale=Math.min((width-54)/(extent.maxX-extent.minX),(height-42)/(extent.maxY-extent.minY));
+    }
+    const project=point=>{const [x,y]=rawProject(point);return[27+(x-extent.minX)*scale,21+(extent.maxY-y)*scale];};
+    configureProjection(worldBounds);
+    function narratorViewport(placeIds){
+      const coords=[...placeIds].map(id=>payload.places.find(place=>place.id===id)?.coordinates).filter(Boolean);
+      if(!coords.length)return worldBounds;
+      const lons=coords.map(p=>p[0]),lats=coords.map(p=>p[1]);
+      const rawLon=Math.max(...lons)-Math.min(...lons),rawLat=Math.max(...lats)-Math.min(...lats);
+      const lonSpan=Math.max(18,rawLon*1.45),latSpan=Math.max(12,rawLat*1.55);
+      const centerLon=(Math.min(...lons)+Math.max(...lons))/2,centerLat=(Math.min(...lats)+Math.max(...lats))/2;
+      return{west:centerLon-lonSpan/2,east:centerLon+lonSpan/2,south:centerLat-latSpan/2,north:centerLat+latSpan/2};
+    }
+    const inView=coordinates=>coordinates[0]>=activeBounds.west&&coordinates[0]<=activeBounds.east&&coordinates[1]>=activeBounds.south&&coordinates[1]<=activeBounds.north;
+    const pathRing = ring => ring.map((point, i) => `${i ? 'L' : 'M'}${project(point).map(n => n.toFixed(2)).join(' ')}`).join('') + 'Z';
+    const pathGeometry = geometry => {
+      if (geometry.type === 'Polygon') return geometry.coordinates.map(pathRing).join('');
+      if (geometry.type === 'MultiPolygon') return geometry.coordinates.flatMap(polygon => polygon.map(pathRing)).join('');
+      return '';
+    };
+    const svg = document.querySelector('#svg');
+    svg.insertAdjacentHTML('beforeend',`<defs>
+      <linearGradient id="landColor" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="667"><stop stop-color="#f1ead8"/><stop offset=".55" stop-color="#e9dfc8"/><stop offset="1" stop-color="#ddceb1"/></linearGradient>
+    </defs>`);
+    function rectanglesOverlap(a, b) {
+      return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+    }
+    let pendingLeaders=[];
+    function segmentHitsRect(a,b,r){
+      if((a.x<r.left&&b.x<r.left)||(a.x>r.right&&b.x>r.right)||(a.y<r.top&&b.y<r.top)||(a.y>r.bottom&&b.y>r.bottom))return false;
+      if((a.x>=r.left&&a.x<=r.right&&a.y>=r.top&&a.y<=r.bottom)||(b.x>=r.left&&b.x<=r.right&&b.y>=r.top&&b.y<=r.bottom))return true;
+      const cross=(p,q,t)=>(q.x-p.x)*(t.y-p.y)-(q.y-p.y)*(t.x-p.x);
+      const intersects=(p,q,s,t)=>{const d1=cross(p,q,s),d2=cross(p,q,t),d3=cross(s,t,p),d4=cross(s,t,q);return ((d1<=0&&d2>=0)||(d1>=0&&d2<=0))&&((d3<=0&&d4>=0)||(d3>=0&&d4<=0));};
+      const tl={x:r.left,y:r.top},tr={x:r.right,y:r.top},br={x:r.right,y:r.bottom},bl={x:r.left,y:r.bottom};
+      return intersects(a,b,tl,tr)||intersects(a,b,tr,br)||intersects(a,b,br,bl)||intersects(a,b,bl,tl);
+    }
+    function renderLeaderLines(map,selectedIds,placeById){
+      svg.querySelectorAll('.label-leader').forEach(line=>line.remove());
+      const sx=width/map.clientWidth,sy=height/map.clientHeight;
+      const labelObstacles=[...map.querySelectorAll('.city-label,.region-label')].map(label=>{const r=label.getBoundingClientRect(),m=map.getBoundingClientRect();return{left:(r.left-m.left)*sx-4,right:(r.right-m.left)*sx+4,top:(r.top-m.top)*sy-4,bottom:(r.bottom-m.top)*sy+4,owner:label.dataset.placeId||''};});
+      const pinObstacles=[...selectedIds].map(id=>{const place=placeById.get(id);if(!place)return null;const [x,y]=project(place.coordinates);return{left:x-14,right:x+14,top:y-34,bottom:y+6,owner:id};}).filter(Boolean);
+      for(const request of pendingLeaders){
+        const r=request.label.getBoundingClientRect(),m=map.getBoundingClientRect();
+        const box={left:(r.left-m.left)*sx,right:(r.right-m.left)*sx,top:(r.top-m.top)*sy,bottom:(r.bottom-m.top)*sy};
+        const target={x:request.x,y:request.y};
+        const start={x:Math.max(box.left,Math.min(target.x,box.right)),y:Math.max(box.top,Math.min(target.y,box.bottom))};
+        const obstacles=[...labelObstacles,...pinObstacles].filter(o=>o.owner!==request.placeId&&o.owner!==request.label.dataset.placeId);
+        const offsets=[-20,20,-38,38];
+        const candidates=[[start,target],[start,{x:target.x,y:start.y},target],[start,{x:start.x,y:target.y},target],...offsets.flatMap(d=>[[start,{x:start.x+d,y:start.y},{x:start.x+d,y:target.y},target],[start,{x:start.x,y:start.y+d},{x:target.x,y:start.y+d},target]])];
+        const clear=candidates.find(points=>points.slice(1).every((point,i)=>!obstacles.some(rect=>segmentHitsRect(points[i],point,rect))));
+        if(clear)svg.insertAdjacentHTML('beforeend',`<polyline class="label-leader" points="${clear.map(p=>`${p.x},${p.y}`).join(' ')}" fill="none"/>`);
+      }
+    }
+    function placeCityLabel(map, city, x, y, occupied, selected=false) {
+      const label = document.createElement('div');
+      label.className = `city-label${selected?' city-label--selected':''}`;
+      label.lang='ar'; label.textContent=city.nameAr; label.dataset.placeId=city.id;
+      label.style.visibility = 'hidden';
+      map.append(label);
+      const widthPx = label.offsetWidth, heightPx = label.offsetHeight;
+      const anchorX = x / width * map.clientWidth, anchorY = y / height * map.clientHeight;
+      const candidates=[];
+      for(const radius of [10,24,42,64,88]) candidates.push([radius,-heightPx/2],[-widthPx-radius,-heightPx/2],[-widthPx/2,-heightPx-radius],[-widthPx/2,radius],[radius,-heightPx-radius],[-widthPx-radius,-heightPx-radius],[radius,radius],[-widthPx-radius,radius]);
+      const chosen = candidates.find(([cx,cy]) => {
+        const box = {left:anchorX+cx,right:anchorX+cx+widthPx,top:anchorY+cy,bottom:anchorY+cy+heightPx};
+        return box.left>6 && box.right<map.clientWidth-6 && box.top>6 && box.bottom<map.clientHeight-6 && !occupied.some(other=>rectanglesOverlap({...box,left:box.left-3,right:box.right+3,top:box.top-3,bottom:box.bottom+3},other));
+      });
+      if(!chosen){label.remove();return false;}
+      const [dx, dy]=chosen,box = {left:anchorX+dx,right:anchorX+dx+widthPx,top:anchorY+dy,bottom:anchorY+dy+heightPx};
+      occupied.push(box);
+      label.style.left = `${box.left}px`; label.style.top = `${box.top}px`; label.style.visibility = 'visible';
+      const labelCenterX=(box.left+box.right)/2/map.clientWidth*width,labelCenterY=(box.top+box.bottom)/2/map.clientHeight*height;
+      if(Math.hypot(labelCenterX-x,labelCenterY-y)>35) pendingLeaders.push({label,x,y,placeId:city.id});
+      return true;
+    }
+    function placeRegionLabel(map, region, x, y, occupied) {
+      const label=document.createElement('div');label.className=`region-label${region.level==='subregion'?' region-label--subregion':''}`;label.lang='ar';label.textContent=region.nameAr;label.title=region.evidenceClass==='gazetteer_computed'?`Computed from ${region.evidencePlaceCount} certain al-Thurayya places`:'Reviewed approximate anchor';label.style.visibility='hidden';map.append(label);
+      const w=label.offsetWidth,h=label.offsetHeight,ax=x/width*map.clientWidth,ay=y/height*map.clientHeight;
+      const candidates=[];for(const radius of [10,24,42,64,88,112])candidates.push([radius,-h/2],[-w-radius,-h/2],[-w/2,-h-radius],[-w/2,radius],[radius,-h-radius],[-w-radius,-h-radius],[radius,radius],[-w-radius,radius]);
+      const chosen=candidates.find(([dx,dy])=>{const box={left:ax+dx,right:ax+dx+w,top:ay+dy,bottom:ay+dy+h};return box.left>5&&box.right<map.clientWidth-5&&box.top>5&&box.bottom<map.clientHeight-5&&!occupied.some(other=>rectanglesOverlap({...box,left:box.left-3,right:box.right+3,top:box.top-3,bottom:box.bottom+3},other));});
+      if(!chosen){label.remove();return false;}const [dx,dy]=chosen,box={left:ax+dx,right:ax+dx+w,top:ay+dy,bottom:ay+dy+h};occupied.push(box);label.style.left=`${box.left}px`;label.style.top=`${box.top}px`;label.style.visibility='visible';return true;
+    }
+    {
+        const map = document.querySelector('#map');
+        svg.insertAdjacentHTML('beforeend','<g id="basemapLayer"></g><g id="contextLayer"></g><g id="regionLayer"></g><g id="narratorPins"></g>');
+        const placeById=new Map(payload.places.map(place=>[place.id,place]));
+        const roleColor={residence_or_association:'#1f5a4b',journey_association:'#315f91',death:'#80647a'};
+        const roleOrder=['residence_or_association','journey_association','death'];
+        const select=document.querySelector('#narratorSelect');
+        for(const narrator of payload.narrators){const option=document.createElement('option');option.value=narrator.profileId;option.textContent=narrator.nameAr;select.append(option);}
+        const preferred=[...payload.narrators].sort((a,b)=>new Set(b.assertions.map(x=>x.placeId)).size-new Set(a.assertions.map(x=>x.placeId)).size||b.assertions.length-a.assertions.length)[0];
+        if(preferred)select.value=preferred.profileId;
+        function redrawMap(){
+          const paths=payload.basemap.features.map(feature=>pathGeometry(feature.geometry)).filter(Boolean);
+          document.querySelector('#basemapLayer').innerHTML=paths.map(d=>`<path class="country" d="${d}"/>`).join('');
+          document.querySelector('#contextLayer').innerHTML=payload.places.filter(city=>inView(city.coordinates)).map(city=>{const [x,y]=project(city.coordinates);return `<circle class="context-dot" cx="${x}" cy="${y}" r="3.2"/>`;}).join('');
+          document.querySelector('#regionLayer').innerHTML=payload.regionAnchors.filter(region=>inView(region.coordinates)).map(region=>{const [x,y]=project(region.coordinates),reviewed=region.evidenceClass==='reviewed_approximate',title=reviewed?'reviewed approximate anchor':`computed label anchor from ${region.evidencePlaceCount} certain gazetteer places`;return `<rect class="region-anchor${reviewed?' region-anchor--reviewed':''}" x="${x-3}" y="${y-3}" width="6" height="6" transform="rotate(45 ${x} ${y})"><title>${region.nameAr} · ${title}</title></rect>`;}).join('');
+        }
+        function layoutLabels(selectedIds){
+          map.querySelectorAll('.city-label,.region-label').forEach(label=>label.remove());
+          svg.querySelectorAll('.label-leader').forEach(line=>line.remove());
+          pendingLeaders=[];
+          const occupied=[];
+          for(const placeId of selectedIds){const place=placeById.get(placeId);if(!place)continue;const [x,y]=project(place.coordinates);const px=x/width*map.clientWidth,py=y/height*map.clientHeight;occupied.push({left:px-15,right:px+15,top:py-36,bottom:py+8});}
+          const selectedCities=payload.places.filter(city=>selectedIds.has(city.id)&&inView(city.coordinates));
+          const contextCities=payload.places.filter(city=>!selectedIds.has(city.id)&&inView(city.coordinates));
+          for(const city of [...selectedCities,...contextCities]){const [x,y]=project(city.coordinates);placeCityLabel(map,city,x,y,occupied,selectedIds.has(city.id));}
+          for(const region of payload.regionAnchors.filter(region=>inView(region.coordinates))){const [x,y]=project(region.coordinates);placeRegionLabel(map,region,x,y,occupied);}
+          renderLeaderLines(map,selectedIds,placeById);
+        }
+        function renderNarratorPins(){const narrator=payload.narrators.find(row=>String(row.profileId)===select.value);const group=document.querySelector('#narratorPins');group.innerHTML='';if(!narrator){configureProjection(worldBounds);redrawMap();layoutLabels(new Set());svg.append(group);return;}const byPlace=new Map();for(const assertion of narrator.assertions){const roles=byPlace.get(assertion.placeId)||[];if(!roles.includes(assertion.role))roles.push(assertion.role);byPlace.set(assertion.placeId,roles);}configureProjection(narratorViewport(new Set(byPlace.keys())));redrawMap();layoutLabels(new Set(byPlace.keys()));for(const [placeId,roles] of byPlace){const place=placeById.get(placeId);if(!place)continue;const [x,y]=project(place.coordinates);const ordered=roles.sort((a,b)=>roleOrder.indexOf(a)-roleOrder.indexOf(b));const color=roleColor[ordered[0]]||'#164c3d';group.insertAdjacentHTML('beforeend',`<g transform="translate(${x} ${y})"><title>${narrator.nameAr} · ${place.nameAr} · ${ordered.join(' / ')}</title><path class="narrator-pin" fill="${color}" d="M0 2C-2-3-10-10-10-19A10 10 0 1 1 10-19C10-10 2-3 0 2Z"/><circle class="narrator-pin-core" cy="-19" r="3.3"/></g>`);}svg.append(group);}
+        select.addEventListener('change',renderNarratorPins);renderNarratorPins();
+        document.body.dataset.ready = 'true';
+    }
+  </script>
+</body>
+</html>

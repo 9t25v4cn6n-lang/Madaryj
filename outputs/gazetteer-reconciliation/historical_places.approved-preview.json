@@ -1,0 +1,1182 @@
+{
+  "schemaVersion": 1,
+  "authorityId": "madarij-historical-places/v2-gazetteer-preview",
+  "status": "incomplete-review-preview",
+  "coordinatePolicy": "Only explicitly reviewed crosswalk decisions replace provisional geometry. Unapproved records retain their prior status.",
+  "seedProvenance": {
+    "basis": "Refactored from the internal feasibility prototype in scripts/analyze_narrator_card_feasibility.mjs, with a small number of additional Tier A vocabulary entries.",
+    "externalAuthorityCandidate": "World Historical Gazetteer / al-Thurayya dataset 830",
+    "productionApproval": false
+  },
+  "places": [
+    {
+      "id": "place:medina",
+      "nameAr": "المدينة",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "المدينة",
+        "المدينة المنورة",
+        "المدينه"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.60908,
+          24.47782
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "MADINA_396E244N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "MADINA_396E244N_S",
+        "sourcePath": "places/MADINA_396E244N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.4 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:mecca",
+      "nameAr": "مكة",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "مكة",
+        "مكه"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.83612,
+          21.39132
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "MAKKA_398E213N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "MAKKA_398E213N_S",
+        "sourcePath": "places/MAKKA_398E213N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 2.3 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:kufa",
+      "nameAr": "الكوفة",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "الكوفة",
+        "الكوفه"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.39355,
+          32.03808
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "KUFA_443E320N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "KUFA_443E320N_S",
+        "sourcePath": "places/KUFA_443E320N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.1 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:basra",
+      "nameAr": "البصرة",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "البصرة",
+        "البصره"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.71735,
+          30.40147
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "BASRA_477E304N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "BASRA_477E304N_S",
+        "sourcePath": "places/BASRA_477E304N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 13.3 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:baghdad",
+      "nameAr": "بغداد",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "بغداد",
+        "الحربية"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.35693,
+          33.35932
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "BAGHDAD_443E333N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "BAGHDAD_443E333N_S",
+        "sourcePath": "places/BAGHDAD_443E333N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 5 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:damascus",
+      "nameAr": "دمشق",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "دمشق"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.30199,
+          33.51843
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "DIMASHQ_363E335N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "DIMASHQ_363E335N_S",
+        "sourcePath": "places/DIMASHQ_363E335N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 2.4 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:levant",
+      "nameAr": "الشام",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "الشام"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3,
+          33.7
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 500
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:egypt",
+      "nameAr": "مصر",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "مصر"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8,
+          27
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 600
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:yemen",
+      "nameAr": "اليمن",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "اليمن"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.5164,
+          15.5527
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 450
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:sanaa",
+      "nameAr": "صنعاء",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "صنعاء"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.20186,
+          15.37373
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "SANA_442E153N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "SANA_442E153N_S",
+        "sourcePath": "places/SANA_442E153N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.3 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:wasit",
+      "nameAr": "واسط",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "واسط"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.32308,
+          32.19497
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "WASIT_463E321N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "WASIT_463E321N_S",
+        "sourcePath": "places/WASIT_463E321N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 59.7 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:khurasan",
+      "nameAr": "خراسان",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "خراسان"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61,
+          35.5
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 850
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:isfahan",
+      "nameAr": "أصبهان",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "أصبهان",
+        "اصبهان"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.65,
+          32.66855
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "ISBAHAN_516E326N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "ISBAHAN_516E326N_S",
+        "sourcePath": "places/ISBAHAN_516E326N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 2.3 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:rayy",
+      "nameAr": "الري",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "الري"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.50831,
+          35.62754
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "RAYY_515E356N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "RAYY_515E356N_S",
+        "sourcePath": "places/RAYY_515E356N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 7.5 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:taif",
+      "nameAr": "الطائف",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "الطائف"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.40566,
+          21.21629
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "TAIF_404E212N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "TAIF_404E212N_S",
+        "sourcePath": "places/TAIF_404E212N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 6.1 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:hira",
+      "nameAr": "الحيرة",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "الحيرة",
+        "الحيره"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.37232,
+          32.01734
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "HIRA_443E320N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "HIRA_443E320N_S",
+        "sourcePath": "places/HIRA_443E320N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 16.6 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:karbala",
+      "nameAr": "كربلاء",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "كربلاء"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.03706,
+          32.61792
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "KARBALA_440E326N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "KARBALA_440E326N_S",
+        "sourcePath": "places/KARBALA_440E326N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.2 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:jordan",
+      "nameAr": "الأردن",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "الأردن",
+        "الاردن"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.51,
+          31.24
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 300
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:jerusalem",
+      "nameAr": "بيت المقدس",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "بيت المقدس",
+        "القدس"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.20345,
+          31.77768
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "BAYTMAQDIS_352E317N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "BAYTMAQDIS_352E317N_S",
+        "sourcePath": "places/BAYTMAQDIS_352E317N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.4 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:palestine",
+      "nameAr": "فلسطين",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "فلسطين"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2,
+          31.9
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 250
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:alexandria",
+      "nameAr": "الإسكندرية",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "الإسكندرية",
+        "الاسكندرية"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.90981,
+          31.1949
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "ISKANDARIYYA_299E311N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "ISKANDARIYYA_299E311N_S",
+        "sourcePath": "places/ISKANDARIYYA_299E311N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:mosul",
+      "nameAr": "الموصل",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "الموصل"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.127,
+          36.32809
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "MAWSIL_431E363N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "MAWSIL_431E363N_S",
+        "sourcePath": "places/MAWSIL_431E363N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.4 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:nishapur",
+      "nameAr": "نيسابور",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "نيسابور"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.79841,
+          36.12138
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "NAYSABUR_587E361N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "NAYSABUR_587E361N_S",
+        "sourcePath": "places/NAYSABUR_587E361N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 10.3 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:merv",
+      "nameAr": "مرو",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "مرو"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.10386,
+          37.67193
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "MARW_621E376N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "MARW_621E376N_S",
+        "sourcePath": "places/MARW_621E376N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 6.2 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:balkh",
+      "nameAr": "بلخ",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "بلخ"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.88305,
+          36.78497
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "BALKH_668E367N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "BALKH_668E367N_S",
+        "sourcePath": "places/BALKH_668E367N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 3.2 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:samarkand",
+      "nameAr": "سمرقند",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "سمرقند"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.03225,
+          39.67905
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "SAMARQAND_670E396N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "SAMARQAND_670E396N_S",
+        "sourcePath": "places/SAMARQAND_670E396N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 6.8 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:aden",
+      "nameAr": "عدن",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "عدن"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.03942,
+          12.79365
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "ADAN_450E127N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "ADAN_450E127N_S",
+        "sourcePath": "places/ADAN_450E127N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 2.4 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:zabid",
+      "nameAr": "زبيد",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "زبيد"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.32654,
+          14.20796
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "ZABID_433E142N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "ZABID_433E142N_S",
+        "sourcePath": "places/ZABID_433E142N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.9 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:abyssinia",
+      "nameAr": "الحبشة",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "الحبشة",
+        "الحبشه"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.4897,
+          9.145
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 900
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:iraq",
+      "nameAr": "العراق",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "العراق"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.6793,
+          33.2232
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 650
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:jazira",
+      "nameAr": "الجزيرة",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "الجزيرة",
+        "الجزيره"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41,
+          36.5
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 400
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:armenia",
+      "nameAr": "أرمينية",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "أرمينية",
+        "ارمينية"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45,
+          40.1
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 450
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:persia",
+      "nameAr": "فارس",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "فارس"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1,
+          29.1
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 500
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:maghreb",
+      "nameAr": "المغرب",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "المغرب"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2,
+          32
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 1200
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:ifriqiya",
+      "nameAr": "إفريقية",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "إفريقية",
+        "افريقية"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9,
+          35
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 500
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:qayrawan",
+      "nameAr": "القيروان",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "القيروان"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.14137,
+          35.70049
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "QAYRAWAN_101E357N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "QAYRAWAN_101E357N_S",
+        "sourcePath": "places/QAYRAWAN_101E357N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 4.8 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:kabul",
+      "nameAr": "كابل",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "كابل"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.16963,
+          34.52442
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "KABUL_691E345N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "KABUL_691E345N_S",
+        "sourcePath": "places/KABUL_691E345N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 4.9 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:india",
+      "nameAr": "الهند",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "الهند"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78,
+          22
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 1800
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:rum",
+      "nameAr": "الروم",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "الروم"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35,
+          39
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 1000
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:homs",
+      "nameAr": "حمص",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "حمص"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.72425,
+          34.73793
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "HIMS_367E347N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "HIMS_367E347N_S",
+        "sourcePath": "places/HIMS_367E347N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.1 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:oman",
+      "nameAr": "عمان",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "عمان"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57,
+          21
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 450
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:ramla",
+      "nameAr": "الرملة",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "الرملة",
+        "الرمله"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.86436,
+          31.92484
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "RAMLA_348E319N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "RAMLA_348E319N_S",
+        "sourcePath": "places/RAMLA_348E319N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:cyprus",
+      "nameAr": "قبرص",
+      "kind": "historical_region",
+      "aliasesAr": [
+        "قبرص"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.4299,
+          35.1264
+        ],
+        "precision": "region-centroid",
+        "uncertaintyKm": 140
+      },
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "place:hit",
+      "nameAr": "هيت",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "هيت"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.80628,
+          33.6437
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "HIT_428E336N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "HIT_428E336N_S",
+        "sourcePath": "places/HIT_428E336N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 2 km from the provisional point."
+      }
+    },
+    {
+      "id": "place:herat",
+      "nameAr": "هراة",
+      "kind": "historical_city",
+      "aliasesAr": [
+        "هراة",
+        "هراه"
+      ],
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.15235,
+          34.33419
+        ],
+        "precision": "gazetteer-reviewed-point"
+      },
+      "reviewStatus": "reviewed",
+      "externalIds": {
+        "althurayya": "HARA_621E343N_S"
+      },
+      "geometryProvenance": {
+        "dataset": "al-Thurayya Gazetteer",
+        "sourceCommit": "558e9b8234c12178ae85e5d76fc8d1500e3bc4de",
+        "externalId": "HARA_621E343N_S",
+        "sourcePath": "places/HARA_621E343N_S.geojson",
+        "coordinateCertainty": "certain",
+        "reviewer": "Codex-assisted deterministic review",
+        "reviewedAt": "2026-07-31",
+        "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 5.2 km from the provisional point."
+      }
+    }
+  ],
+  "promotionSummary": {
+    "approvalStatus": "assisted_review_in_progress",
+    "reviewedAuthorityPlaces": 28,
+    "approvedAliases": 0,
+    "productionReady": false
+  }
+}

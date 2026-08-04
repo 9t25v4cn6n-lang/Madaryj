@@ -1,39 +1,78 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 9,
   "generatedAt": "deterministic-build",
   "releaseStatus": "private-preview-pending-source-reuse-permission",
   "sourceCommit": "ddde1960dd4af1e50ecbe36ff5b92dee0c48bcf4",
   "rawSourcePath": "Narrators data.csv",
   "rawSourceSha256": "d66fa14aa1bba9500f914d20899de197391f6cb5fc16e86c63c856128f0e3545",
   "inputFiles": {
-    "narrators": "3ee441e48db2ba1a27d7cc279a2ee962e363154e4c79de1da88313a9e82b38ce",
-    "relationships": "329cec0edbe23092aa4b5396690350ac32df0064a97ffd3b16c6251d03329e27",
-    "occurrences": "ce470c9827daa54fab2facbed1a1aac2d58a04a0b93e06ec785c978f0214290a",
-    "pptRelationships": "cb5a4134aa99137d25b939983e6427e41f7e12bdff9441cdf14f258f4cc5dbe4",
-    "pipelineManifest": "e3d81968195008a53333e9144bec43c73ab114221880e0a8912b9f4511aaa231",
-    "reproducibilityReport": "99104c85f6d9ad53cd1b8eb924668cc034fffdc0cc05a0e6c1c762775bef3bd9",
-    "template": "fb3afc56fae217248fcaebe58da960fcd49ad3cdf7782efab818360565433151"
+    "narrators": "02ec662310321c5672858c6c6dca0c8c4587eb2f799c2d3154338ce575c2d60f",
+    "relationships": "f7f52d582111836c9b4f182e6524acf88bf9be9cf106d533e1284741d5116daf",
+    "occurrences": "bba295c4e9965e1dca032238eff4c51ed5e020ee52cdb1d30e4153aa435b909f",
+    "pptRelationships": "49dd0c216439514106dcaeb7aa01533575cb2bd60e86f9a41c3ac19a818c48dd",
+    "pptSlideContext": "7f7aacc801f7a540dfe1f7a2fee362653b0dfbfcb537f47ac396ad903ec85fac",
+    "pptNodes": "6af080c3c404e8f0b678d42155b5ef1a6c9485548f4239e2b02adbd75dbb8020",
+    "pptSemanticRelationships": "5ac3dbdc35984c028d20062d0e57895096963a1cf63d299f1ae4e3bcb73443cc",
+    "pptBoxGeometry": "1f70887cd2552c58a4319048f06d62a2262c0c04f7405505e076366d6f90b14e",
+    "slideAssetManifest": "e3c05004c873cba4d94e7167594bf555e00ae77807268534c2403eca9e5b47fa",
+    "pipelineManifest": "5fc7e8855252fc1f18a3064ad3429279a461e14e6a6f3609220df8800af9836e",
+    "reproducibilityReport": "ecfdfea58123ad55cf93022b9ed4e79de057b501aeb27b956b2f8cdd08979b17",
+    "template": "8b73c7d82e69d4f575d1b563b0becbb337ef40db8f39c387e9d35131c55f808e",
+    "designSettings": "47f5704b7b0ee996eb19366a7b5fdc5e27150202f8a3a629d5d02dc313cf1465",
+    "siteCss": "753cf1367ff9c3cdb062a21765418ca5c5fbb70377cf7dd0c7518fa0996c7249",
+    "designStudioCss": "a36e369c523ad7615f8d5b7d8bc9d9631e05a296ad88a9b1181a88922822b866",
+    "designStudioHtml": "eee4d2194b922ad10552bdce29aa8be516141a44258f7e57a0a76864d34f0213",
+    "designStudioJs": "2e06941ac8d7c6aab10f3ef14c7f65144e300d4e30f69daf1af2602c58f1856d",
+    "narratorLocations": "8bbb3350a51228849781f108a26e3724c2c0f5b3ff34aba9a06a2a7a60a78cef",
+    "narratorCards": "07850c2611c405076bbbf139c9b58b1fe9ed0d4fd60621c3d2b3821fa397da82",
+    "narratorCardReferenceCss": "bcee56d8f0fa31c211445f75299f062fbc6c4382fe2c7da3a0fa5282b0c5d63e",
+    "narratorCardReferenceJs": "c94cb1f49808a0b4eea1879c517ef37a9d920f80e555e8a00956ed2dd31f671a",
+    "narratorCardExactMap": "46bb6c6a6aeb541d180b7e54c329d05e1530c49f05c860876ade94b726c9adbc",
+    "narratorCardNeutralMap": "5e60fdfaa2bd60e57862508f7de37eb596fbc4ae62d45f0ea9022cdfde71fbe6",
+    "narratorCardReferenceImage": "17f5c7aaf081b6a3dbc015b2e2acff13a0f1be0dd377b9efbf97f121d113c2f0",
+    "questionTypePolicy": "c0946c4f5c21d05f6fc2298168542310c2a3fc072457ce51948af0f1c7083d66"
+  },
+  "designArtifact": {
+    "schemaVersion": 3,
+    "settingsPath": "design/design-settings.json",
+    "settingsSha256": "47f5704b7b0ee996eb19366a7b5fdc5e27150202f8a3a629d5d02dc313cf1465"
   },
   "databaseArtifact": {
     "path": "quiz-database.json",
-    "schemaVersion": 2,
-    "canonicalSha256": "fa4987de5c3f5d9940b5fec1e4f6dc8485255ec619933e6e8112ab2370431aee"
+    "schemaVersion": 9,
+    "canonicalSha256": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e"
   },
   "counts": {
-    "trustedProfiles": 167,
-    "independentlyAnchoredRelationships": 31,
-    "tierAConfirmedRelationships": 46,
-    "questions": 999,
+    "trustedProfiles": 176,
+    "independentlyAnchoredRelationships": 37,
+    "tierAConfirmedRelationships": 59,
+    "questions": 663,
+    "slides": 50,
+    "occurrences": 339,
+    "narratorPlaceAssertions": 374,
+    "historicalPlaces": 45,
+    "narratorCards": 176,
+    "cardRelationshipSelections": 3864,
+    "classifiedRelationships": 45,
+    "chains": 4,
     "categories": {
-      "death": 149,
-      "grade": 164,
-      "identity": 145,
-      "kunya": 154,
-      "nasab": 161,
-      "student": 31,
-      "tabaqa": 164,
-      "teacher": 31
+      "chain_completion": 4,
+      "chain_order": 4,
+      "chronology_compare": 9,
+      "death": 161,
+      "famous_identifier": 20,
+      "grade": 173,
+      "student": 37,
+      "tabaqa": 173,
+      "teacher": 37,
+      "teacher_companion": 2,
+      "teacher_successor": 43
     }
   },
-  "outputSha256": "bc9c54413e7f0eb8a8234d0f6f6bfad3667e431441f5c46381cd6aeba9007304"
+  "outputSha256": "0f5015aa7f3b322655ac1022ae872c180ac2972cdb17c7f7b0042f33be29567b",
+  "offlineArtifact": {
+    "path": "madarij-offline.html",
+    "sha256": "f2566d53dbaf4f6b52caeff0a16dc9d30d2e28456059dc5572027c8dcf7b91c7",
+    "embeddedSlideCount": 50
+  }
 }

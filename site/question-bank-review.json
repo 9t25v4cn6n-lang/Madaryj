@@ -1,0 +1,462 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "deterministic-build",
+  "policyPath": "config/question-types.json",
+  "policy": {
+    "schemaVersion": 1,
+    "description": "Editorial switches for the single MVP quiz. These are build-time controls, not learner-facing modes.",
+    "questionTypes": {
+      "chain_completion": {
+        "enabled": true
+      },
+      "chain_order": {
+        "enabled": true
+      },
+      "chronology_compare": {
+        "enabled": true
+      },
+      "teacher_companion": {
+        "enabled": true
+      },
+      "teacher_successor": {
+        "enabled": true
+      },
+      "teacher": {
+        "enabled": true
+      },
+      "student": {
+        "enabled": true
+      },
+      "death": {
+        "enabled": true
+      },
+      "tabaqa": {
+        "enabled": true
+      },
+      "grade": {
+        "enabled": true
+      },
+      "famous_identifier": {
+        "enabled": true
+      },
+      "kunya": {
+        "enabled": false
+      },
+      "nasab": {
+        "enabled": false
+      },
+      "identity": {
+        "enabled": false
+      }
+    }
+  },
+  "counts": {
+    "chain_completion": 4,
+    "chain_order": 4,
+    "chronology_compare": 9,
+    "death": 161,
+    "famous_identifier": 20,
+    "grade": 173,
+    "student": 37,
+    "tabaqa": 173,
+    "teacher": 37,
+    "teacher_companion": 2,
+    "teacher_successor": 43
+  },
+  "sourceCandidates": {
+    "sameSlideChains": 4,
+    "classifiedRelationships": {
+      "teacher_companion": 2,
+      "teacher_successor": 43
+    },
+    "famousIdentifiers": 24
+  },
+  "disabledTypes": [
+    "kunya",
+    "nasab",
+    "identity"
+  ],
+  "sampleQuestionRecords": {
+    "chain_completion": [
+      {
+        "id": "chain-completion-chain-1818-1314-467-slide-34",
+        "templateId": "chain_completion",
+        "category": "chain_completion",
+        "profileId": 1314,
+        "subjectProfileIds": [
+          467,
+          1818
+        ],
+        "contextOccurrenceId": "occurrence-O0217-slide-34",
+        "chainId": "chain-1818-1314-467-slide-34",
+        "correctValueId": "value-dfa676bb36cdc9c179a5"
+      },
+      {
+        "id": "chain-completion-chain-368-5980-93-slide-73",
+        "templateId": "chain_completion",
+        "category": "chain_completion",
+        "profileId": 5980,
+        "subjectProfileIds": [
+          93,
+          368
+        ],
+        "contextOccurrenceId": "occurrence-O0541-slide-73",
+        "chainId": "chain-368-5980-93-slide-73",
+        "correctValueId": "value-e1467f3813e456dcd95c"
+      },
+      {
+        "id": "chain-completion-chain-690-565-663-slide-3",
+        "templateId": "chain_completion",
+        "category": "chain_completion",
+        "profileId": 565,
+        "subjectProfileIds": [
+          663,
+          690
+        ],
+        "contextOccurrenceId": "occurrence-O0003-slide-3",
+        "chainId": "chain-690-565-663-slide-3",
+        "correctValueId": "value-e2b8a782a6cd39bea403"
+      }
+    ],
+    "chain_order": [
+      {
+        "id": "chain-order-chain-1818-1314-467-slide-34",
+        "templateId": "chain_order",
+        "category": "chain_order",
+        "profileId": 1314,
+        "subjectProfileIds": [
+          467,
+          1818
+        ],
+        "contextOccurrenceId": "occurrence-O0217-slide-34",
+        "chainId": "chain-1818-1314-467-slide-34",
+        "correctOrderId": "chain-order-861635ad38d1f05235b0"
+      },
+      {
+        "id": "chain-order-chain-368-5980-93-slide-73",
+        "templateId": "chain_order",
+        "category": "chain_order",
+        "profileId": 5980,
+        "subjectProfileIds": [
+          93,
+          368
+        ],
+        "contextOccurrenceId": "occurrence-O0541-slide-73",
+        "chainId": "chain-368-5980-93-slide-73",
+        "correctOrderId": "chain-order-cfd5bfa56b5f8a8579da"
+      },
+      {
+        "id": "chain-order-chain-690-565-663-slide-3",
+        "templateId": "chain_order",
+        "category": "chain_order",
+        "profileId": 565,
+        "subjectProfileIds": [
+          663,
+          690
+        ],
+        "contextOccurrenceId": "occurrence-O0003-slide-3",
+        "chainId": "chain-690-565-663-slide-3",
+        "correctOrderId": "chain-order-fb7df39036907f421c70"
+      }
+    ],
+    "chronology_compare": [
+      {
+        "id": "chronology-earliest-11919-7826-974-121",
+        "templateId": "chronology_earliest",
+        "category": "chronology_compare",
+        "profileId": 11919,
+        "contextOccurrenceId": "occurrence-O0500-slide-72",
+        "comparisonProfileIds": [
+          11919,
+          7826,
+          974,
+          121
+        ],
+        "comparisonDateAssertionIds": [
+          "date-11919-death",
+          "date-7826-death",
+          "date-974-death",
+          "date-121-death"
+        ],
+        "correctValueId": "value-b11a0de37bf173bf5c0e"
+      },
+      {
+        "id": "chronology-earliest-11975-415-2697-3745",
+        "templateId": "chronology_earliest",
+        "category": "chronology_compare",
+        "profileId": 11975,
+        "contextOccurrenceId": "occurrence-O0323-slide-53",
+        "comparisonProfileIds": [
+          11975,
+          415,
+          2697,
+          3745
+        ],
+        "comparisonDateAssertionIds": [
+          "date-11975-death",
+          "date-415-death",
+          "date-2697-death",
+          "date-3745-death"
+        ],
+        "correctValueId": "value-71506be994d3f9c6b43e"
+      },
+      {
+        "id": "chronology-earliest-1862-14-179-2382",
+        "templateId": "chronology_earliest",
+        "category": "chronology_compare",
+        "profileId": 1862,
+        "contextOccurrenceId": "occurrence-O0401-slide-61",
+        "comparisonProfileIds": [
+          1862,
+          14,
+          179,
+          2382
+        ],
+        "comparisonDateAssertionIds": [
+          "date-1862-death",
+          "date-14-death",
+          "date-179-death",
+          "date-2382-death"
+        ],
+        "correctValueId": "value-a6dfd34846158cbbdeb4"
+      }
+    ],
+    "death": [
+      {
+        "id": "death-1026",
+        "templateId": "source_field_match",
+        "category": "death",
+        "field": "death",
+        "profileId": 1026,
+        "contextOccurrenceId": "occurrence-O0028-slide-4",
+        "correctValueId": "value-15d3844a403727f8314f"
+      },
+      {
+        "id": "death-104",
+        "templateId": "source_field_match",
+        "category": "death",
+        "field": "death",
+        "profileId": 104,
+        "contextOccurrenceId": "occurrence-O0309-slide-53",
+        "correctValueId": "value-5a7266af7b17b94f8cfd"
+      },
+      {
+        "id": "death-10853",
+        "templateId": "source_field_match",
+        "category": "death",
+        "field": "death",
+        "profileId": 10853,
+        "contextOccurrenceId": "occurrence-O0387-slide-60",
+        "correctValueId": "value-385391071b9ea9065ef9"
+      }
+    ],
+    "famous_identifier": [
+      {
+        "id": "famous-identifier-104",
+        "templateId": "famous_identifier_match",
+        "category": "famous_identifier",
+        "profileId": 104,
+        "contextOccurrenceId": "occurrence-O0309-slide-53",
+        "clueValueId": "value-c61138fadfcfd2c13eaa",
+        "clueField": "kunya",
+        "correctValueId": "value-73ecb2ba372e00c17a5a"
+      },
+      {
+        "id": "famous-identifier-1097",
+        "templateId": "famous_identifier_match",
+        "category": "famous_identifier",
+        "profileId": 1097,
+        "contextOccurrenceId": "occurrence-O0501-slide-72",
+        "clueValueId": "value-e0a97ae3fbeee7d716bf",
+        "clueField": "shuhra",
+        "correctValueId": "value-db02387c6550c04c269b"
+      },
+      {
+        "id": "famous-identifier-1958",
+        "templateId": "famous_identifier_match",
+        "category": "famous_identifier",
+        "profileId": 1958,
+        "contextOccurrenceId": "occurrence-O0422-slide-64",
+        "clueValueId": "value-6b6c1d7282a488c85617",
+        "clueField": "shuhra",
+        "correctValueId": "value-ea2e90d5e1e2eae446ec"
+      }
+    ],
+    "grade": [
+      {
+        "id": "grade-1026",
+        "templateId": "source_field_match",
+        "category": "grade",
+        "field": "grade",
+        "profileId": 1026,
+        "contextOccurrenceId": "occurrence-O0028-slide-4",
+        "correctValueId": "value-d995888520ce27582463"
+      },
+      {
+        "id": "grade-104",
+        "templateId": "source_field_match",
+        "category": "grade",
+        "field": "grade",
+        "profileId": 104,
+        "contextOccurrenceId": "occurrence-O0309-slide-53",
+        "correctValueId": "value-5f16787d20f28de412ba"
+      },
+      {
+        "id": "grade-1074",
+        "templateId": "source_field_match",
+        "category": "grade",
+        "field": "grade",
+        "profileId": 1074,
+        "contextOccurrenceId": "occurrence-O0169-slide-23",
+        "correctValueId": "value-4a41e786ade3515f2803"
+      }
+    ],
+    "student": [
+      {
+        "id": "student-1092-2739",
+        "templateId": "student_match",
+        "category": "student",
+        "profileId": 2739,
+        "subjectProfileId": 1092,
+        "contextOccurrenceId": "occurrence-O0004-slide-3",
+        "relationId": "relationship-1092-2739",
+        "correctValueId": "value-a2c891fc8c389835b2c8"
+      },
+      {
+        "id": "student-1167-6329",
+        "templateId": "student_match",
+        "category": "student",
+        "profileId": 6329,
+        "subjectProfileId": 1167,
+        "contextOccurrenceId": "occurrence-O0118-slide-18",
+        "relationId": "relationship-1167-6329",
+        "correctValueId": "value-a1018bad8f4099f697d7"
+      },
+      {
+        "id": "student-1314-467",
+        "templateId": "student_match",
+        "category": "student",
+        "profileId": 467,
+        "subjectProfileId": 1314,
+        "contextOccurrenceId": "occurrence-O0218-slide-34",
+        "relationId": "relationship-1314-467",
+        "correctValueId": "value-3527b07979e74ddd57f4"
+      }
+    ],
+    "tabaqa": [
+      {
+        "id": "tabaqa-1026",
+        "templateId": "source_field_match",
+        "category": "tabaqa",
+        "field": "tabaqa",
+        "profileId": 1026,
+        "contextOccurrenceId": "occurrence-O0028-slide-4",
+        "correctValueId": "value-22004b285660fc926456"
+      },
+      {
+        "id": "tabaqa-104",
+        "templateId": "source_field_match",
+        "category": "tabaqa",
+        "field": "tabaqa",
+        "profileId": 104,
+        "contextOccurrenceId": "occurrence-O0309-slide-53",
+        "correctValueId": "value-5b21f7e8a12436fc5881"
+      },
+      {
+        "id": "tabaqa-1074",
+        "templateId": "source_field_match",
+        "category": "tabaqa",
+        "field": "tabaqa",
+        "profileId": 1074,
+        "contextOccurrenceId": "occurrence-O0169-slide-23",
+        "correctValueId": "value-722d763493b28f7f7c78"
+      }
+    ],
+    "teacher": [
+      {
+        "id": "teacher-1092-2739",
+        "templateId": "teacher_match",
+        "category": "teacher",
+        "profileId": 1092,
+        "subjectProfileId": 2739,
+        "contextOccurrenceId": "occurrence-O0011-slide-3",
+        "relationId": "relationship-1092-2739",
+        "correctValueId": "value-29ceb13859178a447c85"
+      },
+      {
+        "id": "teacher-1167-6329",
+        "templateId": "teacher_match",
+        "category": "teacher",
+        "profileId": 1167,
+        "subjectProfileId": 6329,
+        "contextOccurrenceId": "occurrence-O0122-slide-18",
+        "relationId": "relationship-1167-6329",
+        "correctValueId": "value-3c470884bd8d4484dabd"
+      },
+      {
+        "id": "teacher-1314-467",
+        "templateId": "teacher_match",
+        "category": "teacher",
+        "profileId": 1314,
+        "subjectProfileId": 467,
+        "contextOccurrenceId": "occurrence-O0217-slide-34",
+        "relationId": "relationship-1314-467",
+        "correctValueId": "value-dfa676bb36cdc9c179a5"
+      }
+    ],
+    "teacher_companion": [
+      {
+        "id": "teacher_companion-2200-569",
+        "templateId": "classified_teacher_match",
+        "category": "teacher_companion",
+        "profileId": 2200,
+        "subjectProfileId": 569,
+        "contextOccurrenceId": "occurrence-O0285-slide-51",
+        "classifiedRelationId": "classified-teacher_companion-2200-569",
+        "correctValueId": "value-fc933c79d1d593bc442b"
+      },
+      {
+        "id": "teacher_companion-974-569",
+        "templateId": "classified_teacher_match",
+        "category": "teacher_companion",
+        "profileId": 974,
+        "subjectProfileId": 569,
+        "contextOccurrenceId": "occurrence-O0286-slide-51",
+        "classifiedRelationId": "classified-teacher_companion-974-569",
+        "correctValueId": "value-fe613c3fe090da34c05b"
+      }
+    ],
+    "teacher_successor": [
+      {
+        "id": "teacher_successor-104-467",
+        "templateId": "classified_teacher_match",
+        "category": "teacher_successor",
+        "profileId": 104,
+        "subjectProfileId": 467,
+        "contextOccurrenceId": "occurrence-O0434-slide-68",
+        "classifiedRelationId": "classified-teacher_successor-104-467",
+        "correctValueId": "value-04ebc6d71915b602f592"
+      },
+      {
+        "id": "teacher_successor-1074-369",
+        "templateId": "classified_teacher_match",
+        "category": "teacher_successor",
+        "profileId": 1074,
+        "subjectProfileId": 369,
+        "contextOccurrenceId": "occurrence-O0256-slide-48",
+        "classifiedRelationId": "classified-teacher_successor-1074-369",
+        "correctValueId": "value-d04537046045c6ac801e"
+      },
+      {
+        "id": "teacher_successor-1074-467",
+        "templateId": "classified_teacher_match",
+        "category": "teacher_successor",
+        "profileId": 1074,
+        "subjectProfileId": 467,
+        "contextOccurrenceId": "occurrence-O0440-slide-68",
+        "classifiedRelationId": "classified-teacher_successor-1074-467",
+        "correctValueId": "value-d04537046045c6ac801e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "rulesVersion": "tools/historical-gazetteer/reconcile.mjs/v1",
+  "inputs": {
+    "gazetteer": {
+      "path": "data/reference/external/althurayya/places.json",
+      "sha256": "30579000e118840ed516057484ccfbd69704e42a49298e12f64d3f4678f5c93f"
+    },
+    "authority": {
+      "path": "data/reference/historical_places.json",
+      "sha256": "a17cbe796ff29bcb7c70775650540f6d8f0e32d47584e8e53ca9ad7e474cd166"
+    },
+    "locations": {
+      "path": "generated/v2/run1/narrator_cards/locations.json",
+      "sha256": "d8c4f0491678c33d48a156d519ed6154add6ce31d7ea184f54ff12c1faa1ad89"
+    }
+  },
+  "outputs": {
+    "reconciliation": {
+      "path": "reconciliation.json",
+      "sha256": "e98ed2e049be367fb4c3c8a01d0bcf71cb577c9aa291af0223ce29c5fd92314e"
+    },
+    "authorityReview": {
+      "path": "authority_crosswalk_review.csv",
+      "sha256": "04c79fe63d6d5900b8359fee1ac03a790d0bc654169133908ff3f807df1b2ef0"
+    },
+    "assertionReview": {
+      "path": "assertion_reconciliation_review.csv",
+      "sha256": "d8093f6f23187ecf75a2a7d1d6264ab71eb66649358620064d1abe9c8ce77ded"
+    },
+    "summary": {
+      "path": "SUMMARY.md",
+      "sha256": "42ed7cc6416c2a3c5e5802d6c8958b98a3f8af6aa04d590cffec8f061c6bd29e"
+    }
+  },
+  "counts": {
+    "externalGazetteerRecords": 2519,
+    "currentAuthorityPlaces": 45,
+    "sourceAssertions": 371,
+    "uniqueNormalizedFragments": 106,
+    "authorityClassifications": {
+      "exact_unique_candidate": 22,
+      "region_requires_non_point_geometry": 17,
+      "exact_ambiguous_candidate": 6
+    },
+    "assertionClassifications": {
+      "exact_unique_candidate": 26,
+      "existing_region_requires_non_point_geometry": 27,
+      "exact_ambiguous_candidate": 8,
+      "no_candidate": 18,
+      "fuzzy_candidate": 3,
+      "contextual_candidate": 24
+    }
+  }
+}

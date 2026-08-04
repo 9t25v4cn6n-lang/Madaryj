@@ -1,0 +1,96 @@
+{
+  "counts": {
+    "chronologically_impossible_relationships": 575,
+    "current_chain_relationship_identifiable": 36,
+    "direct_dominant_location": 90,
+    "facts_one": 57,
+    "facts_three": 2,
+    "facts_two": 12,
+    "facts_zero": 96,
+    "geography_review_needed": 86,
+    "grading_review_needed": 42,
+    "material_grade_caveat": 40,
+    "population": 167,
+    "profiles_with_chronologically_impossible_source_edges": 97,
+    "reciprocal_source_both_sides_candidate": 166,
+    "reciprocal_source_student_candidate": 167,
+    "reciprocal_source_teacher_candidate": 166,
+    "relationship_timeline_full": 3,
+    "relationship_timeline_partial": 48,
+    "relationship_timeline_supported": 51,
+    "safe_overall_grade": 145,
+    "usable_map": 127,
+    "verified_both_sides": 3,
+    "verified_student": 18,
+    "verified_teacher": 36
+  },
+  "decisions": {
+    "grading": "implement_raw_now_and_pilot_headline_caveats_with_review",
+    "identity": "implement_now",
+    "map": "pilot_with_review",
+    "memorable_facts": "pilot_with_review",
+    "relationships": "implement_verified_subset_now",
+    "timeline": "pilot_relationship_timeline_only_where_supported"
+  },
+  "effort": {
+    "model": {
+      "engineering_fixed_hours": {
+        "canonical_projection_and_contract": 16,
+        "date_and_tabaqa_rules": 16,
+        "fact_candidate_pipeline_and_review_register": 24,
+        "geography_authority_and_role_parser": 28,
+        "grade_headline_and_caveat_parser": 32,
+        "relationship_ranking_and_timeline": 24,
+        "validation_qa_and_documentation": 24
+      },
+      "ongoing_minutes_per_changed_or_new_record": 6,
+      "scholarly_minutes_per_record": {
+        "geography": 4,
+        "grading": 8,
+        "memorable_facts": 6,
+        "relationships": 10
+      }
+    },
+    "note": "Effort is a reproducible workload model, not a delivery commitment. Constants are recorded in manifest.json.",
+    "one_off_engineering_hours": 164,
+    "one_off_engineering_person_days_at_8h": 20.5,
+    "one_off_scholarly_review_hours": 34.6,
+    "one_off_scholarly_review_records": {
+      "geography": 86,
+      "grading": 42,
+      "memorable_facts": 71,
+      "relationships": 97
+    },
+    "ongoing_maintenance": "6 review minutes per changed/new record plus deterministic rebuild and QA; no per-card runtime maintenance."
+  },
+  "example_payload_count": 15,
+  "exception_count": 17,
+  "percentages": {
+    "current_chain_relationship_identifiable": "21.6%",
+    "direct_dominant_location": "53.9%",
+    "facts_one": "34.1%",
+    "facts_three": "1.2%",
+    "facts_two": "7.2%",
+    "facts_zero": "57.5%",
+    "geography_review_needed": "51.5%",
+    "grading_review_needed": "25.1%",
+    "material_grade_caveat": "24%",
+    "profiles_with_chronologically_impossible_source_edges": "58.1%",
+    "reciprocal_source_both_sides_candidate": "99.4%",
+    "reciprocal_source_student_candidate": "100%",
+    "reciprocal_source_teacher_candidate": "99.4%",
+    "relationship_timeline_full": "1.8%",
+    "relationship_timeline_partial": "28.7%",
+    "relationship_timeline_supported": "30.5%",
+    "safe_overall_grade": "86.8%",
+    "usable_map": "76%",
+    "verified_both_sides": "1.8%",
+    "verified_student": "10.8%",
+    "verified_teacher": "21.6%"
+  },
+  "population": {
+    "count": 167,
+    "tier": "A"
+  },
+  "schema_version": 1
+}

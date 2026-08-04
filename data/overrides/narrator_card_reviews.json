@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "description": "Human-reviewed narrator-card decisions. Raw source values and deterministic candidates remain in generated data; this file stores approvals or explicit replacements only.",
+  "grading": {},
+  "relationships": {},
+  "memorableFacts": {}
+}

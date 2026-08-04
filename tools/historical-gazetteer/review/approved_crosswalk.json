@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 1,
+  "status": "assisted_review_in_progress",
+  "description": "High-confidence city crosswalks may be approved by the documented deterministic rule. Ambiguous names, regions and exceptions require explicit review. Promotion remains blocked.",
+  "authorityApprovals": [
+    {
+      "localPlaceId": "place:aden",
+      "externalId": "ADAN_450E127N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "عدن",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "towns",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 2.4
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 2.4 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:alexandria",
+      "externalId": "ISKANDARIYYA_299E311N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "الإسكندرية",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 1
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:baghdad",
+      "externalId": "BAGHDAD_443E333N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "بغداد",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "metropoles",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 5
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 5 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:balkh",
+      "externalId": "BALKH_668E367N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "بلخ",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 3.2
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 3.2 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:basra",
+      "externalId": "BASRA_477E304N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "البصرة",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 13.3
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 13.3 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:damascus",
+      "externalId": "DIMASHQ_363E335N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "دمشق",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "metropoles",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 2.4
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 2.4 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:herat",
+      "externalId": "HARA_621E343N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "هراة",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 5.2
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 5.2 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:hira",
+      "externalId": "HIRA_443E320N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "الحيرة",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "towns",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 16.6
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 16.6 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:hit",
+      "externalId": "HIT_428E336N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "هيت",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "towns",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 2
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 2 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:homs",
+      "externalId": "HIMS_367E347N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "حمص",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 1.1
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.1 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:isfahan",
+      "externalId": "ISBAHAN_516E326N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "أصبهان",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 2.3
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 2.3 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:jerusalem",
+      "externalId": "BAYTMAQDIS_352E317N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "بيت المقدس",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "towns",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 1.4
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.4 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:kabul",
+      "externalId": "KABUL_691E345N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "كابل",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "towns",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 4.9
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 4.9 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:karbala",
+      "externalId": "KARBALA_440E326N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "كربلاء",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "towns",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 1.2
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.2 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:kufa",
+      "externalId": "KUFA_443E320N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "الكوفة",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 1.1
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.1 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:mecca",
+      "externalId": "MAKKA_398E213N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "مكة",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "metropoles",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 2.3
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 2.3 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:medina",
+      "externalId": "MADINA_396E244N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "المدينة",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "towns",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 1.4
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.4 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:merv",
+      "externalId": "MARW_621E376N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "مرو",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 6.2
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 6.2 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:mosul",
+      "externalId": "MAWSIL_431E363N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "الموصل",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 1.4
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.4 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:nishapur",
+      "externalId": "NAYSABUR_587E361N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "نيسابور",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "metropoles",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 10.3
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 10.3 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:qayrawan",
+      "externalId": "QAYRAWAN_101E357N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "القيروان",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 4.8
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 4.8 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:ramla",
+      "externalId": "RAMLA_348E319N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "الرملة",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 1
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:rayy",
+      "externalId": "RAYY_515E356N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "الري",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 7.5
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 7.5 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:samarkand",
+      "externalId": "SAMARQAND_670E396N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "سمرقند",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "metropoles",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 6.8
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 6.8 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:sanaa",
+      "externalId": "SANA_442E153N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "صنعاء",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 1.3
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.3 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:taif",
+      "externalId": "TAIF_404E212N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "الطائف",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "towns",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 6.1
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 6.1 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:wasit",
+      "externalId": "WASIT_463E321N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "واسط",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 59.7
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 59.7 km from the provisional point."
+    },
+    {
+      "localPlaceId": "place:zabid",
+      "externalId": "ZABID_433E142N_S",
+      "decision": "approved",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_high_confidence_v1",
+      "evidence": {
+        "localNameAr": "زبيد",
+        "matchType": "exact_arabic",
+        "score": 100,
+        "candidatePlaceType": "capitals",
+        "coordinateCertainty": "certain",
+        "distanceFromProvisionalKm": 1.9
+      },
+      "note": "Assisted approval: exactly one geographically plausible exact Arabic settlement candidate after excluding region entities and distant homonyms; certain gazetteer coordinate; 1.9 km from the provisional point."
+    }
+  ],
+  "assertionAliasApprovals": [],
+  "assistedReview": {
+    "ruleId": "deterministic_high_confidence_v1",
+    "sourceReconciliationSha256": "e98ed2e049be367fb4c3c8a01d0bcf71cb577c9aa291af0223ce29c5fd92314e",
+    "generatedAt": "2026-07-31T22:46:25.717Z",
+    "approvedAuthorityPlaces": 28,
+    "approvedAssertionIdentities": 29,
+    "rule": {
+      "localKind": "historical_city",
+      "acceptedClassifications": [
+        "exact_unique_candidate",
+        "exact_ambiguous_candidate"
+      ],
+      "uniquePlausibleExactArabicSettlementCandidate": true,
+      "score": 100,
+      "coordinateCertainty": "certain",
+      "maximumDistanceFromProvisionalKm": 75,
+      "excludedCandidateTypes": [
+        "regions"
+      ]
+    }
+  },
+  "assertionReviewDecisions": [
+    {
+      "normalizedFragment": "اصبهان",
+      "rawFragment": "أصبهان",
+      "currentPlaceId": "place:isfahan",
+      "externalId": "ISBAHAN_516E326N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "الاسكندرية",
+      "rawFragment": "الإسكندرية",
+      "currentPlaceId": "place:alexandria",
+      "externalId": "ISKANDARIYYA_299E311N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "البصرة",
+      "rawFragment": "البصرة",
+      "currentPlaceId": "place:basra",
+      "externalId": "BASRA_477E304N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "الحيرة",
+      "rawFragment": "الحيرة",
+      "currentPlaceId": "place:hira",
+      "externalId": "HIRA_443E320N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "الرملة",
+      "rawFragment": "الرملة",
+      "currentPlaceId": "place:ramla",
+      "externalId": "RAMLA_348E319N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "الري",
+      "rawFragment": "الري",
+      "currentPlaceId": "place:rayy",
+      "externalId": "RAYY_515E356N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "الطائف",
+      "rawFragment": "الطائف",
+      "currentPlaceId": "place:taif",
+      "externalId": "TAIF_404E212N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "القيروان",
+      "rawFragment": "القيروان",
+      "currentPlaceId": "place:qayrawan",
+      "externalId": "QAYRAWAN_101E357N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "الكوفة",
+      "rawFragment": "الكوفة",
+      "currentPlaceId": "place:kufa",
+      "externalId": "KUFA_443E320N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "المدينة",
+      "rawFragment": "المدينة",
+      "currentPlaceId": "place:medina",
+      "externalId": "MADINA_396E244N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "الموصل",
+      "rawFragment": "الموصل",
+      "currentPlaceId": "place:mosul",
+      "externalId": "MAWSIL_431E363N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "او الكوفة",
+      "rawFragment": "أو : الكوفة",
+      "currentPlaceId": "place:kufa",
+      "externalId": "KUFA_443E320N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "او المدينة",
+      "rawFragment": "أو المدينة",
+      "currentPlaceId": "place:medina",
+      "externalId": "MADINA_396E244N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "او بيت المقدس",
+      "rawFragment": "أو : بيت المقدس",
+      "currentPlaceId": "place:jerusalem",
+      "externalId": "BAYTMAQDIS_352E317N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "بغداد",
+      "rawFragment": "بغداد",
+      "currentPlaceId": "place:baghdad",
+      "externalId": "BAGHDAD_443E333N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "بلخ",
+      "rawFragment": "بلخ",
+      "currentPlaceId": "place:balkh",
+      "externalId": "BALKH_668E367N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "حمص",
+      "rawFragment": "حمص",
+      "currentPlaceId": "place:homs",
+      "externalId": "HIMS_367E347N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "دمشق",
+      "rawFragment": "دمشق",
+      "currentPlaceId": "place:damascus",
+      "externalId": "DIMASHQ_363E335N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "زبيد",
+      "rawFragment": "زبيد",
+      "currentPlaceId": "place:zabid",
+      "externalId": "ZABID_433E142N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "سمرقند",
+      "rawFragment": "سمرقند",
+      "currentPlaceId": "place:samarkand",
+      "externalId": "SAMARQAND_670E396N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "صنعاء",
+      "rawFragment": "صنعاء",
+      "currentPlaceId": "place:sanaa",
+      "externalId": "SANA_442E153N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "عدن",
+      "rawFragment": "عدن",
+      "currentPlaceId": "place:aden",
+      "externalId": "ADAN_450E127N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "كابل",
+      "rawFragment": "كابل",
+      "currentPlaceId": "place:kabul",
+      "externalId": "KABUL_691E345N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "كربلاء",
+      "rawFragment": "كربلاء",
+      "currentPlaceId": "place:karbala",
+      "externalId": "KARBALA_440E326N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "مرو",
+      "rawFragment": "مرو",
+      "currentPlaceId": "place:merv",
+      "externalId": "MARW_621E376N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "مكة",
+      "rawFragment": "مكة",
+      "currentPlaceId": "place:mecca",
+      "externalId": "MAKKA_398E213N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "نيسابور",
+      "rawFragment": "نيسابور",
+      "currentPlaceId": "place:nishapur",
+      "externalId": "NAYSABUR_587E361N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "هيت",
+      "rawFragment": "هيت",
+      "currentPlaceId": "place:hit",
+      "externalId": "HIT_428E336N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    },
+    {
+      "normalizedFragment": "واسط",
+      "rawFragment": "واسط",
+      "currentPlaceId": "place:wasit",
+      "externalId": "WASIT_463E321N_S",
+      "decision": "same_place",
+      "reviewer": "Codex-assisted deterministic review",
+      "reviewedAt": "2026-07-31",
+      "reviewMethod": "deterministic_assertion_identity_v1",
+      "note": "Assisted decision: the source phrase resolves to the already-approved city entity; no parent/child place inference is required."
+    }
+  ]
+}

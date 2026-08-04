@@ -2,12 +2,12 @@
 
 ## Decision
 
-Use `generated/v2/run1/structured_context/` as the regenerated candidate data layer, with its evidence tiers preserved. It contains 179 narrator profiles:
+Use `generated/v2/run1/structured_context/` as the regenerated candidate data layer, with its evidence tiers preserved. The current PowerPoint v2.1 rebuild contains 190 narrator profiles:
 
-- 167 Tier A profiles independently resolved by exact name or name plus nasab/kunia;
-- 12 Tier B profiles supported only by the teacher/student tie-breaker and therefore kept visibly reviewable;
-- 134 of the historical 135 profiles recovered;
-- 45 profiles not present in the historical 135.
+- 176 Tier A profiles independently resolved by exact name or name plus nasab/kunia;
+- 14 Tier B profiles supported only by the teacher/student tie-breaker and therefore kept visibly reviewable;
+- 129 of the historical 135 profiles recovered;
+- 61 profiles not present in the historical 135.
 
 The script starts from the frozen PowerPoint extraction and pinned raw AR-Sanad CSV every time. It does not edit the historical workbook or use its chosen IDs to make matches.
 
@@ -23,19 +23,19 @@ There is no minimum token-count rule. A lineage-boundary guard rejects a candida
 
 ## Data generation boundary
 
-No biographical value is AI-generated. Every one of the 19 `source_` fields in `narrators.csv` is copied character-for-character from the pinned raw CSV. The verifier checked all 3,401 copied field values for the 179 selected profiles and found zero differences and zero provenance violations.
+No biographical value is AI-generated. Every one of the 19 `source_` fields in `narrators.csv` is copied character-for-character from the pinned raw CSV. The verifier checked all 3,610 copied field values for the 190 selected profiles and found zero differences and zero provenance violations.
 
 The pipeline does generate transformation metadata: candidate IDs, matching method/status, evidence phrases, evidence tier, source row and hashes, occurrence/slide aggregation, relationship checks, and manifests. Those values describe how source records were selected; they are not biographical source facts.
 
 ## Results
 
-- 544 PowerPoint occurrences considered.
-- 344 occurrences selected: 151 exact, 169 by structured nasab/kunia evidence, and 24 by teacher/student tie-breaker.
-- 179 unique narrator profiles.
-- 66 rebuilt relationship pairs, 65 confirmed in both directions by the pinned raw AR-Sanad edge fields.
-- 37 selected occurrences use a URL-evidenced correction.
-- 134/135 historical profiles recovered. The only missing historical profile is AR-Sanad ID 1789, أبو حصين عثمان بن عاصم.
-- Zero direct-field differences for the 134 shared historical IDs.
+- 532 retained PowerPoint v2.1 occurrences considered.
+- 362 occurrences selected: 162 exact, 171 by structured nasab/kunia evidence, and 29 by teacher/student tie-breaker.
+- 190 unique narrator profiles.
+- 83 rebuilt relationship pairs, 80 confirmed in both directions by the pinned raw AR-Sanad edge fields.
+- No correction-register substitutions were needed in this run.
+- 129/135 historical profiles recovered.
+- Zero direct-field differences for the 129 shared historical IDs.
 
 The historical 135 is comparison evidence only. It neither seeds nor changes the new matcher.
 
@@ -68,4 +68,4 @@ The workbook is `outputs/structured_context_review/Structured_Context_Review.xls
 
 ## Critical recommendation
 
-Use Tier A as the default quiz data layer. Review the 12 Tier B profiles before including them in assessed quiz content. Teacher/student evidence is useful corroboration, but it is weaker than identity evidence and raw graph links can contain noise. Do not reduce the result back to 135 merely to preserve a historical count, and do not accept all 179 as equally strong.
+Use Tier A as the default quiz data layer. Review the 14 Tier B profiles before including them in assessed quiz content. Teacher/student evidence is useful corroboration, but it is weaker than identity evidence and raw graph links can contain noise. Do not reduce the result back to 135 merely to preserve a historical count, and do not accept all 190 as equally strong.

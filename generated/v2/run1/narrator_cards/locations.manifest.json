@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "rulesVersion": "build-narrator-locations/v1",
+  "inputs": {
+    "narrators": {
+      "path": "generated/v2/run1/structured_context/narrators.csv",
+      "sha256": "02ec662310321c5672858c6c6dca0c8c4587eb2f799c2d3154338ce575c2d60f"
+    },
+    "authority": {
+      "path": "data/reference/historical_places.json",
+      "sha256": "a17cbe796ff29bcb7c70775650540f6d8f0e32d47584e8e53ca9ad7e474cd166"
+    }
+  },
+  "output": {
+    "path": "locations.json",
+    "sha256": "8bbb3350a51228849781f108a26e3724c2c0f5b3ff34aba9a06a2a7a60a78cef"
+  },
+  "counts": {
+    "profiles": 176,
+    "placesInAuthority": 45,
+    "assertions": 374,
+    "resolvedAssertions": 315,
+    "matchedNeedsReview": 14,
+    "unresolvedAssertions": 45,
+    "ambiguousAssertions": 0,
+    "profilesWithAnyLocationSource": 140,
+    "profilesWithQuickPrincipalAssociation": 62,
+    "profilesWithQuickDeathPlace": 58,
+    "profilesWithQuickJourneyPlace": 54
+  }
+}

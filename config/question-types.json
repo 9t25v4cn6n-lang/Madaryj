@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "description": "Editorial switches for the single MVP quiz. These are build-time controls, not learner-facing modes.",
+  "questionTypes": {
+    "chain_completion": { "enabled": true },
+    "chain_order": { "enabled": true },
+    "chronology_compare": { "enabled": true },
+    "teacher_companion": { "enabled": true },
+    "teacher_successor": { "enabled": true },
+    "teacher": { "enabled": true },
+    "student": { "enabled": true },
+    "death": { "enabled": true },
+    "tabaqa": { "enabled": true },
+    "grade": { "enabled": true },
+    "famous_identifier": { "enabled": true },
+    "kunya": { "enabled": false },
+    "nasab": { "enabled": false },
+    "identity": { "enabled": false }
+  }
+}

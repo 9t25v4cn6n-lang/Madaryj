@@ -1,0 +1,263 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>بطاقة الراوي</title><style>:root{
+  --nc-canvas:#fbf9f3;
+  --nc-paper:#fffdf8;
+  --nc-paper-soft:#fffbf2;
+  --nc-border:#dfc99e;
+  --nc-border-soft:#ead9b9;
+  --nc-ink:#064631;
+  --nc-copy:#393932;
+  --nc-muted:#6a665e;
+  --nc-gold:#be8717;
+  --nc-green:#0a744b;
+  --nc-green-dark:#075f3e;
+  --nc-red:#c8271c;
+  --nc-orange:#e46b0a;
+  --nc-yellow:#d49a0d;
+  --nc-olive:#7f8d1c;
+  --nc-shadow:0 3px 11px rgba(91,64,24,.10);
+  --nc-font:"Noto Naskh Arabic","Noto Naskh Arabic UI","Geeza Pro",Tahoma,Arial,sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--nc-canvas)}
+body{font-family:var(--nc-font);color:var(--nc-copy)}
+.nc-demo{width:100%;overflow:hidden;background:var(--nc-canvas)}
+.nc-host{width:100%;overflow:hidden}
+.nc-stage{position:relative;width:100%;overflow:hidden}
+.nc-canvas{position:absolute;top:0;left:0;width:1726px;height:592px;transform-origin:top left;background:linear-gradient(180deg,#fffdfa 0%,#fbf8f0 100%);direction:rtl}
+.nc-shell{position:absolute;left:40px;top:28px;width:1648px;height:554px;border:1.35px solid var(--nc-border);border-radius:18px;background:rgba(255,253,248,.965);box-shadow:var(--nc-shadow)}
+
+.nc-tab{position:absolute;left:674px;top:0;width:357px;height:47px;display:flex;align-items:center;justify-content:center;gap:11px;border:1.25px solid var(--nc-border);border-radius:0 0 13px 13px;background:#fffaf0;color:#76551f;font-size:26px;font-weight:700;box-shadow:0 2px 8px rgba(93,66,24,.08);z-index:6}
+.nc-tab svg{width:25px;height:25px;stroke:#806129;stroke-width:1.8;fill:none}
+
+.nc-status{position:absolute;left:70px;top:54px;width:165px;height:59px;border:1.25px solid var(--nc-border-soft);border-radius:12px;background:#fffaf1;color:var(--nc-green);display:flex;align-items:center;justify-content:center;gap:12px;font-size:24px;font-weight:700}
+.nc-status svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:2}
+
+.nc-title{position:absolute;left:365px;top:51px;width:665px;height:82px;display:flex;align-items:center;justify-content:center;margin:0;overflow:hidden;white-space:nowrap;color:var(--nc-ink);font-size:56px;line-height:1;font-weight:700;letter-spacing:-.35px}
+.nc-kunya{position:absolute;left:455px;top:129px;width:480px;height:47px;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;color:#5f5b54;font-size:32px;line-height:1;font-weight:500}
+.nc-ornament{position:absolute;left:610px;top:177px;width:175px;height:29px;display:flex;align-items:center;justify-content:center;gap:9px;color:var(--nc-gold)}
+.nc-ornament::before,.nc-ornament::after{content:"";width:62px;height:1px;background:linear-gradient(90deg,transparent,#d8b66b,transparent)}
+.nc-ornament span{font-size:18px;letter-spacing:1px;transform:translateY(-1px)}
+
+.nc-meta{position:absolute;left:1034px;top:74px;width:258px;height:130px;border:1.25px solid var(--nc-border-soft);border-radius:13px;background:#fffaf2;display:flex;flex-direction:column;justify-content:center;padding:18px 23px;gap:18px}
+.nc-meta-row{display:flex;align-items:center;justify-content:flex-start;gap:13px;font-size:21px;font-weight:700;color:#2f302d;white-space:nowrap}
+.nc-meta-row svg{width:25px;height:25px;stroke:#8b641f;fill:none;stroke-width:1.8;flex:0 0 auto}
+
+.nc-map{position:absolute;left:1317px;top:54px;width:347px;height:232px;border:1.2px solid var(--nc-border-soft);border-radius:13px;overflow:hidden;background:#f5eee0}
+.nc-map img{display:block;width:100%;height:100%;object-fit:cover}
+.nc-map-pin{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:7px;color:#0d4936;font-size:17px;font-weight:700;white-space:nowrap;text-shadow:0 1px 1px rgba(255,255,255,.85)}
+.nc-map-pin-mark{position:relative;width:28px;height:36px;flex:0 0 auto}
+.nc-map-pin-mark::before{content:"";position:absolute;left:3px;top:0;width:23px;height:23px;border:5px solid var(--nc-green-dark);border-radius:50% 50% 50% 0;background:#fff;transform:rotate(-45deg);box-shadow:0 2px 4px rgba(0,0,0,.13)}
+.nc-map-meta{position:absolute;left:1328px;top:302px;width:334px;height:70px;display:flex;flex-direction:column;gap:7px;align-items:stretch}
+.nc-map-meta-row{display:flex;align-items:center;justify-content:flex-start;gap:11px;font-size:19px;line-height:1.25;color:#30332f;font-weight:600}
+.nc-map-meta-row svg{width:24px;height:24px;stroke:#9b6d20;fill:none;stroke-width:1.9;flex:0 0 auto}
+.nc-map-meta-row strong{font-weight:700;color:#282b28}
+
+.nc-grade{position:absolute;left:101px;top:207px;width:879px;height:153px;direction:ltr}
+.nc-grade-line{position:absolute;left:0;top:41px;width:879px;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--nc-red) 0%,var(--nc-orange) 22%,var(--nc-yellow) 43%,var(--nc-olive) 62%,var(--nc-green) 82%,var(--nc-green-dark) 100%)}
+.nc-grade-items{position:absolute;left:0;top:38px;width:879px;height:72px}
+.nc-grade-item{position:absolute;top:0;transform:translateX(-50%);padding-top:33px;text-align:center;font-size:19px;line-height:1;font-weight:700;direction:rtl;color:#34332e;white-space:nowrap}
+.nc-grade-item::before{content:"";position:absolute;top:-2px;left:50%;transform:translateX(-50%);width:16px;height:16px;border:4px solid var(--nc-paper);border-radius:50%;background:currentColor;box-shadow:0 0 0 1px rgba(0,0,0,.07)}
+.nc-grade-item:nth-child(1){color:var(--nc-red)}
+.nc-grade-item:nth-child(2){color:var(--nc-orange)}
+.nc-grade-item:nth-child(3){color:var(--nc-yellow)}
+.nc-grade-item:nth-child(4){color:#77871d}
+.nc-grade-item:nth-child(5){color:var(--nc-green)}
+.nc-grade-item:nth-child(6){color:var(--nc-green-dark)}
+.nc-grade-marker{position:absolute;top:0;width:55px;height:67px;transform:translateX(-50%);z-index:4}
+.nc-grade-marker-pin{position:absolute;left:5px;top:0;width:47px;height:47px;border:5px solid var(--nc-green-dark);border-radius:50% 50% 50% 0;background:var(--nc-paper);transform:rotate(-45deg);box-shadow:0 2px 5px rgba(10,73,51,.18)}
+.nc-grade-marker-star{position:absolute;left:19px;top:12px;color:var(--nc-gold);font-size:20px;line-height:1}
+.nc-grade-value{position:absolute;top:107px;transform:translateX(-50%);min-width:174px;height:39px;border-radius:8px;background:var(--nc-green-dark);color:#fff;display:flex;align-items:center;justify-content:center;padding:0 17px;font-size:19px;font-weight:700;direction:rtl;box-shadow:0 2px 5px rgba(7,95,62,.15)}
+
+.nc-panel{border:1.2px solid var(--nc-border-soft);border-radius:14px;background:#fffaf2}
+.nc-relations{position:absolute;left:64px;top:380px;width:745px;height:183px}
+.nc-relations-title{position:absolute;left:20px;right:20px;top:11px;height:34px;display:flex;align-items:center;justify-content:center;color:#604c2c;font-size:18px;font-weight:700}
+.nc-rel-node{position:absolute;top:52px;width:210px;height:104px;border:1.15px solid var(--nc-border-soft);border-radius:12px;background:#fffdf9;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px 12px}
+.nc-rel-node--student{left:16px}
+.nc-rel-node--teacher{right:16px}
+.nc-rel-node--main{left:278px;top:56px;width:189px;height:101px;border:none;background:linear-gradient(180deg,#2e8660 0%,#0d6846 100%);color:#fff;box-shadow:0 6px 13px rgba(13,104,70,.17)}
+.nc-rel-eyebrow{font-size:15px;color:#315849;font-weight:600;margin-bottom:4px}
+.nc-rel-name{font-size:19px;line-height:1.35;font-weight:700;color:#173e32;max-width:100%}
+.nc-rel-node--main .nc-rel-name{font-size:22px;color:#fff}
+.nc-rel-node--main .nc-rel-eyebrow{font-size:18px;color:#fff;margin:2px 0 0}
+.nc-rel-arrow{position:absolute;top:90px;color:#31594d;font-size:31px;line-height:1}
+.nc-rel-arrow--left{left:233px}
+.nc-rel-arrow--right{left:485px}
+.nc-person-icon{position:absolute;right:12px;bottom:12px;width:30px;height:30px;color:#0c6546}
+.nc-person-icon svg{width:100%;height:100%;fill:currentColor}
+
+.nc-fact{position:absolute;left:838px;top:381px;width:252px;height:181px;padding:16px 25px 14px;text-align:center}
+.nc-fact-title{height:36px;display:flex;align-items:center;justify-content:center;gap:12px;color:#6d5123;font-size:18px;font-weight:700}
+.nc-fact-star{color:var(--nc-gold);font-size:25px}
+.nc-fact-body{margin-top:12px;font-size:17px;line-height:1.62;color:#444640;font-weight:500;overflow:hidden}
+
+.nc-timeline-card{position:absolute;left:1111px;top:381px;width:553px;height:181px;padding:11px 15px 9px}
+.nc-timeline-title{height:36px;display:flex;align-items:center;justify-content:center;color:#664d26;font-size:18px;font-weight:700}
+.nc-timeline{position:absolute;left:15px;right:15px;top:48px;height:101px;direction:ltr}
+.nc-timeline-axis{position:absolute;left:0;right:0;top:64px;height:2px;background:#47584f}
+.nc-timeline-axis::after{content:"";position:absolute;left:0;right:0;top:-7px;height:16px;background:repeating-linear-gradient(90deg,transparent 0 calc(8.33% - 1px),#607067 calc(8.33% - 1px) 8.33%);opacity:.72}
+.nc-timeline-label{position:absolute;top:13px;transform:translateX(-50%);font-size:14px;line-height:1;color:#343a36;font-weight:700;white-space:nowrap;direction:rtl}
+.nc-timeline-range{position:absolute;top:57px;height:15px;border-left:2px solid var(--nc-gold);border-right:2px solid var(--nc-gold);background:rgba(190,135,23,.13);transform:translateX(-1px)}
+.nc-timeline-range::before,.nc-timeline-range::after{content:"";position:absolute;top:4px;width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid var(--nc-gold)}
+.nc-timeline-range::before{left:-6px}.nc-timeline-range::after{right:-6px}
+.nc-timeline-range-label{position:absolute;left:50%;top:-54px;transform:translateX(-50%);min-width:91px;height:31px;border-radius:7px;background:#27805d;color:#fff;display:flex;align-items:center;justify-content:center;padding:0 10px;font-size:15px;font-weight:700;direction:rtl;box-shadow:0 2px 5px rgba(10,92,62,.12)}
+.nc-timeline-generation{position:absolute;left:50%;top:141px;transform:translateX(-50%);min-width:201px;height:36px;border-radius:8px;background:linear-gradient(180deg,#328662,#0c6846);color:#fff;display:flex;align-items:center;justify-content:center;padding:0 18px;font-size:16px;font-weight:700;white-space:nowrap;box-shadow:0 2px 5px rgba(10,90,60,.12)}
+
+.nc-debug-reference{position:absolute;inset:0;width:1726px;height:592px;object-fit:fill;pointer-events:none;opacity:0;z-index:999;mix-blend-mode:difference}
+.nc-canvas[data-compare="true"] .nc-debug-reference{opacity:.5}
+
+@media(max-width:720px){.nc-host{overflow-x:auto}.nc-stage{min-width:820px}}
+</style></head><body><main class="nc-demo"><div id="narrator-card" class="nc-host"></div></main><script type="module">/**
+ * Presentation data only. Replace this object with the application's source-data mapping.
+ * The component contains no narrator-specific layout coordinates except optional map pins.
+ */
+const data = {
+  name: 'قبيصة بن ذؤيب بن حلحلة',
+  kunya: 'أبو إسحاق، ويقال: أبو سعيد',
+  status: 'له رؤية',
+  death: { fromAH: 86, toAH: 89, label: '٨٦–٨٩ هـ' },
+  tabaqah: { number: 2, label: 'كبار التابعين' },
+  grade: { key: 'saduq', label: 'صدوق' },
+  geography: {
+    origin: 'المدينة المنورة',
+    primaryAssociation: 'دمشق',
+    // "image" reproduces the approved design most closely. Supply a generated map asset per narrator.
+    // "pins" uses the same base image and draws labels/pins from data.
+    mode: 'image',
+    imageUrl: './assets/map-placeholder.png',
+    pins: [
+      { label: 'دمشق', x: 50, y: 16 },
+      { label: 'المدينة المنورة', x: 52, y: 76 }
+    ]
+  },
+  relations: {
+    teacher: { eyebrow: 'من شيوخه', name: 'عكرمة مولى ابن عباس' },
+    student: { eyebrow: 'من تلاميذه', name: 'زيد بن ثابت' }
+  },
+  memorableFact: 'مدني الأصل، سكن الشام، وروى عن أهل المدينة، كثيراً من الصحابة.',
+  timeline: {
+    // Visual labels are configurable because the approved mock-up uses a focused contextual scale.
+    labels: [
+      { label: '٥٠ هـ', position: 8 },
+      { label: '٩٠ هـ', position: 28 },
+      { label: '٩٥ هـ', position: 47 },
+      { label: '١١٠ هـ', position: 69 },
+      { label: '١٣٥ هـ', position: 91 }
+    ],
+    rangeStart: 41,
+    rangeEnd: 53
+  }
+};
+
+const DESIGN_WIDTH = 1726;
+const DESIGN_HEIGHT = 592;
+
+const grades = [
+  {key:'daif',label:'ضعيف',position:7},
+  {key:'layyin',label:'لين',position:24.5},
+  {key:'maqbul',label:'مقبول',position:42},
+  {key:'saduq',label:'صدوق',position:62.2},
+  {key:'thiqah',label:'ثقة',position:78.5},
+  {key:'thiqah_thabt',label:'ثقة ثبت',position:94.2}
+];
+
+const esc = (v='') => String(v)
+  .replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+  .replaceAll('"','&quot;').replaceAll("'",'&#039;');
+const ar = value => String(value).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[Number(d)]);
+
+const icons = {
+  eye:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.6-6 9.5-6 9.5 6 9.5 6-3.6 6-9.5 6S2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="2.8"/></svg>`,
+  calendar:`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg>`,
+  people:`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-4 2.4-7 6-7s6 3 6 7M14 14c3.5 0 6 2.3 6 6"/></svg>`,
+  home:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-7 9 7v9h-6v-6H9v6H3Z"/></svg>`,
+  pin:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.1 7-13a7 7 0 1 0-14 0c0 6.9 7 13 7 13Z"/><circle cx="12" cy="9" r="2.4"/></svg>`
+};
+
+function fitText(el,min=12){
+  if(!el) return;
+  let size=parseFloat(getComputedStyle(el).fontSize);
+  while((el.scrollWidth>el.clientWidth || el.scrollHeight>el.clientHeight) && size>min){
+    size-=.5; el.style.fontSize=`${size}px`;
+  }
+}
+
+function mapMarkup(data){
+  const dynamic = data.geography.mode === 'pins';
+  return `<section class="nc-map" aria-label="خريطة المواقع">
+    <img src="${esc(data.geography.imageUrl)}" alt="خريطة توضح المواقع المرتبطة بالراوي">
+    ${dynamic ? data.geography.pins.map(p=>`<div class="nc-map-pin" style="left:${Number(p.x)}%;top:${Number(p.y)}%"><span class="nc-map-pin-mark"></span><span>${esc(p.label)}</span></div>`).join('') : ''}
+  </section>`;
+}
+
+function timelineMarkup(data){
+  return `<div class="nc-timeline">
+    ${data.timeline.labels.map(i=>`<span class="nc-timeline-label" style="left:${Number(i.position)}%">${esc(i.label)}</span>`).join('')}
+    <div class="nc-timeline-axis"></div>
+    <div class="nc-timeline-range" style="left:${Number(data.timeline.rangeStart)}%;width:${Number(data.timeline.rangeEnd)-Number(data.timeline.rangeStart)}%">
+      <span class="nc-timeline-range-label">${esc(data.death.label)}</span>
+    </div>
+  </div>`;
+}
+
+function renderNarratorCard(host,data,{compare=false}={}){
+  if(!host) throw new Error('Host element required');
+  const gradeIndex=Math.max(0,grades.findIndex(g=>g.key===data.grade.key));
+  const marker=grades[gradeIndex].position;
+
+  host.innerHTML=`<section class="nc-stage" aria-label="${esc(data.name)}"><div class="nc-canvas" data-compare="${compare}">
+    <div class="nc-shell"></div>
+    <header class="nc-tab">${icons.eye}<span>البطاقة السريعة (نظرة أولى)</span></header>
+    <div class="nc-status">${icons.eye}<span>${esc(data.status)}</span></div>
+    <h1 class="nc-title" data-fit>${esc(data.name)}</h1>
+    <div class="nc-kunya" data-fit>${esc(data.kunya)}</div>
+    <div class="nc-ornament"><span>◇◇◇</span></div>
+
+    <section class="nc-meta" aria-label="بيانات أساسية">
+      <div class="nc-meta-row">${icons.calendar}<span>الوفاة: ${esc(data.death.label)}</span></div>
+      <div class="nc-meta-row">${icons.people}<span>الطبقة: ${ar(data.tabaqah.number)} · ${esc(data.tabaqah.label)}</span></div>
+    </section>
+
+    ${mapMarkup(data)}
+    <div class="nc-map-meta">
+      <div class="nc-map-meta-row">${icons.home}<span>الأصل: <strong>${esc(data.geography.origin)}</strong></span></div>
+      <div class="nc-map-meta-row">${icons.pin}<span>الإقامة / الارتباط الأبرز: <strong>${esc(data.geography.primaryAssociation)}</strong></span></div>
+    </div>
+
+    <section class="nc-grade" aria-label="سلم التقدير">
+      <div class="nc-grade-line"></div>
+      <div class="nc-grade-items">${grades.map(g=>`<div class="nc-grade-item" style="left:${g.position}%">${esc(g.label)}</div>`).join('')}</div>
+      <div class="nc-grade-marker" style="left:${marker}%"><span class="nc-grade-marker-pin"></span><span class="nc-grade-marker-star">✹</span></div>
+      <div class="nc-grade-value" style="left:${marker}%">تقديره: ${esc(data.grade.label)}</div>
+    </section>
+
+    <section class="nc-relations nc-panel">
+      <div class="nc-relations-title">من اتصل به من شيوخ وتلاميذ (حالياً)</div>
+      <article class="nc-rel-node nc-rel-node--student"><div class="nc-rel-eyebrow">${esc(data.relations.student.eyebrow)}</div><div class="nc-rel-name" data-fit>${esc(data.relations.student.name)}</div><span class="nc-person-icon">${icons.people}</span></article>
+      <span class="nc-rel-arrow nc-rel-arrow--left">↔</span>
+      <article class="nc-rel-node nc-rel-node--main"><div class="nc-rel-name" data-fit>${esc(data.name.replace(' بن حلحلة',''))}</div><div class="nc-rel-eyebrow">${esc(data.tabaqah.label)}</div></article>
+      <span class="nc-rel-arrow nc-rel-arrow--right">↔</span>
+      <article class="nc-rel-node nc-rel-node--teacher"><div class="nc-rel-eyebrow">${esc(data.relations.teacher.eyebrow)}</div><div class="nc-rel-name" data-fit>${esc(data.relations.teacher.name)}</div><span class="nc-person-icon">${icons.people}</span></article>
+    </section>
+
+    <section class="nc-fact nc-panel"><div class="nc-fact-title"><span>حقيقة مميزة</span><span class="nc-fact-star">★</span></div><div class="nc-fact-body" data-fit>${esc(data.memorableFact)}</div></section>
+
+    <section class="nc-timeline-card nc-panel"><div class="nc-timeline-title">الخط الزمني (الهجري)</div>${timelineMarkup(data)}<div class="nc-timeline-generation">${ar(data.tabaqah.number)} · ${esc(data.tabaqah.label)}</div></section>
+    <img class="nc-debug-reference" src="./reference.png" alt="">
+  </div></section>`;
+
+  const stage=host.querySelector('.nc-stage');
+  const canvas=host.querySelector('.nc-canvas');
+  const resize=()=>{
+    const w=host.clientWidth||DESIGN_WIDTH;
+    const scale=Math.min(1,w/DESIGN_WIDTH);
+    stage.style.height=`${DESIGN_HEIGHT*scale}px`;
+    canvas.style.transform=`scale(${scale})`;
+    host.querySelectorAll('[data-fit]').forEach(e=>fitText(e));
+  };
+  resize();
+  const ro=new ResizeObserver(resize);ro.observe(host);
+  return()=>ro.disconnect();
+}
+
+const compare = new URLSearchParams(location.search).get('compare') === '1'; renderNarratorCard(document.querySelector('#narrator-card'),data,{compare});</script></body></html>
