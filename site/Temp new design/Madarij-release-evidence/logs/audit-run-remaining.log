@@ -1,0 +1,3 @@
+AUDIT T01-semantic-contract.html
+{'runtimeErrors': 1, 'pageOverflowStates': 0, 'clippedCardNodes': 78, 'cardOverlapFindings': 16, 'invalidSvgPaths': 0, 'minNarratorNameFont': 22, 'maxDirectoryCards': 176}
+AUDIT T02-responsive-shell.html

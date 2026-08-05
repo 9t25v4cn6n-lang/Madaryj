@@ -1,0 +1,1225 @@
+{
+  "checkpoint": "T00-baseline.html",
+  "runs": [
+    {
+      "viewport": "1440x1000",
+      "states": [
+        {
+          "state": "home_top",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 1958,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "home_practice",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 1958,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "quiz_question",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1440,
+              "scrollHeight": 1000,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H2",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "feedback_page",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 2603,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 1024,
+                "height": 687,
+                "clipped": [
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "الوفاة: ١٨٢–١٨٩ هـ",
+                    "cw": 115,
+                    "sw": 115,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "الثامنة",
+                    "cw": 42,
+                    "sw": 42,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "—",
+                    "cw": 15,
+                    "sw": 15,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "",
+                    "text": "الإقامة / الارتباط · الوفاة: المدينة",
+                    "cw": 117,
+                    "sw": 117,
+                    "ch": 31,
+                    "sh": 35,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-grade-caveat",
+                    "text": "كان يحدث من كتب غيره فيخطئ",
+                    "cw": 492,
+                    "sw": 492,
+                    "ch": 14,
+                    "sh": 18,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من شيوخه",
+                    "cw": 46,
+                    "sw": 46,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "الراوي",
+                    "cw": 25,
+                    "sw": 25,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من تلاميذه",
+                    "cw": 46,
+                    "sw": 46,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  }
+                ],
+                "overlaps": [
+                  "1:.nc-generation-name:.nc-generation-tag",
+                  "pill:axis:4"
+                ],
+                "nameFont": 6.96,
+                "mapDashes": 2,
+                "generationCards": 3,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "narrator_card",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 2603,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 1024,
+                "height": 687,
+                "clipped": [
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "الوفاة: ١٨٢–١٨٩ هـ",
+                    "cw": 115,
+                    "sw": 115,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "الثامنة",
+                    "cw": 42,
+                    "sw": 42,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "—",
+                    "cw": 15,
+                    "sw": 15,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "",
+                    "text": "الإقامة / الارتباط · الوفاة: المدينة",
+                    "cw": 117,
+                    "sw": 117,
+                    "ch": 31,
+                    "sh": 35,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-grade-caveat",
+                    "text": "كان يحدث من كتب غيره فيخطئ",
+                    "cw": 492,
+                    "sw": 492,
+                    "ch": 14,
+                    "sh": 18,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من شيوخه",
+                    "cw": 46,
+                    "sw": 46,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "الراوي",
+                    "cw": 25,
+                    "sw": 25,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من تلاميذه",
+                    "cw": 46,
+                    "sw": 46,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  }
+                ],
+                "overlaps": [
+                  "1:.nc-generation-name:.nc-generation-tag",
+                  "pill:axis:4"
+                ],
+                "nameFont": 6.96,
+                "mapDashes": 2,
+                "generationCards": 3,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "result",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1440,
+              "scrollHeight": 1000,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 2,
+                "generationCards": 0,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "BODY",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory_top",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 2,
+                "generationCards": 0,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory_records",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 2,
+                "generationCards": 0,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "profile_top",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 2,
+                "generationCards": 0,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "BUTTON",
+              "cls": "dialog-close",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "profile_bottom",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 2,
+                "generationCards": 0,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "BUTTON",
+              "cls": "dialog-close",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "about",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1440,
+              "scrollHeight": 1000,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 2,
+                "generationCards": 0,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "theme_menu",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 1958,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 2,
+                "generationCards": 0,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        }
+      ],
+      "errors": [
+        {
+          "type": "error",
+          "text": "Error: <path> attribute d: Expected number, \"…M17118.4 3773.8LInfinity Infinit…\"."
+        },
+        {
+          "type": "error",
+          "text": "Error: <path> attribute d: Expected number, \"…M17118.4 3773.8LInfinity Infinit…\"."
+        }
+      ]
+    },
+    {
+      "viewport": "768x1024",
+      "states": [
+        {
+          "state": "home",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 753,
+              "scrollHeight": 2072,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "quiz",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 768,
+              "scrollHeight": 1024,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H2",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "card",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 753,
+              "scrollHeight": 2373,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 639,
+                "height": 687,
+                "clipped": [
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "الوفاة: ١٨٢–١٨٩ هـ",
+                    "cw": 66,
+                    "sw": 66,
+                    "ch": 42,
+                    "sh": 67,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "الثامنة",
+                    "cw": 42,
+                    "sw": 42,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "—",
+                    "cw": 15,
+                    "sw": 15,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "",
+                    "text": "الإقامة / الارتباط · الوفاة: المدينة",
+                    "cw": 49,
+                    "sw": 49,
+                    "ch": 31,
+                    "sh": 66,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-grade-caveat",
+                    "text": "كان يحدث من كتب غيره فيخطئ",
+                    "cw": 291,
+                    "sw": 291,
+                    "ch": 14,
+                    "sh": 18,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من شيوخه",
+                    "cw": 46,
+                    "sw": 46,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "الراوي",
+                    "cw": 25,
+                    "sw": 25,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من تلاميذه",
+                    "cw": 46,
+                    "sw": 46,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "روى عن ابنه:سهيل بن أبي صالح",
+                    "cw": 37,
+                    "sw": 37,
+                    "ch": 23,
+                    "sh": 33,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "مفتاح التذكّر",
+                    "cw": 37,
+                    "sw": 37,
+                    "ch": 14,
+                    "sh": 31,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "الدراوردي؛ المدينة، خراسان؛ روى عن ابنه:سهيل بن أبي صالح",
+                    "cw": 37,
+                    "sw": 37,
+                    "ch": 23,
+                    "sh": 64,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-generation-name",
+                    "text": "كبار أتباع التابعين",
+                    "cw": 74,
+                    "sw": 74,
+                    "ch": 18,
+                    "sh": 27,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-generation-name",
+                    "text": "الوسطى من أتباع التابعين",
+                    "cw": 122,
+                    "sw": 122,
+                    "ch": 18,
+                    "sh": 27,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-generation-name",
+                    "text": "صغار أتباع التابعين",
+                    "cw": 74,
+                    "sw": 74,
+                    "ch": 18,
+                    "sh": 27,
+                    "overflow": "hidden"
+                  }
+                ],
+                "overlaps": [
+                  "0:.nc-generation-range:.nc-generation-figures",
+                  "1:.nc-generation-name:.nc-generation-tag",
+                  "1:.nc-generation-range:.nc-generation-figures",
+                  "2:.nc-generation-range:.nc-generation-figures",
+                  "pill:axis:3",
+                  "pill:axis:4",
+                  "pill:axis:5"
+                ],
+                "nameFont": 7,
+                "mapDashes": 2,
+                "generationCards": 3,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 753,
+              "scrollHeight": 19381,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 22,
+                "mapDashes": 2,
+                "generationCards": 0,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "about",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 768,
+              "scrollHeight": 1024,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 22,
+                "mapDashes": 2,
+                "generationCards": 0,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        }
+      ],
+      "errors": [
+        {
+          "type": "error",
+          "text": "Error: <path> attribute d: Expected number, \"…M17118.4 3773.8LInfinity Infinit…\"."
+        },
+        {
+          "type": "error",
+          "text": "Error: <path> attribute d: Expected number, \"…M17118.4 3773.8LInfinity Infinit…\"."
+        }
+      ]
+    },
+    {
+      "viewport": "390x844",
+      "states": [
+        {
+          "state": "home",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 3109,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "الرئيسية",
+                "w": 118,
+                "h": 37,
+                "cls": "active"
+              },
+              {
+                "text": "الدليل",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "عن المشروع",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "quiz",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 1123,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "→",
+                "w": 36,
+                "h": 36,
+                "cls": "back"
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H2",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "card",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 390,
+              "scrollHeight": 2850,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "→",
+                "w": 36,
+                "h": 36,
+                "cls": "back"
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 318,
+                "height": 1127,
+                "clipped": [
+                  {
+                    "cls": "",
+                    "text": "الإقامة / الارتباط · الوفاة: المدينة",
+                    "cw": 98,
+                    "sw": 98,
+                    "ch": 28,
+                    "sh": 32,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "",
+                    "text": "—",
+                    "cw": 11,
+                    "sw": 11,
+                    "ch": 14,
+                    "sh": 18,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-generation-name",
+                    "text": "كبار أتباع التابعين",
+                    "cw": 59,
+                    "sw": 59,
+                    "ch": 21,
+                    "sh": 25,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-generation-name",
+                    "text": "الوسطى من أتباع التابعين",
+                    "cw": 96,
+                    "sw": 96,
+                    "ch": 21,
+                    "sh": 25,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-generation-name",
+                    "text": "صغار أتباع التابعين",
+                    "cw": 59,
+                    "sw": 59,
+                    "ch": 21,
+                    "sh": 25,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من شيوخه",
+                    "cw": 41,
+                    "sw": 41,
+                    "ch": 10,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "الراوي",
+                    "cw": 23,
+                    "sw": 23,
+                    "ch": 10,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من تلاميذه",
+                    "cw": 41,
+                    "sw": 41,
+                    "ch": 10,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  }
+                ],
+                "overlaps": [
+                  "3:.nc-generation-range:.nc-generation-figures",
+                  "4:.nc-generation-name:.nc-generation-tag",
+                  "4:.nc-generation-range:.nc-generation-figures",
+                  "5:.nc-generation-range:.nc-generation-figures"
+                ],
+                "nameFont": 22,
+                "mapDashes": 2,
+                "generationCards": 3,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 33083,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "الرئيسية",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "الدليل",
+                "w": 118,
+                "h": 37,
+                "cls": "active"
+              },
+              {
+                "text": "عن المشروع",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 22,
+                "mapDashes": 2,
+                "generationCards": 0,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "about",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 1334,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "الرئيسية",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "الدليل",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "عن المشروع",
+                "w": 118,
+                "h": 37,
+                "cls": "active"
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 22,
+                "mapDashes": 2,
+                "generationCards": 0,
+                "invalidShadowPaths": 2,
+                "mapMode": "projected"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        }
+      ],
+      "errors": [
+        {
+          "type": "error",
+          "text": "Error: <path> attribute d: Expected number, \"…M17118.4 3773.8LInfinity Infinit…\"."
+        },
+        {
+          "type": "error",
+          "text": "Error: <path> attribute d: Expected number, \"…M17118.4 3773.8LInfinity Infinit…\"."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "runtimeErrors": 1,
+    "pageOverflowStates": 0,
+    "clippedCardNodes": 38,
+    "cardOverlapFindings": 15,
+    "invalidSvgPaths": 30,
+    "minNarratorNameFont": 6.96,
+    "maxDirectoryCards": 176
+  }
+}

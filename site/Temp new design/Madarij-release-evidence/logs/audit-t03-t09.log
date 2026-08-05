@@ -1,0 +1,3 @@
+AUDIT T03-narrator-intrinsic.html
+{'runtimeErrors': 1, 'pageOverflowStates': 0, 'clippedCardNodes': 82, 'cardOverlapFindings': 11, 'invalidSvgPaths': 0, 'minNarratorNameFont': 20, 'maxDirectoryCards': 176}
+AUDIT T04-timeline-rebuild.html

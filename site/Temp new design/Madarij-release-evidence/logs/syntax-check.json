@@ -1,0 +1,52 @@
+[
+  {
+    "file": "T00-baseline.html",
+    "pass": true,
+    "stderr": ""
+  },
+  {
+    "file": "T01-semantic-contract.html",
+    "pass": true,
+    "stderr": ""
+  },
+  {
+    "file": "T02-responsive-shell.html",
+    "pass": true,
+    "stderr": ""
+  },
+  {
+    "file": "T03-narrator-intrinsic.html",
+    "pass": true,
+    "stderr": ""
+  },
+  {
+    "file": "T04-timeline-rebuild.html",
+    "pass": true,
+    "stderr": ""
+  },
+  {
+    "file": "T05-geography-reliability.html",
+    "pass": true,
+    "stderr": ""
+  },
+  {
+    "file": "T06-typography-focus.html",
+    "pass": true,
+    "stderr": ""
+  },
+  {
+    "file": "T07-public-surfaces.html",
+    "pass": true,
+    "stderr": ""
+  },
+  {
+    "file": "T08-integrated-polish.html",
+    "pass": true,
+    "stderr": ""
+  },
+  {
+    "file": "T09-release-candidate.html",
+    "pass": true,
+    "stderr": ""
+  }
+]

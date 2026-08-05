@@ -1,0 +1,17 @@
+AUDIT T02-responsive-shell.html
+{'runtimeErrors': 1, 'pageOverflowStates': 0, 'clippedCardNodes': 80, 'cardOverlapFindings': 12, 'invalidSvgPaths': 0, 'minNarratorNameFont': 22, 'maxDirectoryCards': 176}
+[
+  {
+    "checkpoint": "T02-responsive-shell.html",
+    "summary": {
+      "runtimeErrors": 1,
+      "pageOverflowStates": 0,
+      "clippedCardNodes": 80,
+      "cardOverlapFindings": 12,
+      "invalidSvgPaths": 0,
+      "minNarratorNameFont": 22,
+      "maxDirectoryCards": 176
+    },
+    "fatal": null
+  }
+]

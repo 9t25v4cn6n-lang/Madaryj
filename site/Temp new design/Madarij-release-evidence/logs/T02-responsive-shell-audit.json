@@ -1,0 +1,1411 @@
+{
+  "checkpoint": "T02-responsive-shell.html",
+  "runs": [
+    {
+      "viewport": "1440x1000",
+      "states": [
+        {
+          "state": "home_top",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 1958,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "home_practice",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 1958,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "quiz_question",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1440,
+              "scrollHeight": 1000,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H2",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "feedback_page",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 2603,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 1024,
+                "height": 687,
+                "clipped": [
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "الوفاة: ١٨٢–١٨٩ هـ",
+                    "cw": 117,
+                    "sw": 117,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "الطبقة: الثامنة",
+                    "cw": 94,
+                    "sw": 94,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-profile-link",
+                    "text": "عبد العزيز بن محمد بن عبيد بن أبي عبيد",
+                    "cw": 339,
+                    "sw": 339,
+                    "ch": 63,
+                    "sh": 80,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-kunya",
+                    "text": "أبو محمد · الدراوردي",
+                    "cw": 339,
+                    "sw": 339,
+                    "ch": 20,
+                    "sh": 27,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-grade-caveat",
+                    "text": "كان يحدث من كتب غيره فيخطئ",
+                    "cw": 492,
+                    "sw": 492,
+                    "ch": 14,
+                    "sh": 18,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من شيوخه",
+                    "cw": 46,
+                    "sw": 46,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "ابنه:سهيل بن أبي صالح",
+                    "cw": 201,
+                    "sw": 201,
+                    "ch": 22,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "الراوي",
+                    "cw": 25,
+                    "sw": 25,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "عبد العزيز الدراوردي",
+                    "cw": 171,
+                    "sw": 171,
+                    "ch": 20,
+                    "sh": 24,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من تلاميذه",
+                    "cw": 46,
+                    "sw": 46,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "قتيبة بن سعيد",
+                    "cw": 201,
+                    "sw": 201,
+                    "ch": 22,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "الموطن",
+                    "cw": 12,
+                    "sw": 34,
+                    "ch": 14,
+                    "sh": 17,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "المدينة، خراسان",
+                    "cw": 12,
+                    "sw": 39,
+                    "ch": 38,
+                    "sh": 41,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "الرواية",
+                    "cw": 12,
+                    "sw": 28,
+                    "ch": 14,
+                    "sh": 17,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "روى عن ابنه:سهيل بن أبي صالح",
+                    "cw": 12,
+                    "sw": 51,
+                    "ch": 43,
+                    "sh": 117,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "المكانة",
+                    "cw": 12,
+                    "sw": 30,
+                    "ch": 14,
+                    "sh": 17,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "صدوق",
+                    "cw": 12,
+                    "sw": 33,
+                    "ch": 19,
+                    "sh": 22,
+                    "overflow": "hidden"
+                  }
+                ],
+                "overlaps": [
+                  "1:.nc-generation-name:.nc-generation-tag",
+                  "2:.nc-generation-range:.nc-generation-figures",
+                  "pill:axis:4"
+                ],
+                "nameFont": 24.96,
+                "mapDashes": 0,
+                "generationCards": 3,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "narrator_card",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 2603,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 1024,
+                "height": 687,
+                "clipped": [
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "الوفاة: ١٨٢–١٨٩ هـ",
+                    "cw": 117,
+                    "sw": 117,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-meta-copy",
+                    "text": "الطبقة: الثامنة",
+                    "cw": 94,
+                    "sw": 94,
+                    "ch": 20,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-profile-link",
+                    "text": "عبد العزيز بن محمد بن عبيد بن أبي عبيد",
+                    "cw": 339,
+                    "sw": 339,
+                    "ch": 63,
+                    "sh": 80,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-kunya",
+                    "text": "أبو محمد · الدراوردي",
+                    "cw": 339,
+                    "sw": 339,
+                    "ch": 20,
+                    "sh": 27,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-grade-caveat",
+                    "text": "كان يحدث من كتب غيره فيخطئ",
+                    "cw": 492,
+                    "sw": 492,
+                    "ch": 14,
+                    "sh": 18,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من شيوخه",
+                    "cw": 46,
+                    "sw": 46,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "ابنه:سهيل بن أبي صالح",
+                    "cw": 201,
+                    "sw": 201,
+                    "ch": 22,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "الراوي",
+                    "cw": 25,
+                    "sw": 25,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "عبد العزيز الدراوردي",
+                    "cw": 171,
+                    "sw": 171,
+                    "ch": 20,
+                    "sh": 24,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من تلاميذه",
+                    "cw": 46,
+                    "sw": 46,
+                    "ch": 11,
+                    "sh": 15,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "قتيبة بن سعيد",
+                    "cw": 201,
+                    "sw": 201,
+                    "ch": 22,
+                    "sh": 26,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "الموطن",
+                    "cw": 12,
+                    "sw": 34,
+                    "ch": 14,
+                    "sh": 17,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "المدينة، خراسان",
+                    "cw": 12,
+                    "sw": 39,
+                    "ch": 38,
+                    "sh": 41,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "الرواية",
+                    "cw": 12,
+                    "sw": 28,
+                    "ch": 14,
+                    "sh": 17,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "روى عن ابنه:سهيل بن أبي صالح",
+                    "cw": 12,
+                    "sw": 51,
+                    "ch": 43,
+                    "sh": 117,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "المكانة",
+                    "cw": 12,
+                    "sw": 30,
+                    "ch": 14,
+                    "sh": 17,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "صدوق",
+                    "cw": 12,
+                    "sw": 33,
+                    "ch": 19,
+                    "sh": 22,
+                    "overflow": "hidden"
+                  }
+                ],
+                "overlaps": [
+                  "1:.nc-generation-name:.nc-generation-tag",
+                  "2:.nc-generation-range:.nc-generation-figures",
+                  "pill:axis:4"
+                ],
+                "nameFont": 24.96,
+                "mapDashes": 0,
+                "generationCards": 3,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "result",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1440,
+              "scrollHeight": 1000,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "BODY",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory_top",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory_records",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "profile_top",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "BUTTON",
+              "cls": "dialog-close",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "profile_bottom",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "BUTTON",
+              "cls": "dialog-close",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "about",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1440,
+              "scrollHeight": 1000,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "theme_menu",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 1958,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 25,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "viewport": "768x1024",
+      "states": [
+        {
+          "state": "home",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 753,
+              "scrollHeight": 2405,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "quiz",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 753,
+              "scrollHeight": 1091,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H2",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "card",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 768,
+              "scrollHeight": 3025,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 560,
+                "height": 1161.5,
+                "clipped": [
+                  {
+                    "cls": "nc-profile-link",
+                    "text": "عبد العزيز بن محمد بن عبيد بن أبي عبيد",
+                    "cw": 516,
+                    "sw": 516,
+                    "ch": 35,
+                    "sh": 41,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-kunya",
+                    "text": "أبو محمد · الدراوردي",
+                    "cw": 516,
+                    "sw": 516,
+                    "ch": 21,
+                    "sh": 25,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من شيوخه",
+                    "cw": 41,
+                    "sw": 41,
+                    "ch": 10,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "ابنه:سهيل بن أبي صالح",
+                    "cw": 464,
+                    "sw": 464,
+                    "ch": 19,
+                    "sh": 23,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "الراوي",
+                    "cw": 23,
+                    "sw": 23,
+                    "ch": 10,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "عبد العزيز الدراوردي",
+                    "cw": 400,
+                    "sw": 400,
+                    "ch": 16,
+                    "sh": 21,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من تلاميذه",
+                    "cw": 41,
+                    "sw": 41,
+                    "ch": 10,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "قتيبة بن سعيد",
+                    "cw": 464,
+                    "sw": 464,
+                    "ch": 19,
+                    "sh": 23,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "الموطن",
+                    "cw": 26,
+                    "sw": 30,
+                    "ch": 2,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "المدينة، خراسان",
+                    "cw": 26,
+                    "sw": 32,
+                    "ch": 7,
+                    "sh": 34,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "الرواية",
+                    "cw": 26,
+                    "sw": 26,
+                    "ch": 1,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "روى عن ابنه:سهيل بن أبي صالح",
+                    "cw": 26,
+                    "sw": 42,
+                    "ch": 8,
+                    "sh": 81,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "المكانة",
+                    "cw": 26,
+                    "sw": 27,
+                    "ch": 4,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "صدوق",
+                    "cw": 26,
+                    "sw": 28,
+                    "ch": 5,
+                    "sh": 18,
+                    "overflow": "hidden"
+                  }
+                ],
+                "overlaps": [
+                  "4:.nc-generation-name:.nc-generation-tag",
+                  "5:.nc-generation-range:.nc-generation-figures"
+                ],
+                "nameFont": 22,
+                "mapDashes": 0,
+                "generationCards": 3,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 753,
+              "scrollHeight": 19303,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 22,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "about",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 753,
+              "scrollHeight": 1161,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 22,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "viewport": "390x844",
+      "states": [
+        {
+          "state": "home",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 3253,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "الرئيسية",
+                "w": 118,
+                "h": 37,
+                "cls": "active"
+              },
+              {
+                "text": "الدليل",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "عن المشروع",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "quiz",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 1178,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "→",
+                "w": 36,
+                "h": 36,
+                "cls": "back"
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H2",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "card",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 390,
+              "scrollHeight": 2959,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "→",
+                "w": 36,
+                "h": 36,
+                "cls": "back"
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 318,
+                "height": 1180.546875,
+                "clipped": [
+                  {
+                    "cls": "nc-profile-link",
+                    "text": "عبد العزيز بن محمد بن عبيد بن أبي عبيد",
+                    "cw": 284,
+                    "sw": 284,
+                    "ch": 54,
+                    "sh": 69,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-kunya",
+                    "text": "أبو محمد · الدراوردي",
+                    "cw": 284,
+                    "sw": 284,
+                    "ch": 21,
+                    "sh": 25,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من شيوخه",
+                    "cw": 41,
+                    "sw": 41,
+                    "ch": 10,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "ابنه:سهيل بن أبي صالح",
+                    "cw": 232,
+                    "sw": 232,
+                    "ch": 19,
+                    "sh": 23,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "الراوي",
+                    "cw": 23,
+                    "sw": 23,
+                    "ch": 10,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "عبد العزيز الدراوردي",
+                    "cw": 198,
+                    "sw": 198,
+                    "ch": 16,
+                    "sh": 21,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-role",
+                    "text": "من تلاميذه",
+                    "cw": 41,
+                    "sw": 41,
+                    "ch": 10,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-rel-name",
+                    "text": "قتيبة بن سعيد",
+                    "cw": 232,
+                    "sw": 232,
+                    "ch": 19,
+                    "sh": 23,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "الموطن",
+                    "cw": 1,
+                    "sw": 30,
+                    "ch": 3,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "المدينة، خراسان",
+                    "cw": 1,
+                    "sw": 31,
+                    "ch": 6,
+                    "sh": 32,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "الرواية",
+                    "cw": 1,
+                    "sw": 25,
+                    "ch": 1,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "روى عن ابنه:سهيل بن أبي صالح",
+                    "cw": 1,
+                    "sw": 40,
+                    "ch": 8,
+                    "sh": 92,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-label",
+                    "text": "المكانة",
+                    "cw": 1,
+                    "sw": 27,
+                    "ch": 4,
+                    "sh": 14,
+                    "overflow": "hidden"
+                  },
+                  {
+                    "cls": "nc-fact-text",
+                    "text": "صدوق",
+                    "cw": 1,
+                    "sw": 26,
+                    "ch": 5,
+                    "sh": 17,
+                    "overflow": "hidden"
+                  }
+                ],
+                "overlaps": [
+                  "3:.nc-generation-range:.nc-generation-figures",
+                  "4:.nc-generation-name:.nc-generation-tag",
+                  "4:.nc-generation-range:.nc-generation-figures",
+                  "5:.nc-generation-range:.nc-generation-figures"
+                ],
+                "nameFont": 22,
+                "mapDashes": 0,
+                "generationCards": 3,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 33083,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "الرئيسية",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "الدليل",
+                "w": 118,
+                "h": 37,
+                "cls": "active"
+              },
+              {
+                "text": "عن المشروع",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 22,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "about",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 1334,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "الرئيسية",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "الدليل",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "عن المشروع",
+                "w": 118,
+                "h": 37,
+                "cls": "active"
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 22,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "summary": {
+    "runtimeErrors": 0,
+    "pageOverflowStates": 0,
+    "clippedCardNodes": 62,
+    "cardOverlapFindings": 12,
+    "invalidSvgPaths": 0,
+    "minNarratorNameFont": 22,
+    "maxDirectoryCards": 176
+  }
+}

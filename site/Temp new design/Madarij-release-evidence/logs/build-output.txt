@@ -1,0 +1,129 @@
+[
+  {
+    "tranche": 0,
+    "name": "baseline",
+    "file": "T00-baseline.html",
+    "fileSha256": "d2a6f714c4e5dfb2bb9786bd4f497b1948f7b42d9500f68d5b8abeb9261519a3",
+    "quizDatabaseSha256": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "size": 9435881,
+    "notes": [
+      "Immutable copy of supplied updated standalone HTML. No user-facing changes."
+    ]
+  },
+  {
+    "tranche": 1,
+    "name": "semantic-contract",
+    "file": "T01-semantic-contract.html",
+    "fileSha256": "4f5776ca233296c35f869b49792d137fbb806179765f55edac87ed8ee97cd131",
+    "quizDatabaseSha256": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "size": 9437649,
+    "notes": [
+      "Removed hardcoded generation narrator data; generation references now come from a pipeline table when present or are deterministically derived from embedded source tables.",
+      "Removed synthetic memory-fact fallback and empty dash fact cells.",
+      "Location footer rows are semantic and only render populated source-derived values."
+    ]
+  },
+  {
+    "tranche": 2,
+    "name": "responsive-shell",
+    "file": "T02-responsive-shell.html",
+    "fileSha256": "88fc8e9bd346ec975ac67c795a188faef1ffd030afbaf2dc0666e5db593386a5",
+    "quizDatabaseSha256": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "size": 9440868,
+    "notes": [
+      "Moved major page stack breakpoint to 920 px.",
+      "Removed fixed 50% seams and tied separation to actual grid children.",
+      "Converted narrator card viewport media queries to container queries.",
+      "Added narrow-header overflow control while preserving existing functions."
+    ]
+  },
+  {
+    "tranche": 3,
+    "name": "narrator-intrinsic",
+    "file": "T03-narrator-intrinsic.html",
+    "fileSha256": "f1d449ca9bf3f7b63da0f41a6101265f5bbb9af350397df22955ead3d7fec001",
+    "quizDatabaseSha256": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "size": 9446367,
+    "notes": [
+      "Removed all shrink-to-7px behaviour from narrator content.",
+      "Rebuilt narrator card around intrinsic grid/flex sizing while retaining the approved composition.",
+      "Grade caveat, relationships, facts and metadata now grow to fit source text."
+    ]
+  },
+  {
+    "tranche": 4,
+    "name": "timeline-rebuild",
+    "file": "T04-timeline-rebuild.html",
+    "fileSha256": "96ff8698bcb2553160abbade1e8e5dadf808f1097e5912ab713cb92a123d48a9",
+    "quizDatabaseSha256": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "size": 9449996,
+    "notes": [
+      "Reconstructed the timeline into explicit death, axis, range and generation-card tracks.",
+      "Removed active tag/title overlap and reduced terminal axis label density on narrow cards.",
+      "Retained three visible generations and source-derived hidden states with RTL-aware keyboard navigation."
+    ]
+  },
+  {
+    "tranche": 5,
+    "name": "geography-reliability",
+    "file": "T05-geography-reliability.html",
+    "fileSha256": "6d8979d2327a9eea1f9ad058d6f842da41e5996fe5cda2135195e76cd36d81ce",
+    "quizDatabaseSha256": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "size": 9451712,
+    "notes": [
+      "Clamped and validated all projected coordinates and SVG path geometry.",
+      "Provisional map geometry now falls back to source-derived text locations.",
+      "Profile maps are omitted when their pipeline status is provisional."
+    ]
+  },
+  {
+    "tranche": 6,
+    "name": "typography-focus",
+    "file": "T06-typography-focus.html",
+    "fileSha256": "62bf4e25e22e71383f96f276ff7ca2f0ee0c26e5e902f86b1e8141cda260323d",
+    "quizDatabaseSha256": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "size": 9454140,
+    "notes": [
+      "Reading-size custom property now propagates through the Shadow DOM.",
+      "English display typography has its own scale.",
+      "Programmatic route and modal focus no longer appears as an accidental public outline; keyboard focus remains intact.",
+      "Technical text can wrap safely on narrow screens."
+    ]
+  },
+  {
+    "tranche": 7,
+    "name": "public-surfaces",
+    "file": "T07-public-surfaces.html",
+    "fileSha256": "01002843ec2df9af5896c257564a1d4adb00ca99ab8f078006065798501580b5",
+    "quizDatabaseSha256": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "size": 9458307,
+    "notes": [
+      "Replaced platform-dependent category glyphs with a single embedded SVG system.",
+      "Directory now progressively renders source records in batches of 24 while searching the full dataset.",
+      "Public profile provenance is concise by default with full source details preserved under disclosure."
+    ]
+  },
+  {
+    "tranche": 8,
+    "name": "integrated-polish",
+    "file": "T08-integrated-polish.html",
+    "fileSha256": "9849d621fc7d819ba4aaa03821a4138cd4dae8684b01e04aa83dd0bc0b741f19",
+    "quizDatabaseSha256": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "size": 9460161,
+    "notes": [
+      "Applied final alignment, wrapping, visual-rhythm and mobile-density corrections without changing app function or narrator data."
+    ]
+  },
+  {
+    "tranche": 9,
+    "name": "release-candidate",
+    "file": "T09-release-candidate.html",
+    "fileSha256": "08281b3a617858f057d787edefccb38255a8cccfb1a60268070de23f71ad0381",
+    "quizDatabaseSha256": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "size": 9460318,
+    "notes": [
+      "Standalone release candidate. Development launcher remains disabled.",
+      "No narrator database records were added, rewritten or hardcoded."
+    ]
+  }
+]

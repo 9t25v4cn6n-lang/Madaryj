@@ -1,0 +1,833 @@
+{
+  "checkpoint": "T05-geography-reliability.html",
+  "runs": [
+    {
+      "viewport": "1440x1000",
+      "states": [
+        {
+          "state": "home_top",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 1958,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "home_practice",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 1958,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "quiz_question",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1440,
+              "scrollHeight": 1000,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H2",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "feedback_page",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 2711,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 1024,
+                "height": 795.046875,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 22.88,
+                "mapDashes": 0,
+                "generationCards": 3,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "narrator_card",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 2711,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 1024,
+                "height": 795.046875,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 22.88,
+                "mapDashes": 0,
+                "generationCards": 3,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "result",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1440,
+              "scrollHeight": 1000,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 26,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "BODY",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory_top",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 26,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory_records",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 26,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "profile_top",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 26,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "BUTTON",
+              "cls": "dialog-close",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "profile_bottom",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 13839,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 26,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "BUTTON",
+              "cls": "dialog-close",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "about",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1440,
+              "scrollHeight": 1000,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 26,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "theme_menu",
+          "geometry": {
+            "viewport": {
+              "w": 1440,
+              "h": 1000
+            },
+            "page": {
+              "scrollWidth": 1425,
+              "scrollHeight": 1958,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 26,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "viewport": "768x1024",
+      "states": [
+        {
+          "state": "home",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 753,
+              "scrollHeight": 2405,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "quiz",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 753,
+              "scrollHeight": 1091,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H2",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "card",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 768,
+              "scrollHeight": 3166,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 560,
+                "height": 1303.1875,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 20,
+                "mapDashes": 0,
+                "generationCards": 3,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 753,
+              "scrollHeight": 19303,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 20,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "about",
+          "geometry": {
+            "viewport": {
+              "w": 768,
+              "h": 1024
+            },
+            "page": {
+              "scrollWidth": 753,
+              "scrollHeight": 1161,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 20,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "viewport": "390x844",
+      "states": [
+        {
+          "state": "home",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 3253,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "الرئيسية",
+                "w": 118,
+                "h": 37,
+                "cls": "active"
+              },
+              {
+                "text": "الدليل",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "عن المشروع",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "quiz",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 1178,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "→",
+                "w": 36,
+                "h": 36,
+                "cls": "back"
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [],
+            "focus": {
+              "tag": "H2",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "card",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 390,
+              "scrollHeight": 3274,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "→",
+                "w": 36,
+                "h": 36,
+                "cls": "back"
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 318,
+                "height": 1495.5,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 20,
+                "mapDashes": 0,
+                "generationCards": 3,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "DIV",
+              "cls": "answer-panel show",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "directory",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 33083,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "الرئيسية",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "الدليل",
+                "w": 118,
+                "h": 37,
+                "cls": "active"
+              },
+              {
+                "text": "عن المشروع",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 20,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "INPUT",
+              "cls": "",
+              "outline": "solid 2px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        },
+        {
+          "state": "about",
+          "geometry": {
+            "viewport": {
+              "w": 390,
+              "h": 844
+            },
+            "page": {
+              "scrollWidth": 375,
+              "scrollHeight": 1334,
+              "pageOverflow": 0
+            },
+            "critical": [],
+            "smallTargets": [
+              {
+                "text": "الرئيسية",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "الدليل",
+                "w": 118,
+                "h": 37,
+                "cls": ""
+              },
+              {
+                "text": "عن المشروع",
+                "w": 118,
+                "h": 37,
+                "cls": "active"
+              }
+            ],
+            "invalidPaths": 0,
+            "cards": [
+              {
+                "width": 0,
+                "height": 0,
+                "clipped": [],
+                "overlaps": [],
+                "nameFont": 20,
+                "mapDashes": 0,
+                "generationCards": 0,
+                "invalidShadowPaths": 0,
+                "mapMode": "text"
+              }
+            ],
+            "focus": {
+              "tag": "H1",
+              "cls": "",
+              "outline": "none 0px"
+            },
+            "directoryCards": 176,
+            "directoryMore": false
+          }
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "summary": {
+    "runtimeErrors": 0,
+    "pageOverflowStates": 0,
+    "clippedCardNodes": 0,
+    "cardOverlapFindings": 0,
+    "invalidSvgPaths": 0,
+    "minNarratorNameFont": 20,
+    "maxDirectoryCards": 176
+  }
+}

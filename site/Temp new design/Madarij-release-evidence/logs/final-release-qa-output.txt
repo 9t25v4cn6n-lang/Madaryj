@@ -1,0 +1,206 @@
+{
+  "gates": {
+    "rawDatabaseUnchanged": true,
+    "profileCountUnchanged": true,
+    "noRequiredExternalMarkupAssets": true,
+    "noHardcodedGenerationOverride": true,
+    "noRuntimeErrors": true,
+    "noPageOverflow": true,
+    "noCardClipping": true,
+    "noCardOverlaps": true,
+    "noInvalidSvg": true,
+    "minimumNameFont": 20,
+    "directoryProgressive": true,
+    "quizFlowComplete": true,
+    "focusCorrect": true,
+    "narrowHeaderContained": true,
+    "noRuntimeNetworkResources": true,
+    "allPassed": true
+  },
+  "static": {
+    "databaseRawShaBaseline": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "databaseRawShaFinal": "93b08a8a9e555e173f1c97d996cb629e9a417a74cce1eaecc82f358e5e19183e",
+    "databaseRawUnchanged": true,
+    "profileCountBaseline": 176,
+    "profileCountFinal": 176,
+    "externalMarkupDependencies": [],
+    "generationOverrideConstantAbsent": true,
+    "releaseSizeBytes": 9460318,
+    "releaseSha256": "08281b3a617858f057d787edefccb38255a8cccfb1a60268070de23f71ad0381"
+  },
+  "timelineStates": {
+    "seen": [
+      "١",
+      "٣",
+      "٤",
+      "٥",
+      "٦",
+      "٧",
+      "٨",
+      "٩",
+      "١٠",
+      "٢"
+    ],
+    "metrics": [
+      {
+        "badge": "١",
+        "width": 246.6875,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٣",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٤",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٥",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٦",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٧",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٨",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٩",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "١٠",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٨",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٧",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٦",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٥",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٤",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٣",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "٢",
+        "width": 246.703125,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      },
+      {
+        "badge": "١",
+        "width": 246.6875,
+        "height": 124,
+        "scrollHeight": 122,
+        "clientHeight": 122,
+        "panelHeight": 282,
+        "trackHeight": 124
+      }
+    ]
+  },
+  "longestProfile": {
+    "id": 666,
+    "name": "الزبير بن العوام بن خويلد بن أسد بن عبد العزى بن قصي بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+    "displayName": "الزبير بن العوام بن خويلد بن أسد بن عبد العزى بن قصي بن كلاب بن مرة بن كعب بن لؤي بن غالب",
+    "length": 89
+  }
+}
